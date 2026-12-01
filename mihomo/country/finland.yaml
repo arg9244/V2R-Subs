@@ -18,10 +18,62 @@ proxies:
       password: cefffd1d-cc58-4560-b4d1-44f1af528f30
       tls: true
       servername: uni.fi
+-     name: vless_82.148.240.157_0
+      server: 82.148.240.157
+      port: 0
+      udp: true
+      type: vless
+      uuid: 1d7c9ba9-2df8-4bd5-9b65-87e5df234541
+      flow: xtls-rprx-vision
+      tls: true
+      servername: kookas.fi
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+        short-id: 43dcff53849b81e6
+-     name: vless_147.45.213.169_0
+      server: 147.45.213.169
+      port: 0
+      udp: true
+      type: vless
+      uuid: a3397271-3438-4677-8fd3-71b6b1e826c0
+      flow: xtls-rprx-vision
+      tls: true
+      servername: kookas.fi
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+        short-id: 43dcff53849b81e6
+-     name: vless_147.45.213.169_0
+      server: 147.45.213.169
+      port: 0
+      udp: true
+      type: vless
+      uuid: a3397271-3438-4677-8fd3-71b6b1e826c0
+      flow: xtls-rprx-vision
+      tls: true
+      servername: kookas.fi
+      client-fingerprint: ios
+      reality-opts:
+        public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+        short-id: 43dcff53849b81e6
+-     name: vless_72.56.243.30_0
+      server: 72.56.243.30
+      port: 0
+      udp: true
+      type: vless
+      uuid: d0b49e09-bcc1-4536-8940-25ed01d9e8de
+      flow: xtls-rprx-vision
+      tls: true
+      servername: kookas.fi
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+        short-id: 43dcff53849b81e6
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [trojan_151.101.3.10_0]
+      proxies: [trojan_151.101.3.10_0, vless_82.148.240.157_0, vless_147.45.213.169_0, vless_147.45.213.169_0, vless_72.56.243.30_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

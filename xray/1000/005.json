@@ -53,6 +53,24 @@
   ],
   "outbounds": [
     {
+      "tag": "ss_8.216.9.42_5555",
+      "protocol": "shadowsocks",
+      "settings": {
+        "address": "8.216.9.42",
+        "port": 5555,
+        "method": "aes-256-gcm",
+        "password": "123456",
+        "level": 0
+      },
+      "streamSettings": {
+        "security": "none"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "ss_213.176.92.148_40647",
       "protocol": "shadowsocks",
       "settings": {
@@ -251,24 +269,6 @@
       }
     },
     {
-      "tag": "ss_193.29.139.212_8080",
-      "protocol": "shadowsocks",
-      "settings": {
-        "address": "193.29.139.212",
-        "port": 8080,
-        "method": "chacha20-ietf-poly1305",
-        "password": "QCXDxuDlTTMD7jtgHUjIoj",
-        "level": 0
-      },
-      "streamSettings": {
-        "security": "none"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "tag": "ss_198.98.53.130_443",
       "protocol": "shadowsocks",
       "settings": {
@@ -346,6 +346,7 @@
       {
         "tag": "leastPing",
         "selector": [
+          "ss_8.216.9.42_5555",
           "ss_213.176.92.148_40647",
           "ss_51.222.200.165_5000",
           "ss_151.241.19.29_19999",
@@ -357,7 +358,6 @@
           "ss_79.137.99.183_19999",
           "ss_51.79.49.116_8882",
           "ss_193.29.139.234_8080",
-          "ss_193.29.139.212_8080",
           "ss_198.98.53.130_443",
           "ss_20.107.184.151_443"
         ],

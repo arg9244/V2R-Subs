@@ -74,6 +74,114 @@
       }
     },
     {
+      "tag": "vless_82.148.240.157_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "82.148.240.157",
+        "port": 0,
+        "id": "1d7c9ba9-2df8-4bd5-9b65-87e5df234541",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "kookas.fi",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
+            "shortId": "43dcff53849b81e6"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_147.45.213.169_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "147.45.213.169",
+        "port": 0,
+        "id": "a3397271-3438-4677-8fd3-71b6b1e826c0",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "kookas.fi",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
+            "shortId": "43dcff53849b81e6"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_147.45.213.169_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "147.45.213.169",
+        "port": 0,
+        "id": "a3397271-3438-4677-8fd3-71b6b1e826c0",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "kookas.fi",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
+            "shortId": "43dcff53849b81e6"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_72.56.243.30_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "72.56.243.30",
+        "port": 0,
+        "id": "d0b49e09-bcc1-4536-8940-25ed01d9e8de",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "kookas.fi",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
+            "shortId": "43dcff53849b81e6"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -115,7 +223,11 @@
       {
         "tag": "leastPing",
         "selector": [
-          "trojan_151.101.3.10_0"
+          "trojan_151.101.3.10_0",
+          "vless_82.148.240.157_0",
+          "vless_147.45.213.169_0",
+          "vless_147.45.213.169_0",
+          "vless_72.56.243.30_0"
         ],
         "strategy": {
           "type": "leastPing",

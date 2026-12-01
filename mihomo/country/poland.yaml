@@ -18,7 +18,6 @@ proxies:
       uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
       tls: true
       servername: www.wp.pl
-      client-fingerprint: firefox
       reality-opts:
         public-key: YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0
         short-id: 764410aa
@@ -50,7 +49,21 @@ proxies:
       uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
       tls: true
       servername: www.wp.pl
-      client-fingerprint: firefox
+      reality-opts:
+        public-key: YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0
+        short-id: 764410aa
+      network: xhttp
+      xhttp-opts:
+        path: /api/v6/media/cd1303c9/
+        host: www.wp.pl
+-     name: vless_77.83.246.186_0
+      server: 77.83.246.186
+      port: 0
+      udp: true
+      type: vless
+      uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
+      tls: true
+      servername: www.wp.pl
       reality-opts:
         public-key: YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0
         short-id: 764410aa
@@ -61,7 +74,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_77.83.246.186_0, vless_77.83.246.186_0, vless_77.83.246.186_0]
+      proxies: [vless_77.83.246.186_0, vless_77.83.246.186_0, vless_77.83.246.186_0, vless_77.83.246.186_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

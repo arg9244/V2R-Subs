@@ -94,6 +94,31 @@
       }
     },
     {
+      "tag": "vless_69.5.174.78_0",
+      "server": "69.5.174.78",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "81f705b5-9039-4adf-8671-783095bba0e8",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.shikoku-np.co.jp",
+        "reality": {
+          "enabled": true,
+          "public_key": "_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0",
+          "short_id": "ae64c9b46bff174a"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/api/v1/sync"
+      }
+    },
+    {
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
@@ -101,7 +126,8 @@
         "trojan_3.168.86.26_0",
         "trojan_3.168.86.35_0",
         "vless_88.216.73.74_0",
-        "vless_88.216.73.74_0"
+        "vless_88.216.73.74_0",
+        "vless_69.5.174.78_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",

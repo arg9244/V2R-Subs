@@ -25,10 +25,6 @@
           "enabled": true,
           "public_key": "YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0",
           "short_id": "764410aa"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -81,10 +77,30 @@
           "enabled": true,
           "public_key": "YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0",
           "short_id": "764410aa"
-        },
-        "utls": {
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/api/v6/media/cd1303c9/",
+        "headers": {
+          "Host": "www.wp.pl"
+        }
+      }
+    },
+    {
+      "tag": "vless_77.83.246.186_0",
+      "server": "77.83.246.186",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.wp.pl",
+        "reality": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "public_key": "YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0",
+          "short_id": "764410aa"
         }
       },
       "transport": {
@@ -100,6 +116,7 @@
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
+        "vless_77.83.246.186_0",
         "vless_77.83.246.186_0",
         "vless_77.83.246.186_0",
         "vless_77.83.246.186_0"

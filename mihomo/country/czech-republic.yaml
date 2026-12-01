@@ -18,7 +18,6 @@ proxies:
       uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
       tls: true
       servername: www.novinky.cz
-      client-fingerprint: firefox
       reality-opts:
         public-key: T1ox3NAq2XpBQWzzHfro5L1ltDC6bv7ouFOYceuPmWQ
         short-id: 27f8050c
@@ -26,10 +25,55 @@ proxies:
       xhttp-opts:
         path: /api/v6/media/02b73b0f/
         host: www.novinky.cz
+-     name: vless_67.159.18.8_0
+      server: 67.159.18.8
+      port: 0
+      udp: true
+      type: vless
+      uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
+      tls: true
+      servername: www.novinky.cz
+      reality-opts:
+        public-key: T1ox3NAq2XpBQWzzHfro5L1ltDC6bv7ouFOYceuPmWQ
+        short-id: 27f8050c
+      network: xhttp
+      xhttp-opts:
+        path: /api/v6/media/02b73b0f/
+        host: www.novinky.cz
+-     name: vless_67.159.18.8_0
+      server: 67.159.18.8
+      port: 0
+      udp: true
+      type: vless
+      uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
+      tls: true
+      servername: www.novinky.cz
+      reality-opts:
+        public-key: T1ox3NAq2XpBQWzzHfro5L1ltDC6bv7ouFOYceuPmWQ
+        short-id: 27f8050c
+      network: xhttp
+      xhttp-opts:
+        path: /api/v6/media/02b73b0f/
+        host: www.novinky.cz
+-     name: vless_67.159.18.8_0
+      server: 67.159.18.8
+      port: 0
+      udp: true
+      type: vless
+      uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
+      tls: true
+      servername: www.novinky.cz
+      reality-opts:
+        public-key: T1ox3NAq2XpBQWzzHfro5L1ltDC6bv7ouFOYceuPmWQ
+        short-id: 27f8050c
+      network: xhttp
+      xhttp-opts:
+        path: /api/v6/media/02b73b0f/
+        host: ""
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_67.159.18.8_0]
+      proxies: [vless_67.159.18.8_0, vless_67.159.18.8_0, vless_67.159.18.8_0, vless_67.159.18.8_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50
