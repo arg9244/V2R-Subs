@@ -107,6 +107,34 @@
       }
     },
     {
+      "tag": "vless_46.203.233.127_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "46.203.233.127",
+        "port": 0,
+        "id": "3b41ca3b-c15e-4006-b5d2-6c582b3b7c03",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "decathlon.ch",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA",
+            "shortId": "72977fa4"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "vless_104.17.98.5_0",
       "protocol": "vless",
       "settings": {
@@ -1162,6 +1190,34 @@
       }
     },
     {
+      "tag": "vless_78.108.56.87_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "78.108.56.87",
+        "port": 0,
+        "id": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.swissix.ch",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "VtzCyg1PRvSAsvFBHdPgJ4xFgFao1vbxzuz04P5H9W8",
+            "shortId": "336d94e5bebb1f10"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -1205,6 +1261,7 @@
         "selector": [
           "vless_43.169.18.179_0",
           "vless_46.203.233.127_0",
+          "vless_46.203.233.127_0",
           "vless_104.17.98.5_0",
           "vless_188.114.97.6_0",
           "vless_188.114.97.6_0",
@@ -1244,7 +1301,8 @@
           "vless_172.66.44.97:443?path=/sg-melbi/=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0",
           "vless_172.66.44.97_0",
           "vless_208.103.161.32_0",
-          "vless_208.103.161.32_0"
+          "vless_208.103.161.32_0",
+          "vless_78.108.56.87_0"
         ],
         "strategy": {
           "type": "leastPing",

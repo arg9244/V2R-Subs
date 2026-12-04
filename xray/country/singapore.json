@@ -53,20 +53,130 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_www.visa.com.sg_0",
+      "tag": "vless_45.150.36.111_0",
       "protocol": "vless",
       "settings": {
-        "address": "www.visa.com.sg",
+        "address": "45.150.36.111",
         "port": 0,
-        "id": "d8235de7-84c7-4454-b333-4d854c393929",
-        "tls": "none"
+        "id": "810d2d46-81e4-4a3a-a9e5-0ce91983b8ed",
+        "tls": "tls",
+        "encryption": "none"
       },
       "streamSettings": {
-        "security": "none",
-        "network": "ws",
-        "wsSettings": {
-          "path": "/pyip=ProxyIP.US.CMLiussss.net"
-        }
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.sutd.edu.sg",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8",
+            "shortId": "0123456789abcdef"
+          }
+        },
+        "network": "xhttp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_45.150.36.111_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "45.150.36.111",
+        "port": 0,
+        "id": "810d2d46-81e4-4a3a-a9e5-0ce91983b8ed",
+        "tls": "tls"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.sutd.edu.sg",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8",
+            "shortId": "0123456789abcdef"
+          }
+        },
+        "network": "xhttp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_45.150.36.111:443?type=xhttp&security=reality&fp=firefox&pbk=PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8&sid=0123456789abcdef&sni=www.sutd.edu.sg&extra={\"noGRPCHeader\":false,\"scMaxEachPostBytes\":1000000,\"scMinPostsIntervalMs\":30,\"scStreamUpServerSecs\":\"20-80\",\"xPaddingBytes\":\"100-1000\",\"xmux\":{\"cMaxReuseTimes\":0,\"hKeepAlivePeriod\":30,\"hMaxRequestTimes\":\"600-900\",\"hMaxReusableSecs\":\"1800-3600\",\"maxConcurrency\":0,\"maxConnections\"_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "45.150.36.111:443?type=xhttp&security=reality&fp=firefox&pbk=PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8&sid=0123456789abcdef&sni=www.sutd.edu.sg&extra={\"noGRPCHeader\":false,\"scMaxEachPostBytes\":1000000,\"scMinPostsIntervalMs\":30,\"scStreamUpServerSecs\":\"20-80\",\"xPaddingBytes\":\"100-1000\",\"xmux\":{\"cMaxReuseTimes\":0,\"hKeepAlivePeriod\":30,\"hMaxRequestTimes\":\"600-900\",\"hMaxReusableSecs\":\"1800-3600\",\"maxConcurrency\":0,\"maxConnections\"",
+        "port": 0,
+        "id": "810d2d46-81e4-4a3a-a9e5-0ce91983b8ed",
+        "tls": "tls"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.sutd.edu.sg",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8",
+            "shortId": "0123456789abcdef"
+          }
+        },
+        "network": "xhttp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_45.150.36.111_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "45.150.36.111",
+        "port": 0,
+        "id": "810d2d46-81e4-4a3a-a9e5-0ce91983b8ed",
+        "tls": "tls"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.sutd.edu.sg",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8",
+            "shortId": "0123456789abcdef"
+          }
+        },
+        "network": "xhttp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_45.150.36.111_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "45.150.36.111",
+        "port": 0,
+        "id": "810d2d46-81e4-4a3a-a9e5-0ce91983b8ed",
+        "tls": "tls"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.sutd.edu.sg",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8",
+            "shortId": "0123456789abcdef"
+          }
+        },
+        "network": "xhttp"
       },
       "mux": {
         "enabled": true,
@@ -115,7 +225,11 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_www.visa.com.sg_0"
+          "vless_45.150.36.111_0",
+          "vless_45.150.36.111_0",
+          "vless_45.150.36.111:443?type=xhttp&security=reality&fp=firefox&pbk=PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8&sid=0123456789abcdef&sni=www.sutd.edu.sg&extra={\"noGRPCHeader\":false,\"scMaxEachPostBytes\":1000000,\"scMinPostsIntervalMs\":30,\"scStreamUpServerSecs\":\"20-80\",\"xPaddingBytes\":\"100-1000\",\"xmux\":{\"cMaxReuseTimes\":0,\"hKeepAlivePeriod\":30,\"hMaxRequestTimes\":\"600-900\",\"hMaxReusableSecs\":\"1800-3600\",\"maxConcurrency\":0,\"maxConnections\"_0",
+          "vless_45.150.36.111_0",
+          "vless_45.150.36.111_0"
         ],
         "strategy": {
           "type": "leastPing",
