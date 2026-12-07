@@ -13,34 +13,6 @@
   ],
   "outbounds": [
     {
-      "tag": "hys_13.143.239.127_0",
-      "server": "13.143.239.127",
-      "server_port": 0,
-      "type": "hysteria2",
-      "password": "2a0fc918-9c61-451b-a9ad-e8f796e70f52",
-      "tls": {
-        "enabled": true,
-        "server_name": "nl1.obxodvpn.us",
-        "alpn": {
-          "enabled": true,
-          "protocols": [
-            "h3"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "hys_13.143.239.127_0",
-      "server": "13.143.239.127",
-      "server_port": 0,
-      "type": "hysteria2",
-      "password": "2a0fc918-9c61-451b-a9ad-e8f796e70f52",
-      "tls": {
-        "enabled": true,
-        "server_name": "nl1.obxodvpn.us"
-      }
-    },
-    {
       "tag": "vless_69.48.201.136_0",
       "server": "69.48.201.136",
       "server_port": 0,
@@ -176,39 +148,7 @@
       "uuid": "03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a",
       "transport": {
         "type": "ws",
-        "path": "/usserver"
-      },
-      "multiplex": {
-        "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
-      }
-    },
-    {
-      "tag": "vless_69.48.201.136_0",
-      "server": "69.48.201.136",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a",
-      "transport": {
-        "type": "ws",
-        "path": "/usserver"
-      },
-      "multiplex": {
-        "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
-      }
-    },
-    {
-      "tag": "vless_69.48.201.136_0",
-      "server": "69.48.201.136",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a",
-      "transport": {
-        "type": "ws",
-        "path": "/usserver"
+        "path": "/"
       },
       "multiplex": {
         "enabled": true,
@@ -273,6 +213,22 @@
       "transport": {
         "type": "ws",
         "path": "/?ed=2048"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
+      "tag": "vless_support.zoom.us_0",
+      "server": "support.zoom.us",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
+      "transport": {
+        "type": "ws",
+        "path": "/"
       },
       "multiplex": {
         "enabled": true,
@@ -372,10 +328,6 @@
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
-        "hys_13.143.239.127_0",
-        "hys_13.143.239.127_0",
-        "vless_69.48.201.136_0",
-        "vless_69.48.201.136_0",
         "vless_69.48.201.136_0",
         "vless_69.48.201.136_0",
         "vless_69.48.201.136_0",
@@ -388,6 +340,7 @@
         "vless_172.67.132.41_0",
         "vless_84.235.244.108_0",
         "vless_104.21.4.8_0",
+        "vless_support.zoom.us_0",
         "vless_104.21.12.150_0",
         "vless_104.21.12.150_0",
         "vless_104.21.12.150_0",

@@ -81,60 +81,6 @@
       }
     },
     {
-      "tag": "vless_81.180.93.75_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "81.180.93.75",
-        "port": 0,
-        "id": "240cb330-efc6-4d06-b5de-eb5fa8c7cc47",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "mobile.telekom.ro",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE",
-            "shortId": "b25fad35f7a026d8"
-          }
-        },
-        "network": "raw"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_81.180.93.75_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "81.180.93.75",
-        "port": 0,
-        "id": "240cb330-efc6-4d06-b5de-eb5fa8c7cc47",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "mobile.telekom.ro",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE",
-            "shortId": "b25fad35f7a026d8"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -176,8 +122,6 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_81.180.93.75_0",
-          "vless_81.180.93.75_0",
           "vless_81.180.93.75_0"
         ],
         "strategy": {

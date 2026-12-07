@@ -10,6 +10,15 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
+-     name: hys_144.31.2.113_0
+      server: 144.31.2.113
+      port: 0
+      udp: true
+      type: hysteria2
+      password: 3c06424a-b414-4ccc-bc88-891c0f586624
+      sni: dutygroup.nemoi-self.co.uk
+      tls: true
+      servername: dutygroup.nemoi-self.co.uk
 -     name: trojan_104.21.47.176_0
       server: 104.21.47.176
       port: 0
@@ -34,62 +43,36 @@ proxies:
       password: bacfc613-672e-5078-b489-3752f8ed0a60
       tls: true
       servername: aboutus.CPiFORpErSIa.uK
--     name: vless_196.240.6.116_0
-      server: 196.240.6.116
+-     name: vless_165.231.157.126_0
+      server: 165.231.157.126
       port: 0
       udp: true
       type: vless
-      uuid: 0155684b-86be-47cd-a90a-74d8d04b2eb8
+      uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+      flow: xtls-rprx-vision
       tls: true
-      servername: 0155684b.ferrin.uk
+      servername: api-6b04608f.adhil.uk
+      client-fingerprint: chrome
+-     name: vless_165.231.157.126_0
+      server: 165.231.157.126
+      port: 0
+      udp: true
+      type: vless
+      uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+      flow: xtls-rprx-vision
+      tls: true
+      servername: api-6b04608f.adhil.uk
+      client-fingerprint: safari
+-     name: vless_165.231.157.150_0
+      server: 165.231.157.150
+      port: 0
+      udp: true
+      type: vless
+      uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+      flow: xtls-rprx-vision
+      tls: true
+      servername: api-6b04608f.adhil.uk
       client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_66.90.92.140_0
-      server: 66.90.92.140
-      port: 0
-      udp: true
-      type: vless
-      uuid: 0155684b-86be-47cd-a90a-74d8d04b2eb8
-      tls: true
-      servername: 0155684b.ferrin.uk
-      client-fingerprint: safari
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_165.231.157.126_0
-      server: 165.231.157.126
-      port: 0
-      udp: true
-      type: vless
-      uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-      flow: xtls-rprx-vision
-      tls: true
-      servername: api-6b04608f.adhil.uk
-      client-fingerprint: chrome
--     name: vless_165.231.157.126_0
-      server: 165.231.157.126
-      port: 0
-      udp: true
-      type: vless
-      uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-      flow: xtls-rprx-vision
-      tls: true
-      servername: api-6b04608f.adhil.uk
-      client-fingerprint: safari
--     name: vless_165.231.157.126_0
-      server: 165.231.157.126
-      port: 0
-      udp: true
-      type: vless
-      uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-      flow: xtls-rprx-vision
-      tls: true
-      servername: api-6b04608f.adhil.uk
-      client-fingerprint: chrome
 -     name: vless_165.231.157.150_0
       server: 165.231.157.150
       port: 0
@@ -108,7 +91,7 @@ proxies:
       uuid: 0173d52e-8e1b-4681-831e-11529677b72f
       tls: true
       servername: cab-6b07048f.ferrin.uk
-      client-fingerprint: safari
+      client-fingerprint: chrome
       network: xhttp
       xhttp-opts:
         path: /
@@ -137,17 +120,6 @@ proxies:
       servername: api-6b04608f.adhil.uk
       alpn: [h2]
       client-fingerprint: chrome
--     name: vless_165.231.193.54_0
-      server: 165.231.193.54
-      port: 0
-      udp: true
-      type: vless
-      uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-      flow: xtls-rprx-vision
-      tls: true
-      servername: api-6b04608f.adhil.uk
-      alpn: [h2]
-      client-fingerprint: firefox
 -     name: vless_196.198.111.130_0
       server: 196.198.111.130
       port: 0
@@ -259,8 +231,8 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: snn.ir.kayhan.ir.entekhab.ir.yjc.ir.alalamtv.net.irandaily.ir.presstv.ir
--     name: vless_66.90.92.141_0
-      server: 66.90.92.141
+-     name: vless_89.208.211.44_0
+      server: 89.208.211.44
       port: 0
       udp: true
       type: vless
@@ -298,6 +270,19 @@ proxies:
       network: ws
       ws-opts:
         path: /
+-     name: vless_196.240.4.23_0
+      server: 196.240.4.23
+      port: 0
+      udp: true
+      type: vless
+      uuid: 0a6d793d-c0a7-4085-ab1e-7a8273c6516e
+      tls: true
+      servername: 0a6d793d.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
 -     name: vless_94.249.165.11_0
       server: 94.249.165.11
       port: 0
@@ -324,6 +309,18 @@ proxies:
       reality-opts:
         public-key: lxTHLawg3X-xE2efHTMvRW3ADmMAs8OyW3rytqAwWVU
         short-id: 152e1b3ac2bf885f
+-     name: vless_45.144.52.39_0
+      server: 45.144.52.39
+      port: 0
+      udp: true
+      type: vless
+      uuid: 10a489a6-c509-46c8-8286-6db04c1a3d93
+      tls: true
+      servername: receiptsession.bezl-self.co.uk
+      client-fingerprint: firefox
+      network: ws
+      ws-opts:
+        path: /
 -     name: vless_104.17.121.253_0
       server: 104.17.121.253
       port: 0
@@ -463,19 +460,6 @@ proxies:
       xhttp-opts:
         path: /
         host: ""
--     name: vless_66.90.92.140_0
-      server: 66.90.92.140
-      port: 0
-      udp: true
-      type: vless
-      uuid: 169e8e68-8caa-4d42-9884-24565687bf9b
-      tls: true
-      servername: 169e8e68.ferrin.uk
-      client-fingerprint: safari
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
 -     name: vless_104.18.36.24_0
       server: 104.18.36.24
       port: 0
@@ -515,60 +499,220 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: parstoday.com.entekhab.ir.mizanonline.com.hamshahrionline.ir.irannewsdaily.com.financialtribune.com.parstoday.com
--     name: vless_196.240.5.19_0
-      server: 196.240.5.19
+-     name: vless_103.246.248.3_0
+      server: 103.246.248.3
       port: 0
       udp: true
       type: vless
-      uuid: 2f5905da-c72a-437e-833b-39d21d0b153a
+      uuid: 2268adb8-613b-42ec-85d4-abc53051517b
       tls: true
-      servername: 2f5905da.ferrin.uk
-      alpn: [h2]
+      servername: pl.slopworks.co.uk
       client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: "/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
-        host: ""
--     name: vless_196.240.5.19_0
-      server: 196.240.5.19
+-     name: vless_103.246.248.3_0
+      server: 103.246.248.3
       port: 0
       udp: true
       type: vless
-      uuid: 2f5905da-c72a-437e-833b-39d21d0b153a
+      uuid: 2268adb8-613b-42ec-85d4-abc53051517b
       tls: true
-      servername: 2f5905da.ferrin.uk
-      alpn: [h2]
+      servername: pl.slopworks.co.uk
       client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_196.240.5.19_0
-      server: 196.240.5.19
+-     name: vless_103.246.248.3_0
+      server: 103.246.248.3
       port: 0
       udp: true
       type: vless
-      uuid: 2f5905da-c72a-437e-833b-39d21d0b153a
+      uuid: 2268adb8-613b-42ec-85d4-abc53051517b
       tls: true
-      servername: 2f5905da.ferrin.uk
+      servername: pl.slopworks.co.uk
       client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_107.150.93.52_0
-      server: 107.150.93.52
+-     name: vless_103.246.248.3_0
+      server: 103.246.248.3
       port: 0
       udp: true
       type: vless
-      uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
+      uuid: 2268adb8-613b-42ec-85d4-abc53051517b
       tls: true
-      servername: 30b206c7.ferrin.uk
+      servername: pl.slopworks.co.uk
+      client-fingerprint: chrome
+-     name: vless_103.246.248.3_0
+      server: 103.246.248.3
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+      tls: true
+      servername: pl.slopworks.co.uk
       client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
+-     name: vless_103.246.248.3_0
+      server: 103.246.248.3
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+      tls: true
+      servername: pl.slopworks.co.uk
+      client-fingerprint: chrome
+-     name: vless_103.246.248.3_0
+      server: 103.246.248.3
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+      tls: true
+      servername: pl.slopworks.co.uk
+      client-fingerprint: chrome
+-     name: vless_103.246.248.3_0
+      server: 103.246.248.3
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+      tls: true
+      servername: pl.slopworks.co.uk
+      client-fingerprint: firefox
+-     name: vless_103.246.248.3_0
+      server: 103.246.248.3
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+      tls: true
+      servername: pl.slopworks.co.uk
+      client-fingerprint: chrome
+-     name: vless_103.246.248.3_0
+      server: 103.246.248.3
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+      tls: true
+      servername: pl.slopworks.co.uk
+      client-fingerprint: chrome
+-     name: vless_103.246.248.4_0
+      server: 103.246.248.4
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+      tls: true
+      servername: pl.slopworks.co.uk
+      client-fingerprint: firefox
+-     name: vless_144.31.2.185_0
+      server: 144.31.2.185
+      port: 0
+      udp: true
+      type: vless
+      uuid: 252b4469-ca49-463d-b89e-934ad068cfa9
+      tls: true
+      servername: depotboard.nemoi-self.co.uk
+      client-fingerprint: firefox
+      network: ws
+      ws-opts:
         path: /
-        host: ""
+-     name: vless_103.246.248.4_0
+      server: 103.246.248.4
+      port: 0
+      udp: true
+      type: vless
+      uuid: 28ba9cd0-c190-4ddc-943e-46acbc910561
+      tls: true
+      servername: pl.slopworks.co.uk
+      client-fingerprint: firefox
+-     name: vless_66.90.105.163_0
+      server: 66.90.105.163
+      port: 0
+      udp: true
+      type: vless
+      uuid: 28ba9cd0-c190-4ddc-943e-46acbc910561
+      tls: true
+      servername: gb.slopworks.co.uk
+      client-fingerprint: firefox
+-     name: vless_188.114.98.0_0
+      server: 188.114.98.0
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2c366360-0333-4738-9423-6d5b378e3594
+      tls: true
+      servername: jpa01.gg9901.uk
+      alpn: [http/1.1]
+      client-fingerprint: unsafe
+      network: ws
+      ws-opts:
+        path: /images
+-     name: vless_188.114.98.0_0
+      server: 188.114.98.0
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2c366360-0333-4738-9423-6d5b378e3594
+      tls: true
+      servername: jpa01.gg9901.uk
+      alpn: [http/1.1]
+      client-fingerprint: unsafe
+      network: ws
+      ws-opts:
+        path: /images
+-     name: vless_188.114.98.0_0
+      server: 188.114.98.0
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2c366360-0333-4738-9423-6d5b378e3594
+      tls: true
+      servername: uua01.gg9901.uk
+      alpn: [http/1.1]
+      client-fingerprint: unsafe
+      network: ws
+      ws-opts:
+        path: /images
+-     name: vless_23.227.38.142_0
+      server: 23.227.38.142
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2c366360-0333-4738-9423-6d5b378e3594
+      tls: true
+      servername: uua01.gg9901.uk
+      network: ws
+      ws-opts:
+        path: /images
+-     name: vless_23.227.38.142_0
+      server: 23.227.38.142
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2c366360-0333-4738-9423-6d5b378e3594
+      tls: true
+      servername: uua01.gg9901.uk
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /
+-     name: vless_23.227.38.45_0
+      server: 23.227.38.45
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2c366360-0333-4738-9423-6d5b378e3594
+      tls: true
+      servername: uua01.gg9901.uk
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /images
+-     name: vless_23.227.38.45_0
+      server: 23.227.38.45
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2c366360-0333-4738-9423-6d5b378e3594
+      tls: true
+      servername: uua01.gg9901.uk
+      network: ws
+      ws-opts:
+        path: /images
 -     name: vless_107.150.93.52_0
       server: 107.150.93.52
       port: 0
@@ -655,32 +799,6 @@ proxies:
       uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
       tls: true
       servername: 30b206c7.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_107.150.93.52_0
-      server: 107.150.93.52
-      port: 0
-      udp: true
-      type: vless
-      uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-      tls: true
-      servername: 30b206c7.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_107.150.93.52_0
-      server: 107.150.93.52
-      port: 0
-      udp: true
-      type: vless
-      uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-      tls: true
-      servername: 30b206c7.ferrin.uk
       client-fingerprint: chrome
       network: xhttp
       xhttp-opts:
@@ -694,85 +812,35 @@ proxies:
       uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
       tls: true
       servername: 30b206c7.ferrin.uk
-      client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_107.150.93.52_0
-      server: 107.150.93.52
-      port: 0
-      udp: true
-      type: vless
-      uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-      tls: true
-      servername: 30b206c7.ferrin.uk
       client-fingerprint: firefox
       network: xhttp
       xhttp-opts:
         path: /
         host: ""
--     name: vless_107.150.93.52_0
-      server: 107.150.93.52
+-     name: vless_144.31.2.113_0
+      server: 144.31.2.113
       port: 0
       udp: true
       type: vless
-      uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
+      uuid: 3c06424a-b414-4ccc-bc88-891c0f586624
       tls: true
-      servername: 30b206c7.ferrin.uk
+      servername: dutygroup.nemoi-self.co.uk
       client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
+      network: ws
+      ws-opts:
         path: /
-        host: ""
--     name: vless_107.150.93.52_0
-      server: 107.150.93.52
+-     name: vless_89.23.107.68_0
+      server: 89.23.107.68
       port: 0
       udp: true
       type: vless
-      uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
+      uuid: 3c06424a-b414-4ccc-bc88-891c0f586624
       tls: true
-      servername: 30b206c7.ferrin.uk
+      servername: steadynorth.bezl-self.co.uk
       client-fingerprint: firefox
--     name: vless_107.150.93.52_0
-      server: 107.150.93.52
-      port: 0
-      udp: true
-      type: vless
-      uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-      tls: true
-      servername: 30b206c7.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
+      network: ws
+      ws-opts:
         path: /
-        host: ""
--     name: vless_196.240.6.117_0
-      server: 196.240.6.117
-      port: 0
-      udp: true
-      type: vless
-      uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-      tls: true
-      servername: 30b206c7.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_66.90.92.141_0
-      server: 66.90.92.141
-      port: 0
-      udp: true
-      type: vless
-      uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-      tls: true
-      servername: 30b206c7.ferrin.uk
-      client-fingerprint: safari
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
 -     name: vless_8.6.112.0_0
       server: 8.6.112.0
       port: 0
@@ -886,6 +954,43 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: farsnews.ir.mizanonline.com.eghtesadonline.com.tasnimnews.com.irdiplomacy.ir.sharghdaily.com.donya-e-eqtesad.com
+-     name: vless_196.240.4.22_0
+      server: 196.240.4.22
+      port: 0
+      udp: true
+      type: vless
+      uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
+      tls: true
+      servername: 4c922a45.ferrin.uk
+      alpn: [h2]
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
+-     name: vless_196.240.4.22_0
+      server: 196.240.4.22
+      port: 0
+      udp: true
+      type: vless
+      uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
+      tls: true
+      servername: 4c922a45.ferrin.uk
+      alpn: [h2]
+      client-fingerprint: firefox
+-     name: vless_196.240.4.22_0
+      server: 196.240.4.22
+      port: 0
+      udp: true
+      type: vless
+      uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
+      tls: true
+      servername: 4c922a45.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
 -     name: vless_104.17.121.37_0
       server: 104.17.121.37
       port: 0
@@ -899,6 +1004,105 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: irdiplomacy.ir.rajanews.com.parstoday.com.donya-e-eqtesad.com.alalamtv.net.yjc.ir.tehrantimes.com
+-     name: vless_185.147.27.71_0
+      server: 185.147.27.71
+      port: 0
+      udp: true
+      type: vless
+      uuid: 53c95c5f-8019-4612-ae7c-486f7de1d9f2
+      flow: xtls-rprx-vision
+      tls: true
+      servername: id-6b13ee80.cervantes.org.uk
+      alpn: [h2]
+      client-fingerprint: safari
+-     name: vless_185.147.27.71_0
+      server: 185.147.27.71
+      port: 0
+      udp: true
+      type: vless
+      uuid: 53c95c5f-8019-4612-ae7c-486f7de1d9f2
+      flow: xtls-rprx-vision
+      tls: true
+      servername: id-6b13ee80.cervantes.org.uk
+      client-fingerprint: safari
+-     name: vless_196.240.4.23_0
+      server: 196.240.4.23
+      port: 0
+      udp: true
+      type: vless
+      uuid: 53c95c5f-8019-4612-ae7c-486f7de1d9f2
+      tls: true
+      servername: 53c95c5f.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
+-     name: "vless_196.240.4.23:443?type=xhttp&security=tls&fp=firefox&sni=53c95c5f.ferrin.uk&path=/ai&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\"_0"
+      server: "196.240.4.23:443?type=xhttp&security=tls&fp=firefox&sni=53c95c5f.ferrin.uk&path=/ai&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\""
+      port: 0
+      udp: true
+      type: vless
+      uuid: 53c95c5f-8019-4612-ae7c-486f7de1d9f2
+      tls: true
+      servername: 53c95c5f.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /ai
+        host: ""
+-     name: "vless_66.90.91.140:443?type=xhttp&security=tls&fp=firefox&sni=6b13ee80-53c95c5f.ferrin.uk&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\"_0"
+      server: "66.90.91.140:443?type=xhttp&security=tls&fp=firefox&sni=6b13ee80-53c95c5f.ferrin.uk&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\""
+      port: 0
+      udp: true
+      type: vless
+      uuid: 53c95c5f-8019-4612-ae7c-486f7de1d9f2
+      tls: true
+      servername: 6b13ee80-53c95c5f.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
+-     name: "vless_66.90.93.75:443?type=xhttp&security=tls&fp=safari&sni=53c95c5f.ferrin.uk&path=/de&mode=stream-one&extra={\"xmux\":{\"maxConnections\":1,\"maxReuseTimes\"_0"
+      server: "66.90.93.75:443?type=xhttp&security=tls&fp=safari&sni=53c95c5f.ferrin.uk&path=/de&mode=stream-one&extra={\"xmux\":{\"maxConnections\":1,\"maxReuseTimes\""
+      port: 0
+      udp: true
+      type: vless
+      uuid: 53c95c5f-8019-4612-ae7c-486f7de1d9f2
+      tls: true
+      servername: 53c95c5f.ferrin.uk
+      client-fingerprint: safari
+      network: xhttp
+      xhttp-opts:
+        path: /de
+        host: ""
+-     name: vless_89.208.211.44_0
+      server: 89.208.211.44
+      port: 0
+      udp: true
+      type: vless
+      uuid: 53c95c5f-8019-4612-ae7c-486f7de1d9f2
+      tls: true
+      servername: 53c95c5f.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
+-     name: "vless_89.208.211.44:443?type=xhttp&security=tls&fp=firefox&sni=53c95c5f.ferrin.uk&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\"_0"
+      server: "89.208.211.44:443?type=xhttp&security=tls&fp=firefox&sni=53c95c5f.ferrin.uk&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\""
+      port: 0
+      udp: true
+      type: vless
+      uuid: 53c95c5f-8019-4612-ae7c-486f7de1d9f2
+      tls: true
+      servername: 53c95c5f.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
 -     name: vless_104.21.3.219_0
       server: 104.21.3.219
       port: 0
@@ -1038,14 +1242,14 @@ proxies:
       network: ws
       ws-opts:
         path: /57ba2ab1
--     name: vless_196.240.6.116_0
-      server: 196.240.6.116
+-     name: vless_107.150.93.6_0
+      server: 107.150.93.6
       port: 0
       udp: true
       type: vless
-      uuid: 5b801d3d-c835-4ecf-a0bf-1b462e350d9e
+      uuid: 5d789f88-ee53-4af0-8007-6753ee76dee2
       tls: true
-      servername: 5b801d3d.ferrin.uk
+      servername: 5d789f88.ferrin.uk
       client-fingerprint: firefox
       network: xhttp
       xhttp-opts:
@@ -1064,19 +1268,6 @@ proxies:
       xhttp-opts:
         path: /
         host: ""
--     name: vless_196.240.6.116_0
-      server: 196.240.6.116
-      port: 0
-      udp: true
-      type: vless
-      uuid: 5d789f88-ee53-4af0-8007-6753ee76dee2
-      tls: true
-      servername: 5d789f88.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
 -     name: vless_104.18.32.47_0
       server: 104.18.32.47
       port: 0
@@ -1103,18 +1294,6 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: parstoday.com.alef.ir.iribnews.ir.hamshahrionline.ir.alalamtv.net.kayhan.ir.irannewsdaily.com
--     name: vless_144.31.128.182_0
-      server: 144.31.128.182
-      port: 0
-      udp: true
-      type: vless
-      uuid: 62415340-c5b1-462a-b05c-b391bd984317
-      tls: true
-      servername: waybillrouter.nemoi-self.co.uk
-      client-fingerprint: firefox
-      network: ws
-      ws-opts:
-        path: /
 -     name: vless_194.60.228.97_0
       server: 194.60.228.97
       port: 0
@@ -1143,24 +1322,6 @@ proxies:
       tls: true
       servername: base.hosamobenl.co.uk
       client-fingerprint: chrome
--     name: vless_194.60.228.97_0
-      server: 194.60.228.97
-      port: 0
-      udp: true
-      type: vless
-      uuid: 667016ca-f02e-4b5f-bfc3-3d8ed81e9bec
-      tls: true
-      servername: base.hosamobenl.co.uk
-      client-fingerprint: chrome
--     name: vless_87.248.149.50_0
-      server: 87.248.149.50
-      port: 0
-      udp: true
-      type: vless
-      uuid: 667016ca-f02e-4b5f-bfc3-3d8ed81e9bec
-      tls: true
-      servername: base.hosamobenl.co.uk
-      client-fingerprint: chrome
 -     name: vless_87.248.149.50_0
       server: 87.248.149.50
       port: 0
@@ -1190,14 +1351,27 @@ proxies:
       tls: true
       servername: vusr-6aa2cf2b.adhil.uk
       client-fingerprint: firefox
--     name: vless_196.240.6.116_0
-      server: 196.240.6.116
+-     name: vless_196.240.4.23_0
+      server: 196.240.4.23
       port: 0
       udp: true
       type: vless
-      uuid: 6f264529-b80e-4c58-a022-83148dccba1d
+      uuid: 6b79c862-21da-4a27-aba4-40a08d4a5464
       tls: true
-      servername: 6f264529.ferrin.uk
+      servername: 6b79c862.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
+-     name: vless_89.208.211.44_0
+      server: 89.208.211.44
+      port: 0
+      udp: true
+      type: vless
+      uuid: 6b79c862-21da-4a27-aba4-40a08d4a5464
+      tls: true
+      servername: 6b79c862.ferrin.uk
       client-fingerprint: firefox
       network: xhttp
       xhttp-opts:
@@ -1315,110 +1489,19 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: vless
--     name: vless_66.90.92.140_0
-      server: 66.90.92.140
+-     name: vless_89.208.211.44_0
+      server: 89.208.211.44
       port: 0
       udp: true
       type: vless
       uuid: 755c079d-0ac7-4e1f-abc7-ce3393823282
       tls: true
       servername: 755c079d.ferrin.uk
-      client-fingerprint: safari
+      client-fingerprint: firefox
       network: xhttp
       xhttp-opts:
         path: /
         host: ""
--     name: vless_80.66.78.227_0
-      server: 80.66.78.227
-      port: 0
-      udp: true
-      type: vless
-      uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn-se.alohaapp.uk
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: kRwY2AAdT6SH4FKFQb-UhnJbyddqbdluKy1xaYPatD8
-        short-id: b9f8f9772217538f
--     name: vless_80.66.78.227_0
-      server: 80.66.78.227
-      port: 0
-      udp: true
-      type: vless
-      uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn-se.alohaapp.uk
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: kRwY2AAdT6SH4FKFQb-UhnJbyddqbdluKy1xaYPatD8
-        short-id: b9f8f9772217538f
--     name: vless_80.66.78.227_0
-      server: 80.66.78.227
-      port: 0
-      udp: true
-      type: vless
-      uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn-se.alohaapp.uk
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: kRwY2AAdT6SH4FKFQb-UhnJbyddqbdluKy1xaYPatD8
-        short-id: b9f8f9772217538f
--     name: vless_80.66.78.227_0
-      server: 80.66.78.227
-      port: 0
-      udp: true
-      type: vless
-      uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn-se.alohaapp.uk
-      client-fingerprint: firefox
-      reality-opts:
-        public-key: kRwY2AAdT6SH4FKFQb-UhnJbyddqbdluKy1xaYPatD8
-        short-id: b9f8f9772217538f
--     name: vless_80.66.78.227_0
-      server: 80.66.78.227
-      port: 0
-      udp: true
-      type: vless
-      uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn-se.alohaapp.uk
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: kRwY2AAdT6SH4FKFQb-UhnJbyddqbdluKy1xaYPatD8
-        short-id: b9f8f9772217538f
--     name: vless_80.66.78.227_0
-      server: 80.66.78.227
-      port: 0
-      udp: true
-      type: vless
-      uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn-se.alohaapp.uk
-      client-fingerprint: firefox
-      reality-opts:
-        public-key: kRwY2AAdT6SH4FKFQb-UhnJbyddqbdluKy1xaYPatD8
-        short-id: b9f8f9772217538f
--     name: vless_80.66.78.227_0
-      server: 80.66.78.227
-      port: 0
-      udp: true
-      type: vless
-      uuid: 76f6b7fe-5de8-4637-87a0-6ddd33d67b3e
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn-se.alohaapp.uk
-      client-fingerprint: firefox
-      reality-opts:
-        public-key: kRwY2AAdT6SH4FKFQb-UhnJbyddqbdluKy1xaYPatD8
-        short-id: b9f8f9772217538f
 -     name: vless_104.18.32.47_0
       server: 104.18.32.47
       port: 0
@@ -1444,8 +1527,21 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: media.v2.ObjectService
--     name: vless_168.113.140.125_0
-      server: 168.113.140.125
+-     name: vless_196.240.4.23_0
+      server: 196.240.4.23
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7c22b419-0b90-4cde-a197-88fc6a7aaeef
+      tls: true
+      servername: 7c22b419.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
+-     name: vless_89.208.211.44_0
+      server: 89.208.211.44
       port: 0
       udp: true
       type: vless
@@ -1457,16 +1553,19 @@ proxies:
       xhttp-opts:
         path: /
         host: ""
--     name: vless_151.123.187.104_0
-      server: 151.123.187.104
+-     name: vless_196.240.4.23_0
+      server: 196.240.4.23
       port: 0
       udp: true
       type: vless
-      uuid: 832dcbe6-b4cc-4d5d-a96c-b5d60b96f9eb
-      flow: xtls-rprx-vision
+      uuid: 842932c4-0abc-49b0-8110-9a0f5340f6dd
       tls: true
-      servername: comfort.dombyt.uk
+      servername: 842932c4.ferrin.uk
       client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
 -     name: vless_104.21.60.101_0
       server: 104.21.60.101
       port: 0
@@ -1671,58 +1770,71 @@ proxies:
       network: ws
       ws-opts:
         path: /pai50288
--     name: vless_168.113.142.223_0
-      server: 168.113.142.223
+-     name: vless_196.240.4.23_0
+      server: 196.240.4.23
       port: 0
       udp: true
       type: vless
-      uuid: 90cb13ce-b7c3-459a-bc97-72de31af6006
+      uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
       tls: true
-      servername: 90cb13ce.ferrin.uk
-      alpn: [h2]
+      servername: 96c7d0b7.ferrin.uk
       client-fingerprint: firefox
       network: xhttp
       xhttp-opts:
         path: /
         host: ""
--     name: vless_144.31.3.196_0
-      server: 144.31.3.196
+-     name: vless_196.240.4.23_0
+      server: 196.240.4.23
       port: 0
       udp: true
       type: vless
-      uuid: 9a8e012b-1752-4fcc-88ef-cfa69ee0a6fa
+      uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
       tls: true
-      servername: payableoffer.nemoi-self.co.uk
+      servername: 96c7d0b7.ferrin.uk
       client-fingerprint: firefox
-      network: ws
-      ws-opts:
+      network: xhttp
+      xhttp-opts:
+        path: /fr
+        host: ""
+-     name: vless_196.240.5.24_0
+      server: 196.240.5.24
+      port: 0
+      udp: true
+      type: vless
+      uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+      tls: true
+      servername: 96c7d0b7.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
         path: /
--     name: vless_130.12.168.221_0
-      server: 130.12.168.221
+        host: ""
+-     name: vless_196.240.5.24_0
+      server: 196.240.5.24
       port: 0
       udp: true
       type: vless
-      uuid: 9cdf568d-cffe-458b-a7c1-ffd2883da837
-      flow: xtls-rprx-vision
+      uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
       tls: true
-      servername: cloud.firstbot.uk
+      servername: 96c7d0b7.ferrin.uk
       client-fingerprint: firefox
-      reality-opts:
-        public-key: HruTw5qoUm1yN0fz9vbPuV68WoF2DwzL_3J2Q9hEewc
-        short-id: ""
--     name: vless_185.90.62.62_0
-      server: 185.90.62.62
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
+-     name: "vless_196.240.5.24:443?type=xhttp&security=tls&fp=firefox&sni=96c7d0b7.ferrin.uk&path=/lv&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\"_0"
+      server: "196.240.5.24:443?type=xhttp&security=tls&fp=firefox&sni=96c7d0b7.ferrin.uk&path=/lv&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\""
       port: 0
       udp: true
       type: vless
-      uuid: 9cdf568d-cffe-458b-a7c1-ffd2883da837
-      flow: xtls-rprx-vision
+      uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
       tls: true
-      servername: cloud.dx4.uk
+      servername: 96c7d0b7.ferrin.uk
       client-fingerprint: firefox
-      reality-opts:
-        public-key: DFzIMZB5h6eCSyLMTyVm0PWLp2DbTJTURu0WwvpHMkg
-        short-id: ""
+      network: xhttp
+      xhttp-opts:
+        path: /lv
+        host: ""
 -     name: vless_91.103.140.11_0
       server: 91.103.140.11
       port: 0
@@ -1747,21 +1859,19 @@ proxies:
       reality-opts:
         public-key: RcXsA7OGsbBAG_4Xs5jQ1YaLlq3oglNHEvyRphqbHko
         short-id: a044
--     name: vless_46.229.243.179_0
-      server: 46.229.243.179
+-     name: vless_89.208.211.44_0
+      server: 89.208.211.44
       port: 0
       udp: true
       type: vless
-      uuid: ab5f5575-0c76-460c-b2b3-447eee049c25
+      uuid: a7db48c8-f072-4dac-ac17-32eb6f04d11d
       tls: true
-      servername: freedompiece.riseapps.uk
+      servername: a7db48c8.ferrin.uk
       client-fingerprint: firefox
-      reality-opts:
-        public-key: FD9SZdOz-9kGA4hFRzNPLCCmI76t31w6pCX69YWGckU
-        short-id: 0f17d846751676df
-      network: grpc
-      grpc-opts:
-        grpc-service-name: rise-grpc
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
 -     name: vless_66.235.200.21_0
       server: 66.235.200.21
       port: 0
@@ -1810,45 +1920,196 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: irdiplomacy.ir.tehrantimes.com.irna.ir.tasnimnews.com.ifpnews.com.tabnak.ir.donya-e-eqtesad.com
--     name: vless_196.240.4.21_0
-      server: 196.240.4.21
+-     name: vless_196.198.111.198_0
+      server: 196.198.111.198
       port: 0
       udp: true
       type: vless
-      uuid: ad6d0d32-04dc-4b84-8177-60bb56df2fbb
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision-udp443
       tls: true
-      servername: ad6d0d32.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: api.ferrin.uk
--     name: vless_196.240.6.117_0
-      server: 196.240.6.117
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
       port: 0
       udp: true
       type: vless
-      uuid: ad6d0d32-04dc-4b84-8177-60bb56df2fbb
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
       tls: true
-      servername: ad6d0d32.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_212.233.89.105_0
-      server: 212.233.89.105
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: edge
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
       port: 0
       udp: true
       type: vless
-      uuid: ad6d0d32-04dc-4b84-8177-60bb56df2fbb
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
       tls: true
-      servername: ad6d0d32.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: edge
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: edge
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: edge
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: edge
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
+-     name: vless_196.198.111.212_0
+      server: 196.198.111.212
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: edge
+-     name: vless_196.198.111.213_0
+      server: 196.198.111.213
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: edge
 -     name: vless_196.198.111.229_0
       server: 196.198.111.229
       port: 0
@@ -1858,26 +2119,36 @@ proxies:
       flow: xtls-rprx-vision
       tls: true
       servername: 6b128932-v4.cervantes.org.uk
+      alpn: [h2]
       client-fingerprint: edge
--     name: vless_5.59.204.82_0
-      server: 5.59.204.82
+-     name: vless_196.198.111.229_0
+      server: 196.198.111.229
       port: 0
       udp: true
       type: vless
       uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
       flow: xtls-rprx-vision
       tls: true
-      servername: id-6b128932.adhil.uk
-      client-fingerprint: edge
--     name: vless_103.246.248.22_0
-      server: 103.246.248.22
+      servername: 6b128932-v4.cervantes.org.uk
+-     name: vless_196.198.111.229_0
+      server: 196.198.111.229
       port: 0
       udp: true
       type: vless
-      uuid: b2c594ae-dd17-4221-9580-b4f5a8794255
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
       tls: true
-      servername: pl.slopworks.co.uk
-      client-fingerprint: firefox
+      servername: 6b128932-v4.cervantes.org.uk
+-     name: vless_196.198.111.229_0
+      server: 196.198.111.229
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
 -     name: vless_107.150.93.14_0
       server: 107.150.93.14
       port: 0
@@ -1996,18 +2267,57 @@ proxies:
       flow: xtls-rprx-vision
       tls: true
       servername: api-6ad3c751.adhil.uk
--     name: vless_66.90.92.141_0
-      server: 66.90.92.141
+-     name: vless_64.49.15.180_0
+      server: 64.49.15.180
+      port: 0
+      udp: true
+      type: vless
+      uuid: b56a7590-d6fc-461f-8bbf-bbaa02e33747
+      flow: xtls-rprx-vision
+      tls: true
+      servername: tajomk.co.uk
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: 5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU
+        short-id: 8f1672adae6b9a11
+-     name: vless_89.208.211.44_0
+      server: 89.208.211.44
       port: 0
       udp: true
       type: vless
       uuid: b5d2e38d-8125-4f52-8d58-f00c69e8f95f
       tls: true
       servername: b5d2e38d.ferrin.uk
-      client-fingerprint: safari
+      client-fingerprint: firefox
       network: xhttp
       xhttp-opts:
         path: /
+        host: ""
+-     name: "vless_196.240.4.23:443?type=xhttp&security=tls&fp=firefox&sni=b715fa35.ferrin.uk&path=/lv&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\"_0"
+      server: "196.240.4.23:443?type=xhttp&security=tls&fp=firefox&sni=b715fa35.ferrin.uk&path=/lv&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\""
+      port: 0
+      udp: true
+      type: vless
+      uuid: b715fa35-ecc9-4b7e-8b6b-dbc48f6d12ee
+      tls: true
+      servername: b715fa35.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /lv
+        host: ""
+-     name: "vless_66.90.93.75:443?type=xhttp&security=tls&fp=safari&sni=b715fa35.ferrin.uk&path=/de&mode=stream-one&extra={\"xmux\":{\"maxConnections\":1,\"maxReuseTimes\"_0"
+      server: "66.90.93.75:443?type=xhttp&security=tls&fp=safari&sni=b715fa35.ferrin.uk&path=/de&mode=stream-one&extra={\"xmux\":{\"maxConnections\":1,\"maxReuseTimes\""
+      port: 0
+      udp: true
+      type: vless
+      uuid: b715fa35-ecc9-4b7e-8b6b-dbc48f6d12ee
+      tls: true
+      servername: b715fa35.ferrin.uk
+      client-fingerprint: safari
+      network: xhttp
+      xhttp-opts:
+        path: /de
         host: ""
 -     name: vless_104.17.227.60_0
       server: 104.17.227.60
@@ -2022,6 +2332,19 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: VM9JThTUmfBox4IUADVrA
+-     name: vless_196.240.4.23_0
+      server: 196.240.4.23
+      port: 0
+      udp: true
+      type: vless
+      uuid: cbe70612-893d-4cfb-b002-39068ea0d991
+      tls: true
+      servername: cbe70612.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
 -     name: vless_188.114.98.0_0
       server: 188.114.98.0
       port: 0
@@ -2063,7 +2386,7 @@ proxies:
       uuid: e47a6dd6-77ba-4752-9c26-0ae8e7d51e72
       tls: true
       servername: slopworks.co.uk
-      client-fingerprint: chrome
+      client-fingerprint: firefox
 -     name: vless_107.150.93.43_0
       server: 107.150.93.43
       port: 0
@@ -2077,134 +2400,15 @@ proxies:
       xhttp-opts:
         path: /
         host: ""
--     name: vless_196.240.4.19_0
-      server: 196.240.4.19
-      port: 0
-      udp: true
-      type: vless
-      uuid: ef99acd0-1bef-4d4a-a79d-d0431a3e32f6
-      tls: true
-      servername: ef99acd0.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_196.240.4.19_0
-      server: 196.240.4.19
-      port: 0
-      udp: true
-      type: vless
-      uuid: ef99acd0-1bef-4d4a-a79d-d0431a3e32f6
-      tls: true
-      servername: ef99acd0.ferrin.uk
-      alpn: [h2]
-      client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: "/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
-        host: ""
--     name: vless_196.240.4.19_0
-      server: 196.240.4.19
-      port: 0
-      udp: true
-      type: vless
-      uuid: ef99acd0-1bef-4d4a-a79d-d0431a3e32f6
-      tls: true
-      servername: ef99acd0.ferrin.uk
-      alpn: [h2]
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_196.240.4.19_0
-      server: 196.240.4.19
-      port: 0
-      udp: true
-      type: vless
-      uuid: ef99acd0-1bef-4d4a-a79d-d0431a3e32f6
-      tls: true
-      servername: ef99acd0.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_196.240.4.19_0
-      server: 196.240.4.19
-      port: 0
-      udp: true
-      type: vless
-      uuid: ef99acd0-1bef-4d4a-a79d-d0431a3e32f6
-      tls: true
-      servername: ef99acd0.ferrin.uk
-      client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_196.240.4.19_0
-      server: 196.240.4.19
-      port: 0
-      udp: true
-      type: vless
-      uuid: ef99acd0-1bef-4d4a-a79d-d0431a3e32f6
-      tls: true
-      servername: ef99acd0.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_196.240.4.19_0
-      server: 196.240.4.19
-      port: 0
-      udp: true
-      type: vless
-      uuid: ef99acd0-1bef-4d4a-a79d-d0431a3e32f6
-      tls: true
-      servername: ef99acd0.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_196.240.6.116_0
-      server: 196.240.6.116
-      port: 0
-      udp: true
-      type: vless
-      uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
-      tls: true
-      servername: f961f022.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_196.240.6.116_0
-      server: 196.240.6.116
-      port: 0
-      udp: true
-      type: vless
-      uuid: fcf62c3d-55b3-458a-a610-4a2a1fafab24
-      tls: true
-      servername: fcf62c3d.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_66.90.92.140_0
-      server: 66.90.92.140
+-     name: vless_89.208.211.44_0
+      server: 89.208.211.44
       port: 0
       udp: true
       type: vless
       uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
       tls: true
       servername: fedcf544.ferrin.uk
-      client-fingerprint: safari
+      client-fingerprint: firefox
       network: xhttp
       xhttp-opts:
         path: /
@@ -2212,7 +2416,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [trojan_104.21.47.176_0, trojan_104.17.228.60_0, trojan_104.16.201.94_0, vless_196.240.6.116_0, vless_66.90.92.140_0, vless_165.231.157.126_0, vless_165.231.157.126_0, vless_165.231.157.126_0, vless_165.231.157.150_0, vless_165.231.177.60_0, vless_165.231.177.60_0, vless_165.231.193.54_0, vless_165.231.193.54_0, vless_196.198.111.130_0, "vless_196.198.111.130:443?mode=auto&security=tls&encryption=none&extra={\"xmux\":{\"maxConnections\":1,\"maxReuseTimes\"_0", vless_196.198.111.146_0, vless_196.198.111.146_0, vless_196.198.111.179_0, vless_196.198.111.179_0, vless_104.17.121.71_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_66.90.92.141_0, vless_104.17.148.22_0, vless_45.131.210.125_0, vless_94.249.165.11_0, vless_94.249.165.11_0, vless_104.17.121.253_0, vless_104.17.121.253_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_212.64.210.109_0, vless_66.33.22.232_0, vless_66.33.22.232_0, vless_66.33.22.232_0, vless_66.90.92.140_0, vless_104.18.36.24_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_196.240.5.19_0, vless_196.240.5.19_0, vless_196.240.5.19_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_196.240.6.117_0, vless_66.90.92.141_0, vless_8.6.112.0_0, vless_8.6.112.0_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_104.18.32.47_0, vless_104.17.121.37_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_172.67.153.156_0, vless_172.67.153.156_0, vless_172.67.153.156_0, vless_172.67.153.156_0, vless_45.131.209.130_0, vless_45.131.209.130_0, vless_196.240.6.116_0, vless_107.150.93.6_0, vless_196.240.6.116_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_144.31.128.182_0, vless_194.60.228.97_0, vless_194.60.228.97_0, vless_194.60.228.97_0, vless_194.60.228.97_0, vless_87.248.149.50_0, vless_87.248.149.50_0, vless_165.231.99.52_0, vless_165.231.99.52_0, vless_196.240.6.116_0, vless_165.231.177.114_0, vless_165.231.177.114_0, vless_165.231.177.114_0, vless_165.231.177.114_0, vless_165.231.177.114_0, vless_165.231.177.114_0, vless_165.231.177.50_0, vless_193.163.203.6_0, vless_66.90.92.140_0, vless_80.66.78.227_0, vless_80.66.78.227_0, vless_80.66.78.227_0, vless_80.66.78.227_0, vless_80.66.78.227_0, vless_80.66.78.227_0, vless_80.66.78.227_0, vless_104.18.32.47_0, vless_131.123.31.161_0, vless_168.113.140.125_0, vless_151.123.187.104_0, vless_104.21.60.101_0, vless_104.21.60.101_0, vless_172.67.195.196_0, vless_172.67.195.196_0, vless_172.67.195.196_0, vless_172.67.195.196_0, vless_188.114.97.6_0, vless_188.114.97.6_0, "vless_188.114.97.6:443?mode=stream-up&path=/3a6b3b038ea34622bd1e13ec5798ab03&security=tls&alpn=h2&encryption=none&insecure=0&host=s3.bamans.uk&fp=chrome&ech=cloudflare-ech.com+udp_0", vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_172.67.153.156_0, vless_188.114.97.6_0, vless_188.114.97.6_0, vless_188.114.98.0_0, vless_168.113.142.223_0, vless_144.31.3.196_0, vless_130.12.168.221_0, vless_185.90.62.62_0, vless_91.103.140.11_0, vless_91.103.140.11_0, vless_46.229.243.179_0, vless_66.235.200.21_0, vless_66.235.200.40_0, vless_45.130.125.69_0, vless_45.130.125.69_0, vless_196.240.4.21_0, vless_196.240.6.117_0, vless_212.233.89.105_0, vless_196.198.111.229_0, vless_5.59.204.82_0, vless_103.246.248.22_0, vless_107.150.93.14_0, vless_107.150.93.22_0, vless_107.150.93.3_0, vless_107.150.93.43_0, vless_107.150.93.52_0, vless_196.198.111.107_0, vless_196.198.111.107_0, vless_196.198.111.138_0, vless_196.198.111.138_0, vless_196.198.111.138_0, vless_66.90.92.141_0, vless_104.17.227.60_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_66.90.92.93_0, vless_107.150.93.43_0, vless_196.240.4.19_0, vless_196.240.4.19_0, vless_196.240.4.19_0, vless_196.240.4.19_0, vless_196.240.4.19_0, vless_196.240.4.19_0, vless_196.240.4.19_0, vless_196.240.6.116_0, vless_196.240.6.116_0, vless_66.90.92.140_0]
+      proxies: [hys_144.31.2.113_0, trojan_104.21.47.176_0, trojan_104.17.228.60_0, trojan_104.16.201.94_0, vless_165.231.157.126_0, vless_165.231.157.126_0, vless_165.231.157.150_0, vless_165.231.157.150_0, vless_165.231.177.60_0, vless_165.231.177.60_0, vless_165.231.193.54_0, vless_196.198.111.130_0, "vless_196.198.111.130:443?mode=auto&security=tls&encryption=none&extra={\"xmux\":{\"maxConnections\":1,\"maxReuseTimes\"_0", vless_196.198.111.146_0, vless_196.198.111.146_0, vless_196.198.111.179_0, vless_196.198.111.179_0, vless_104.17.121.71_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_89.208.211.44_0, vless_104.17.148.22_0, vless_45.131.210.125_0, vless_196.240.4.23_0, vless_94.249.165.11_0, vless_94.249.165.11_0, vless_45.144.52.39_0, vless_104.17.121.253_0, vless_104.17.121.253_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_212.64.210.109_0, vless_66.33.22.232_0, vless_66.33.22.232_0, vless_66.33.22.232_0, vless_104.18.36.24_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_103.246.248.3_0, vless_103.246.248.3_0, vless_103.246.248.3_0, vless_103.246.248.3_0, vless_103.246.248.3_0, vless_103.246.248.3_0, vless_103.246.248.3_0, vless_103.246.248.3_0, vless_103.246.248.3_0, vless_103.246.248.3_0, vless_103.246.248.4_0, vless_144.31.2.185_0, vless_103.246.248.4_0, vless_66.90.105.163_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_23.227.38.142_0, vless_23.227.38.142_0, vless_23.227.38.45_0, vless_23.227.38.45_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_107.150.93.52_0, vless_144.31.2.113_0, vless_89.23.107.68_0, vless_8.6.112.0_0, vless_8.6.112.0_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_104.18.32.47_0, vless_196.240.4.22_0, vless_196.240.4.22_0, vless_196.240.4.22_0, vless_104.17.121.37_0, vless_185.147.27.71_0, vless_185.147.27.71_0, vless_196.240.4.23_0, "vless_196.240.4.23:443?type=xhttp&security=tls&fp=firefox&sni=53c95c5f.ferrin.uk&path=/ai&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\"_0", "vless_66.90.91.140:443?type=xhttp&security=tls&fp=firefox&sni=6b13ee80-53c95c5f.ferrin.uk&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\"_0", "vless_66.90.93.75:443?type=xhttp&security=tls&fp=safari&sni=53c95c5f.ferrin.uk&path=/de&mode=stream-one&extra={\"xmux\":{\"maxConnections\":1,\"maxReuseTimes\"_0", vless_89.208.211.44_0, "vless_89.208.211.44:443?type=xhttp&security=tls&fp=firefox&sni=53c95c5f.ferrin.uk&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\"_0", vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_172.67.153.156_0, vless_172.67.153.156_0, vless_172.67.153.156_0, vless_172.67.153.156_0, vless_45.131.209.130_0, vless_45.131.209.130_0, vless_107.150.93.6_0, vless_107.150.93.6_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_194.60.228.97_0, vless_194.60.228.97_0, vless_194.60.228.97_0, vless_87.248.149.50_0, vless_165.231.99.52_0, vless_165.231.99.52_0, vless_196.240.4.23_0, vless_89.208.211.44_0, vless_165.231.177.114_0, vless_165.231.177.114_0, vless_165.231.177.114_0, vless_165.231.177.114_0, vless_165.231.177.114_0, vless_165.231.177.114_0, vless_165.231.177.50_0, vless_193.163.203.6_0, vless_89.208.211.44_0, vless_104.18.32.47_0, vless_131.123.31.161_0, vless_196.240.4.23_0, vless_89.208.211.44_0, vless_196.240.4.23_0, vless_104.21.60.101_0, vless_104.21.60.101_0, vless_172.67.195.196_0, vless_172.67.195.196_0, vless_172.67.195.196_0, vless_172.67.195.196_0, vless_188.114.97.6_0, vless_188.114.97.6_0, "vless_188.114.97.6:443?mode=stream-up&path=/3a6b3b038ea34622bd1e13ec5798ab03&security=tls&alpn=h2&encryption=none&insecure=0&host=s3.bamans.uk&fp=chrome&ech=cloudflare-ech.com+udp_0", vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_172.67.153.156_0, vless_188.114.97.6_0, vless_188.114.97.6_0, vless_188.114.98.0_0, vless_196.240.4.23_0, vless_196.240.4.23_0, vless_196.240.5.24_0, vless_196.240.5.24_0, "vless_196.240.5.24:443?type=xhttp&security=tls&fp=firefox&sni=96c7d0b7.ferrin.uk&path=/lv&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\"_0", vless_91.103.140.11_0, vless_91.103.140.11_0, vless_89.208.211.44_0, vless_66.235.200.21_0, vless_66.235.200.40_0, vless_45.130.125.69_0, vless_45.130.125.69_0, vless_196.198.111.198_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.213_0, vless_196.198.111.229_0, vless_196.198.111.229_0, vless_196.198.111.229_0, vless_196.198.111.229_0, vless_107.150.93.14_0, vless_107.150.93.22_0, vless_107.150.93.3_0, vless_107.150.93.43_0, vless_107.150.93.52_0, vless_196.198.111.107_0, vless_196.198.111.107_0, vless_196.198.111.138_0, vless_196.198.111.138_0, vless_196.198.111.138_0, vless_64.49.15.180_0, vless_89.208.211.44_0, "vless_196.240.4.23:443?type=xhttp&security=tls&fp=firefox&sni=b715fa35.ferrin.uk&path=/lv&mode=stream-one&extra={\"xmux\":{\"hMaxReusableSecs\":\"1140-1260\",\"maxConnections\"_0", "vless_66.90.93.75:443?type=xhttp&security=tls&fp=safari&sni=b715fa35.ferrin.uk&path=/de&mode=stream-one&extra={\"xmux\":{\"maxConnections\":1,\"maxReuseTimes\"_0", vless_104.17.227.60_0, vless_196.240.4.23_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_66.90.92.93_0, vless_107.150.93.43_0, vless_89.208.211.44_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

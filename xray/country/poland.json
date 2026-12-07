@@ -53,14 +53,14 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_77.83.246.186_0",
+      "tag": "vless_82.40.62.188_0",
       "protocol": "vless",
       "settings": {
-        "address": "77.83.246.186",
+        "address": "82.40.62.188",
         "port": 0,
-        "id": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
+        "id": "1f97e774-b80e-4de3-be02-ac328c9dc331",
         "tls": "tls",
-        "encryption": "none"
+        "flow": "xtls-rprx-vision"
       },
       "streamSettings": {
         "security": "reality",
@@ -68,8 +68,61 @@
           "serverName": "www.wp.pl",
           "allowInsecure": false,
           "reality": {
-            "publicKey": "YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0",
-            "shortId": "764410aa"
+            "publicKey": "XSRY9BLEo0EZA6ZKOcvdYYDeFCF48P5DVJW_-3bEaQk",
+            "shortId": "a571962e33c1e04a"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_82.40.62.189_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "82.40.62.189",
+        "port": 0,
+        "id": "1f97e774-b80e-4de3-be02-ac328c9dc331",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.wp.pl",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "XSRY9BLEo0EZA6ZKOcvdYYDeFCF48P5DVJW_-3bEaQk",
+            "shortId": "a571962e33c1e04a"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_91.224.75.58_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "91.224.75.58",
+        "port": 0,
+        "id": "1f97e774-b80e-4de3-be02-ac328c9dc331",
+        "tls": "tls"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "wiadomosci.wp.pl",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "P4OSqXzDh2BUzoGsJm8rbR9Usdx-QmCdVrPSuhDL03U",
+            "shortId": "104a504f496f31f1"
           }
         },
         "network": "xhttp"
@@ -148,7 +201,9 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_77.83.246.186_0",
+          "vless_82.40.62.188_0",
+          "vless_82.40.62.189_0",
+          "vless_91.224.75.58_0",
           "vless_77.83.246.186_0"
         ],
         "strategy": {

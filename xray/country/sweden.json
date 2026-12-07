@@ -53,6 +53,32 @@
   ],
   "outbounds": [
     {
+      "tag": "vless_188.124.59.215_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "188.124.59.215",
+        "port": 0,
+        "id": "61ebf07c-755f-4093-96cf-9be14fa6079d",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.dn.se",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "1KY_jqa2yPLBEBa-3TG77zs4ak2zQLGul4eexxCueyI"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "vless_143.246.193.215_0",
       "protocol": "vless",
       "settings": {
@@ -73,6 +99,54 @@
           }
         },
         "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_46.246.97.245_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "46.246.97.245",
+        "port": 0,
+        "id": "84be60308f98488f91bcdbf78d4c5f8e",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "universityadmissions.se",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "rUTuh-f8bb9pRzYgcKyGthdtDqTr03flDDyX2ZJUaHQ",
+            "shortId": "aabbccdd"
+          }
+        },
+        "network": "xhttp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_104.18.26.94_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "104.18.26.94",
+        "port": 0,
+        "id": "989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf",
+        "tls": "none"
+      },
+      "streamSettings": {
+        "security": "none",
+        "network": "ws",
+        "wsSettings": {
+          "path": "/"
+        }
       },
       "mux": {
         "enabled": true,
@@ -121,7 +195,10 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_143.246.193.215_0"
+          "vless_188.124.59.215_0",
+          "vless_143.246.193.215_0",
+          "vless_46.246.97.245_0",
+          "vless_104.18.26.94_0"
         ],
         "strategy": {
           "type": "leastPing",

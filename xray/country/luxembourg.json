@@ -53,6 +53,33 @@
   ],
   "outbounds": [
     {
+      "tag": "vless_168.113.253.201_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "168.113.253.201",
+        "port": 0,
+        "id": "43366c9c-373a-4cf4-9a18-52357c13f99b",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "google.lu",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "SHIYN7zN9aFVxwKK-bIvDbhUgtHvlBhDi1qSl2sWwRw",
+            "shortId": "e7"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "vless_23.19.231.244_0",
       "protocol": "vless",
       "settings": {
@@ -150,6 +177,7 @@
       {
         "tag": "leastPing",
         "selector": [
+          "vless_168.113.253.201_0",
           "vless_23.19.231.244_0",
           "vless_23.19.231.244_0"
         ],
