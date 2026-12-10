@@ -110,7 +110,7 @@
       "settings": {
         "address": "216.24.57.1",
         "port": 0,
-        "id": "45ae0561-57b9-4ba4-986c-de4bbf878388",
+        "id": "2470c1c2-c301-4605-bcc9-b1035b290610",
         "tls": "tls",
         "encryption": "none"
       },
@@ -128,26 +128,22 @@
       }
     },
     {
-      "tag": "vless_2d72.donyumvps.tr_0",
+      "tag": "vless_render.com_0",
       "protocol": "vless",
       "settings": {
-        "address": "2d72.donyumvps.tr",
+        "address": "render.com",
         "port": 0,
-        "id": "6adfde3e-4c12-47ee-9f4a-319411b7bdd6",
+        "id": "2470c1c2-c301-4605-bcc9-b1035b290610",
         "tls": "tls",
         "encryption": "none"
       },
       "streamSettings": {
-        "security": "reality",
+        "security": "tls",
         "tlsSettings": {
-          "serverName": "www3.donyumvps.tr",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "60sY2ikAsShBKbYL9Y083dvfslJKhdNPvb6tzqIsrjk",
-            "shortId": "671cadfd"
-          }
+          "serverName": "us-cdn.nexavps.com.tr",
+          "allowInsecure": false
         },
-        "network": "tcp"
+        "network": "xhttp"
       },
       "mux": {
         "enabled": true,
@@ -341,6 +337,29 @@
       }
     },
     {
+      "tag": "vless_render.com_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "render.com",
+        "port": 0,
+        "id": "e328b4a8-ccb7-49f0-a471-f0bd0502c04d",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "us-cdn.nexavps.com.tr",
+          "allowInsecure": false
+        },
+        "network": "xhttp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -385,14 +404,15 @@
           "vless_162.159.136.234_0",
           "vless_194.76.18.253_0",
           "vless_216.24.57.1_0",
-          "vless_2d72.donyumvps.tr_0",
+          "vless_render.com_0",
           "vless_104.18.32.47_0",
           "vless_104.18.32.47_0",
           "vless_45.130.125.76_0",
           "vless_45.130.125.76_0",
           "vless_45.130.125.76_0",
           "vless_45.130.125.76_0",
-          "vless_104.21.20.192_0"
+          "vless_104.21.20.192_0",
+          "vless_render.com_0"
         ],
         "strategy": {
           "type": "leastPing",

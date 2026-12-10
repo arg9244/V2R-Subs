@@ -10,6 +10,17 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
+-     name: vless_43.160.251.110_0
+      server: 43.160.251.110
+      port: 0
+      udp: true
+      type: vless
+      uuid: 06b65903-406d-4a41-8463-6fd5c0ee7798
+      tls: true
+      servername: sn1.skylee5.cloudns.ch
+      network: ws
+      ws-opts:
+        path: /
 -     name: vless_43.169.18.179_0
       server: 43.169.18.179
       port: 0
@@ -22,19 +33,6 @@ proxies:
       network: ws
       ws-opts:
         path: /
--     name: vless_46.203.233.127_0
-      server: 46.203.233.127
-      port: 0
-      udp: true
-      type: vless
-      uuid: 3b41ca3b-c15e-4006-b5d2-6c582b3b7c03
-      flow: xtls-rprx-vision
-      tls: true
-      servername: decathlon.ch
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA
-        short-id: 72977fa4
 -     name: vless_46.203.233.127_0
       server: 46.203.233.127
       port: 0
@@ -494,36 +492,10 @@ proxies:
       network: ws
       ws-opts:
         path: /sg-melbi
--     name: vless_78.108.56.87_0
-      server: 78.108.56.87
-      port: 0
-      udp: true
-      type: vless
-      uuid: d6517c1d-f348-4435-a82d-a8c0f6ceef5a
-      flow: xtls-rprx-vision
-      tls: true
-      servername: www.swissix.ch
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: VtzCyg1PRvSAsvFBHdPgJ4xFgFao1vbxzuz04P5H9W8
-        short-id: 336d94e5bebb1f10
--     name: vless_78.108.56.87_0
-      server: 78.108.56.87
-      port: 0
-      udp: true
-      type: vless
-      uuid: d6517c1d-f348-4435-a82d-a8c0f6ceef5a
-      flow: xtls-rprx-vision
-      tls: true
-      servername: www.swissix.ch
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: VtzCyg1PRvSAsvFBHdPgJ4xFgFao1vbxzuz04P5H9W8
-        short-id: 336d94e5bebb1f10
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_43.169.18.179_0, vless_46.203.233.127_0, vless_46.203.233.127_0, vless_104.17.98.5_0, vless_188.114.97.6_0, vless_188.114.97.6_0, vless_188.114.97.6_0, vless_104.16.117.43_0, vless_104.16.117.43_0, vless_104.16.117.43_0, vless_104.16.117.43_0, vless_104.16.117.43_0, vless_104.16.117.43_0, vless_104.16.117.43_0, vless_104.16.79.73_0, vless_104.16.79.73_0, vless_104.16.79.73_0, vless_104.16.79.73_0, vless_104.16.79.73_0, "vless_104.16.79.73:443?path=/?TELEGRAM-leviconfigs?ed&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", "vless_104.16.79.73:443?path=/?TELEGRAM-leviconfigs?ed=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", "vless_104.16.79.73:443?path=/?TELEGRAM-leviconfigs_leviconfigs?ed=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", vless_104.16.79.73_0, vless_104.18.37.228_0, vless_104.18.37.228_0, vless_104.18.37.228_0, vless_104.18.37.228_0, "vless_104.18.37.228:443?path=/?TELEGRAM-leviconfigs?ed=2560&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", "vless_104.18.37.228:443?path=/?TELEGRAM-leviconfigs_leviconfigs?ed=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", vless_172.66.44.97_0, vless_172.66.44.97_0, vless_172.66.44.97_0, vless_172.66.44.97_0, vless_172.66.44.97_0, vless_172.66.44.97_0, vless_172.66.44.97_0, vless_172.66.44.97_0, "vless_172.66.44.97:443?path=/?TELEGRAM-leviconfigs?ed=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", "vless_172.66.44.97:443?path=/?TELEGRAM-leviconfigs_leviconfigs?ed=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", "vless_172.66.44.97:443?path=/sg-melbi/=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", vless_172.66.44.97_0, vless_208.103.161.32_0, vless_208.103.161.32_0, vless_78.108.56.87_0, vless_78.108.56.87_0]
+      proxies: [vless_43.160.251.110_0, vless_43.169.18.179_0, vless_46.203.233.127_0, vless_104.17.98.5_0, vless_188.114.97.6_0, vless_188.114.97.6_0, vless_188.114.97.6_0, vless_104.16.117.43_0, vless_104.16.117.43_0, vless_104.16.117.43_0, vless_104.16.117.43_0, vless_104.16.117.43_0, vless_104.16.117.43_0, vless_104.16.117.43_0, vless_104.16.79.73_0, vless_104.16.79.73_0, vless_104.16.79.73_0, vless_104.16.79.73_0, vless_104.16.79.73_0, "vless_104.16.79.73:443?path=/?TELEGRAM-leviconfigs?ed&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", "vless_104.16.79.73:443?path=/?TELEGRAM-leviconfigs?ed=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", "vless_104.16.79.73:443?path=/?TELEGRAM-leviconfigs_leviconfigs?ed=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", vless_104.16.79.73_0, vless_104.18.37.228_0, vless_104.18.37.228_0, vless_104.18.37.228_0, vless_104.18.37.228_0, "vless_104.18.37.228:443?path=/?TELEGRAM-leviconfigs?ed=2560&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", "vless_104.18.37.228:443?path=/?TELEGRAM-leviconfigs_leviconfigs?ed=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", vless_172.66.44.97_0, vless_172.66.44.97_0, vless_172.66.44.97_0, vless_172.66.44.97_0, vless_172.66.44.97_0, vless_172.66.44.97_0, vless_172.66.44.97_0, vless_172.66.44.97_0, "vless_172.66.44.97:443?path=/?TELEGRAM-leviconfigs?ed=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", "vless_172.66.44.97:443?path=/?TELEGRAM-leviconfigs_leviconfigs?ed=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", "vless_172.66.44.97:443?path=/sg-melbi/=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0", vless_172.66.44.97_0, vless_208.103.161.32_0, vless_208.103.161.32_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

@@ -13,6 +13,26 @@
   ],
   "outbounds": [
     {
+      "tag": "vless_43.160.251.110_0",
+      "server": "43.160.251.110",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "06b65903-406d-4a41-8463-6fd5c0ee7798",
+      "tls": {
+        "enabled": true,
+        "server_name": "sn1.skylee5.cloudns.ch"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
       "tag": "vless_43.169.18.179_0",
       "server": "43.169.18.179",
       "server_port": 0,
@@ -34,27 +54,6 @@
         "enabled": true,
         "max_connections": 8,
         "max_streams": 8
-      }
-    },
-    {
-      "tag": "vless_46.203.233.127_0",
-      "server": "46.203.233.127",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "3b41ca3b-c15e-4006-b5d2-6c582b3b7c03",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "decathlon.ch",
-        "reality": {
-          "enabled": true,
-          "public_key": "uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA",
-          "short_id": "72977fa4"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
       }
     },
     {
@@ -909,53 +908,11 @@
       }
     },
     {
-      "tag": "vless_78.108.56.87_0",
-      "server": "78.108.56.87",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.swissix.ch",
-        "reality": {
-          "enabled": true,
-          "public_key": "VtzCyg1PRvSAsvFBHdPgJ4xFgFao1vbxzuz04P5H9W8",
-          "short_id": "336d94e5bebb1f10"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "vless_78.108.56.87_0",
-      "server": "78.108.56.87",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.swissix.ch",
-        "reality": {
-          "enabled": true,
-          "public_key": "VtzCyg1PRvSAsvFBHdPgJ4xFgFao1vbxzuz04P5H9W8",
-          "short_id": "336d94e5bebb1f10"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
+        "vless_43.160.251.110_0",
         "vless_43.169.18.179_0",
-        "vless_46.203.233.127_0",
         "vless_46.203.233.127_0",
         "vless_104.17.98.5_0",
         "vless_188.114.97.6_0",
@@ -996,9 +953,7 @@
         "vless_172.66.44.97:443?path=/sg-melbi/=512&security=tls&encryption=none&insecure=0&host=josni.hoyes.cloudns.ch&ech=ip.gs+udp_0",
         "vless_172.66.44.97_0",
         "vless_208.103.161.32_0",
-        "vless_208.103.161.32_0",
-        "vless_78.108.56.87_0",
-        "vless_78.108.56.87_0"
+        "vless_208.103.161.32_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",

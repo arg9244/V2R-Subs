@@ -39,7 +39,7 @@ proxies:
       port: 0
       udp: true
       type: vless
-      uuid: 45ae0561-57b9-4ba4-986c-de4bbf878388
+      uuid: 2470c1c2-c301-4605-bcc9-b1035b290610
       tls: true
       servername: us-cdn.nexavps.com.tr
       client-fingerprint: chrome
@@ -47,18 +47,19 @@ proxies:
       xhttp-opts:
         path: /usx-7q4n8w
         host: us-cdn.nexavps.com.tr
--     name: vless_2d72.donyumvps.tr_0
-      server: 2d72.donyumvps.tr
+-     name: vless_render.com_0
+      server: render.com
       port: 0
       udp: true
       type: vless
-      uuid: 6adfde3e-4c12-47ee-9f4a-319411b7bdd6
+      uuid: 2470c1c2-c301-4605-bcc9-b1035b290610
       tls: true
-      servername: www3.donyumvps.tr
+      servername: us-cdn.nexavps.com.tr
       client-fingerprint: chrome
-      reality-opts:
-        public-key: 60sY2ikAsShBKbYL9Y083dvfslJKhdNPvb6tzqIsrjk
-        short-id: 671cadfd
+      network: xhttp
+      xhttp-opts:
+        path: /usx-7q4n8w
+        host: us-cdn.nexavps.com.tr
 -     name: vless_104.18.32.47_0
       server: 104.18.32.47
       port: 0
@@ -142,10 +143,23 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: xzy
+-     name: vless_render.com_0
+      server: render.com
+      port: 0
+      udp: true
+      type: vless
+      uuid: e328b4a8-ccb7-49f0-a471-f0bd0502c04d
+      tls: true
+      servername: us-cdn.nexavps.com.tr
+      client-fingerprint: chrome
+      network: xhttp
+      xhttp-opts:
+        path: /usx-7q4n8w
+        host: us-cdn.nexavps.com.tr
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_162.159.136.234_0, vless_194.76.18.253_0, vless_216.24.57.1_0, vless_2d72.donyumvps.tr_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_104.21.20.192_0]
+      proxies: [vless_162.159.136.234_0, vless_194.76.18.253_0, vless_216.24.57.1_0, vless_render.com_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_104.21.20.192_0, vless_render.com_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

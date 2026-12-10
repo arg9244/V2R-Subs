@@ -53,29 +53,79 @@
   ],
   "outbounds": [
     {
+      "tag": "trojan_time.is_0",
+      "protocol": "trojan",
+      "settings": {
+        "address": "time.is",
+        "port": 0,
+        "password": "22367c45-f6c4-4ca8-1d52-d9787d7bbe91",
+        "level": 0
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "cm3-bpg.filegear-sg.me",
+          "allowInsecure": false
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "vless_time.is_0",
       "protocol": "vless",
       "settings": {
         "address": "time.is",
         "port": 0,
-        "id": "3dfdc1ed-9986-48b1-a700-4830bbbde2a0",
+        "id": "06e4425e-a8cb-4b63-929f-2105604ab0a9",
         "tls": "tls",
-        "encryption": "mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY"
+        "encryption": "none"
       },
       "streamSettings": {
         "security": "tls",
         "tlsSettings": {
-          "serverName": "rnus1.466688.xyz",
+          "serverName": "jk.ylka.dpdns.org",
+          "allowInsecure": false
+        },
+        "network": "ws",
+        "wsSettings": {
+          "path": "/?ed=2560&prot_type=vless"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_time.is_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "time.is",
+        "port": 0,
+        "id": "d195909a-eff4-489d-a261-955b904894cb",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "fREE.sERVer6PeeKCOnFIG.wOrkErs.dEv.",
           "alpn": {
             "alpn": [
+              "h3",
               "h2",
-              "http/1.1",
-              "h3"
+              "http/1.1"
             ]
           },
           "allowInsecure": false
         },
-        "network": "xhttp"
+        "network": "ws",
+        "wsSettings": {
+          "path": "/eyJqdW5rIjoieUhYMWhoZEVEIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19?ed=2560"
+        }
       },
       "mux": {
         "enabled": true,
@@ -124,6 +174,8 @@
       {
         "tag": "leastPing",
         "selector": [
+          "trojan_time.is_0",
+          "vless_time.is_0",
           "vless_time.is_0"
         ],
         "strategy": {

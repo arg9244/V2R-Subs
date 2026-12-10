@@ -13,20 +13,51 @@
   ],
   "outbounds": [
     {
+      "tag": "trojan_time.is_0",
+      "server": "time.is",
+      "server_port": 0,
+      "type": "trojan",
+      "password": "22367c45-f6c4-4ca8-1d52-d9787d7bbe91",
+      "tls": {
+        "enabled": true,
+        "server_name": "cm3-bpg.filegear-sg.me"
+      }
+    },
+    {
       "tag": "vless_time.is_0",
       "server": "time.is",
       "server_port": 0,
       "type": "vless",
-      "uuid": "3dfdc1ed-9986-48b1-a700-4830bbbde2a0",
+      "uuid": "06e4425e-a8cb-4b63-929f-2105604ab0a9",
       "tls": {
         "enabled": true,
-        "server_name": "rnus1.466688.xyz",
+        "server_name": "jk.ylka.dpdns.org"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&prot_type=vless"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
+      "tag": "vless_time.is_0",
+      "server": "time.is",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "d195909a-eff4-489d-a261-955b904894cb",
+      "tls": {
+        "enabled": true,
+        "server_name": "fREE.sERVer6PeeKCOnFIG.wOrkErs.dEv.",
         "alpn": {
           "enabled": true,
           "protocols": [
+            "h3",
             "h2",
-            "http/1.1",
-            "h3"
+            "http/1.1"
           ]
         },
         "utls": {
@@ -35,18 +66,21 @@
         }
       },
       "transport": {
-        "type": "http",
-        "method": "POST",
-        "path": "/secure-xhttp?https://t.me/QiangLieTuiJian",
-        "headers": {
-          "Host": "rnus1.466688.xyz"
-        }
+        "type": "ws",
+        "path": "/eyJqdW5rIjoieUhYMWhoZEVEIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19?ed=2560"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
       }
     },
     {
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
+        "trojan_time.is_0",
+        "vless_time.is_0",
         "vless_time.is_0"
       ],
       "url": "https://www.gstatic.com/generate_204",

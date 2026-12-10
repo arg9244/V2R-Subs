@@ -53,19 +53,20 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_www.true.th_0",
+      "tag": "vless_aisplay.ais.co.th_0",
       "protocol": "vless",
       "settings": {
-        "address": "www.true.th",
+        "address": "aisplay.ais.co.th",
         "port": 0,
-        "id": "63ae5b68-f6f8-432e-b440-d975053cfbc2",
-        "tls": "none"
+        "id": "32fd1872-8ab2-44b8-ea16-183924347c12",
+        "tls": "none",
+        "encryption": "none"
       },
       "streamSettings": {
         "security": "none",
         "network": "ws",
         "wsSettings": {
-          "path": "/than"
+          "path": "/hag"
         }
       },
       "mux": {
@@ -74,20 +75,80 @@
       }
     },
     {
-      "tag": "vless_www.true.th_0",
+      "tag": "vless_aisplay.ais.co.th_0",
       "protocol": "vless",
       "settings": {
-        "address": "www.true.th",
+        "address": "aisplay.ais.co.th",
         "port": 0,
-        "id": "7ce54bb3-d612-4aa7-be08-089d3c461d53",
-        "tls": "tls"
+        "id": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
+        "tls": "none",
+        "encryption": "none"
       },
       "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "d1yxsk0zprgivr.cloudfront.net",
-          "allowInsecure": false
-        },
+        "security": "none",
+        "network": "ws",
+        "wsSettings": {
+          "path": "/zaya"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_aisplay.ais.co.th_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "aisplay.ais.co.th",
+        "port": 0,
+        "id": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
+        "tls": "none"
+      },
+      "streamSettings": {
+        "security": "none",
+        "network": "ws",
+        "wsSettings": {
+          "path": "/"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_aisplay.ais.co.th_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "aisplay.ais.co.th",
+        "port": 0,
+        "id": "fdc365c0-74bf-4b7e-960c-21f5975127be",
+        "tls": "none"
+      },
+      "streamSettings": {
+        "security": "none",
+        "network": "ws",
+        "wsSettings": {
+          "path": "/atm"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_aisplay.ais.co.th_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "aisplay.ais.co.th",
+        "port": 0,
+        "id": "fdc365c0-74bf-4b7e-960c-21f5975127be",
+        "tls": "none"
+      },
+      "streamSettings": {
+        "security": "none",
         "network": "ws",
         "wsSettings": {
           "path": "/"
@@ -140,8 +201,11 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_www.true.th_0",
-          "vless_www.true.th_0"
+          "vless_aisplay.ais.co.th_0",
+          "vless_aisplay.ais.co.th_0",
+          "vless_aisplay.ais.co.th_0",
+          "vless_aisplay.ais.co.th_0",
+          "vless_aisplay.ais.co.th_0"
         ],
         "strategy": {
           "type": "leastPing",

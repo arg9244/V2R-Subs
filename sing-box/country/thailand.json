@@ -13,14 +13,14 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_www.true.th_0",
-      "server": "www.true.th",
+      "tag": "vless_aisplay.ais.co.th_0",
+      "server": "aisplay.ais.co.th",
       "server_port": 0,
       "type": "vless",
-      "uuid": "63ae5b68-f6f8-432e-b440-d975053cfbc2",
+      "uuid": "32fd1872-8ab2-44b8-ea16-183924347c12",
       "transport": {
         "type": "ws",
-        "path": "/than"
+        "path": "/hag"
       },
       "multiplex": {
         "enabled": true,
@@ -29,19 +29,59 @@
       }
     },
     {
-      "tag": "vless_www.true.th_0",
-      "server": "www.true.th",
+      "tag": "vless_aisplay.ais.co.th_0",
+      "server": "aisplay.ais.co.th",
       "server_port": 0,
       "type": "vless",
-      "uuid": "7ce54bb3-d612-4aa7-be08-089d3c461d53",
-      "tls": {
-        "enabled": true,
-        "server_name": "d1yxsk0zprgivr.cloudfront.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
+      "transport": {
+        "type": "ws",
+        "path": "/zaya"
       },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
+      "tag": "vless_aisplay.ais.co.th_0",
+      "server": "aisplay.ais.co.th",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
+      "tag": "vless_aisplay.ais.co.th_0",
+      "server": "aisplay.ais.co.th",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "fdc365c0-74bf-4b7e-960c-21f5975127be",
+      "transport": {
+        "type": "ws",
+        "path": "/atm"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
+      "tag": "vless_aisplay.ais.co.th_0",
+      "server": "aisplay.ais.co.th",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "fdc365c0-74bf-4b7e-960c-21f5975127be",
       "transport": {
         "type": "ws",
         "path": "/"
@@ -56,8 +96,11 @@
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
-        "vless_www.true.th_0",
-        "vless_www.true.th_0"
+        "vless_aisplay.ais.co.th_0",
+        "vless_aisplay.ais.co.th_0",
+        "vless_aisplay.ais.co.th_0",
+        "vless_aisplay.ais.co.th_0",
+        "vless_aisplay.ais.co.th_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",

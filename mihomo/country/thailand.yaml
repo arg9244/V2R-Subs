@@ -10,31 +10,55 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
--     name: vless_www.true.th_0
-      server: www.true.th
+-     name: vless_aisplay.ais.co.th_0
+      server: aisplay.ais.co.th
       port: 0
       udp: true
       type: vless
-      uuid: 63ae5b68-f6f8-432e-b440-d975053cfbc2
+      uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
       network: ws
       ws-opts:
-        path: /than
--     name: vless_www.true.th_0
-      server: www.true.th
+        path: /hag
+-     name: vless_aisplay.ais.co.th_0
+      server: aisplay.ais.co.th
       port: 0
       udp: true
       type: vless
-      uuid: 7ce54bb3-d612-4aa7-be08-089d3c461d53
-      tls: true
-      servername: d1yxsk0zprgivr.cloudfront.net
-      client-fingerprint: chrome
+      uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+      network: ws
+      ws-opts:
+        path: /zaya
+-     name: vless_aisplay.ais.co.th_0
+      server: aisplay.ais.co.th
+      port: 0
+      udp: true
+      type: vless
+      uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+      network: ws
+      ws-opts:
+        path: /
+-     name: vless_aisplay.ais.co.th_0
+      server: aisplay.ais.co.th
+      port: 0
+      udp: true
+      type: vless
+      uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
+      network: ws
+      ws-opts:
+        path: /atm
+-     name: vless_aisplay.ais.co.th_0
+      server: aisplay.ais.co.th
+      port: 0
+      udp: true
+      type: vless
+      uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
       network: ws
       ws-opts:
         path: /
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_www.true.th_0, vless_www.true.th_0]
+      proxies: [vless_aisplay.ais.co.th_0, vless_aisplay.ais.co.th_0, vless_aisplay.ais.co.th_0, vless_aisplay.ais.co.th_0, vless_aisplay.ais.co.th_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

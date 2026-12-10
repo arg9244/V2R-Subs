@@ -178,21 +178,6 @@
       }
     },
     {
-      "tag": "vless_2.28.112.108_0",
-      "server": "2.28.112.108",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "0014494c-3294-4800-88cd-7a7d9ff7fb9a",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.108.112.28.2.clients.your-server.de",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "tag": "vless_162.159.152.4_0",
       "server": "162.159.152.4",
       "server_port": 0,
@@ -415,44 +400,62 @@
       }
     },
     {
-      "tag": "vless_79.137.207.130_0",
-      "server": "79.137.207.130",
+      "tag": "vless_167.233.183.188_0",
+      "server": "167.233.183.188",
       "server_port": 0,
       "type": "vless",
-      "uuid": "1f4c983e-382c-d2fa-b2dc-7981f02b34de",
-      "flow": "xtls-rprx-vision",
+      "uuid": "152025c8-d7a0-409d-9e6b-781a5a03ecb9",
       "tls": {
         "enabled": true,
-        "server_name": "lvz.de",
-        "reality": {
+        "server_name": "static.108.112.28.2.clients.your-server.de",
+        "alpn": {
           "enabled": true,
-          "public_key": "5NHgGSXmIyLoslNxkfnH9ZUojx_WafjIhllNUEAhIwc",
-          "short_id": "ea7acce8b971"
+          "protocols": [
+            "h2",
+            "http/1.1"
+          ]
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "vless_79.137.207.130_0",
-      "server": "79.137.207.130",
+      "tag": "vless_167.233.183.188_0",
+      "server": "167.233.183.188",
       "server_port": 0,
       "type": "vless",
-      "uuid": "1f4c983e-382c-d2fa-b2dc-7981f02b34de",
-      "flow": "xtls-rprx-vision",
+      "uuid": "152025c8-d7a0-409d-9e6b-781a5a03ecb9",
       "tls": {
         "enabled": true,
-        "server_name": "lvz.de",
-        "reality": {
+        "server_name": "static.108.112.28.2.clients.your-server.de",
+        "alpn": {
           "enabled": true,
-          "public_key": "5NHgGSXmIyLoslNxkfnH9ZUojx_WafjIhllNUEAhIwc",
-          "short_id": "ea7acce8b971"
+          "protocols": [
+            "h2",
+            "http/1.1"
+          ]
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "vless_static.104.108.98.91.clients.your-server.de_0",
+      "server": "static.104.108.98.91.clients.your-server.de",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "18106ee2-4ca5-416d-a122-a3ab6217abf9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.153.244.31.2.clients.your-server.de",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
@@ -1045,6 +1048,52 @@
       }
     },
     {
+      "tag": "vless_chatgpt.com_0",
+      "server": "chatgpt.com",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "29187857-4a1f-4d1e-88eb-0016771e0dbb",
+      "tls": {
+        "enabled": true,
+        "server_name": "vless.hubp.de",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h3"
+          ]
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
+      "tag": "vless_62.238.77.47_0",
+      "server": "62.238.77.47",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "2d6904f6-ffa0-443c-8b25-ad6a0b450d1d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.62.173.31.2.clients.your-server.de",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
       "tag": "vless_104.16.122.175_0",
       "server": "104.16.122.175",
       "server_port": 0,
@@ -1101,82 +1150,23 @@
       }
     },
     {
-      "tag": "vless_2.28.138.224_0",
-      "server": "2.28.138.224",
+      "tag": "vless_185.194.29.177_0",
+      "server": "185.194.29.177",
       "server_port": 0,
       "type": "vless",
-      "uuid": "31db0105-2b73-4453-92d8-6ad5326aa26a",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "static.241.103.99.91.clients.your-server.de",
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "vless_2.28.138.224_0",
-      "server": "2.28.138.224",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "31db0105-2b73-4453-92d8-6ad5326aa26a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.241.103.99.91.clients.your-server.de",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "vless_78.18.7.104_0",
-      "server": "78.18.7.104",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "31db0105-2b73-4453-92d8-6ad5326aa26a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.107.217.233.167.clients.your-server.de",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "vless_78.18.7.104_0",
-      "server": "78.18.7.104",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "31db0105-2b73-4453-92d8-6ad5326aa26a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.107.217.233.167.clients.your-server.de",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "vless_78.18.7.104_0",
-      "server": "78.18.7.104",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "31db0105-2b73-4453-92d8-6ad5326aa26a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.107.217.233.167.clients.your-server.de",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       }
     },
@@ -1206,8 +1196,33 @@
       }
     },
     {
-      "tag": "vless_194.146.223.27:443?type=xhttp&security=reality&fp=firefox&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&sid=916f4eab&sni=www.hornbach.de&path=/x7k2m9qa&mode=auto&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0",
-      "server": "194.146.223.27:443?type=xhttp&security=reality&fp=firefox&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&sid=916f4eab&sni=www.hornbach.de&path=/x7k2m9qa&mode=auto&extra={\"mode\":\"auto\",\"xPaddingBytes\"",
+      "tag": "vless_194.146.223.27_0",
+      "server": "194.146.223.27",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/x7k2m9qa?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      }
+    },
+    {
+      "tag": "vless_194.146.223.27_0",
+      "server": "194.146.223.27",
       "server_port": 0,
       "type": "vless",
       "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
@@ -1228,6 +1243,331 @@
         "type": "http",
         "method": "POST",
         "path": "/x7k2m9qa"
+      }
+    },
+    {
+      "tag": "vless_194.146.223.27:443?mode=auto&path=/x7k2m9qa&security=reality&encryption=none&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0",
+      "server": "194.146.223.27:443?mode=auto&path=/x7k2m9qa&security=reality&encryption=none&extra={\"mode\":\"auto\",\"xPaddingBytes\"",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/x7k2m9qa"
+      }
+    },
+    {
+      "tag": "vless_194.146.223.27_0",
+      "server": "194.146.223.27",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/x7k2m9qa"
+      }
+    },
+    {
+      "tag": "vless_194.146.223.27_0",
+      "server": "194.146.223.27",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/x7k2m9qa"
+      }
+    },
+    {
+      "tag": "vless_195.96.132.231_0",
+      "server": "195.96.132.231",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "vless_195.96.132.231_0",
+      "server": "195.96.132.231",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "vless_195.96.132.231_0",
+      "server": "195.96.132.231",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/x7k2m9qa",
+        "headers": {
+          "Host": "195.96.132.231"
+        }
+      }
+    },
+    {
+      "tag": "vless_195.96.132.231_0",
+      "server": "195.96.132.231",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/x7k2m9qa"
+      }
+    },
+    {
+      "tag": "vless_195.96.132.231_0",
+      "server": "195.96.132.231",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/x7k2m9qa"
+      }
+    },
+    {
+      "tag": "vless_195.96.132.231_0",
+      "server": "195.96.132.231",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/x7k2m9qa"
+      }
+    },
+    {
+      "tag": "vless_89.34.219.104_0",
+      "server": "89.34.219.104",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/x7k2m9qa",
+        "headers": {
+          "Host": "89.34.219.104"
+        }
+      }
+    },
+    {
+      "tag": "vless_89.34.219.104_0",
+      "server": "89.34.219.104",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/x7k2m9qa",
+        "headers": {
+          "Host": "89.34.219.104"
+        }
+      }
+    },
+    {
+      "tag": "vless_89.34.219.104_0",
+      "server": "89.34.219.104",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/x7k2m9qa",
+        "headers": {
+          "Host": "89.34.219.104"
+        }
+      }
+    },
+    {
+      "tag": "vless_89.34.219.104_0",
+      "server": "89.34.219.104",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hornbach.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+          "short_id": "916f4eab"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       }
     },
     {
@@ -1377,38 +1717,6 @@
       }
     },
     {
-      "tag": "vless_65.109.250.27_0",
-      "server": "65.109.250.27",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "5ddcaaec-c8c2-4439-85d7-1b118fe239ec",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.27.250.109.65.clients.your-server.de",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "vless_65.109.255.98_0",
-      "server": "65.109.255.98",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "5ddcaaec-c8c2-4439-85d7-1b118fe239ec",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.98.255.109.65.clients.your-server.de",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "tag": "vless_27.50.48.8_0",
       "server": "27.50.48.8",
       "server_port": 0,
@@ -1431,6 +1739,36 @@
       "transport": {
         "type": "ws",
         "path": "/snippets/ip=tp50000.kr.proxyip.fgfw.eu.org:50000#TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI?ed=512"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
+      "tag": "vless_27.50.48.8_0",
+      "server": "27.50.48.8",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "602b380a-9fdf-4425-bc07-aae9a95cfc4b",
+      "tls": {
+        "enabled": true,
+        "server_name": "vless.hubp.de",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h3"
+          ]
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/"
       },
       "multiplex": {
         "enabled": true,
@@ -1497,38 +1835,6 @@
         "enabled": true,
         "max_connections": 8,
         "max_streams": 8
-      }
-    },
-    {
-      "tag": "vless_78.18.7.104_0",
-      "server": "78.18.7.104",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "67eb8624-ff09-40d1-aaab-b514fc1e638a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.107.217.233.167.clients.your-server.de",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "vless_167.233.217.107_0",
-      "server": "167.233.217.107",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "75db72b7-0b71-4663-9ba5-84d68201c4ee",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.107.217.233.167.clients.your-server.de",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
       }
     },
     {
@@ -1643,42 +1949,6 @@
       }
     },
     {
-      "tag": "vless_49.13.132.54_0",
-      "server": "49.13.132.54",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "8bc73eae-38eb-4d6b-8a63-855d1aa14cfa",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.54.132.13.49.clients.your-server.de",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "vless_45.145.56.178_0",
-      "server": "45.145.56.178",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "96a59dc3-226d-475c-89c5-3ef74d7f84a7",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloud.tu-ilmenau.de",
-        "reality": {
-          "enabled": true,
-          "public_key": "6tucjTON2xAIZXUXUdjgHQQ9q154n49B-jTB8M9Wd2s"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "tag": "vless_162.159.135.234_0",
       "server": "162.159.135.234",
       "server_port": 0,
@@ -1730,20 +2000,58 @@
       }
     },
     {
-      "tag": "vless_176.97.210.247_0",
-      "server": "176.97.210.247",
+      "tag": "vless_167.233.183.188_0",
+      "server": "167.233.183.188",
       "server_port": 0,
       "type": "vless",
-      "uuid": "a8e5585a-6020-4649-a364-c1ebf3a40548",
-      "flow": "xtls-rprx-vision",
+      "uuid": "a8743ff7-925b-4a25-880d-0efcd0bfb6c7",
       "tls": {
         "enabled": true,
-        "server_name": "tagderdeutscheneinheit.de",
-        "reality": {
+        "server_name": "static.108.112.28.2.clients.your-server.de",
+        "alpn": {
           "enabled": true,
-          "public_key": "0KDql59THS-DXg30wMR0QGgFB6rXARDhr8WoWyfVA2M",
-          "short_id": "6f0091ebe3029ebb"
+          "protocols": [
+            "h2",
+            "http/1.1"
+          ]
         },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "vless_2.28.112.108_0",
+      "server": "2.28.112.108",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "a8743ff7-925b-4a25-880d-0efcd0bfb6c7",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.108.112.28.2.clients.your-server.de",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2",
+            "http/1.1"
+          ]
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "vless_2.28.112.108_0",
+      "server": "2.28.112.108",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "a8743ff7-925b-4a25-880d-0efcd0bfb6c7",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.108.112.28.2.clients.your-server.de",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -1767,7 +2075,55 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "vless_2.31.173.62_0",
+      "server": "2.31.173.62",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "abafff30-9320-4d1c-b56f-de1a2de8cbc8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.54.132.13.49.clients.your-server.de",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "vless_2.31.207.134_0",
+      "server": "2.31.207.134",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "abafff30-9320-4d1c-b56f-de1a2de8cbc8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.107.217.233.167.clients.your-server.de",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "vless_5.161.17.97_0",
+      "server": "5.161.17.97",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "abafff30-9320-4d1c-b56f-de1a2de8cbc8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.62.173.31.2.clients.your-server.de",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         }
       }
     },
@@ -1835,60 +2191,58 @@
       }
     },
     {
-      "tag": "vless_91.99.108.252_0",
-      "server": "91.99.108.252",
+      "tag": "vless_89.221.203.195_0",
+      "server": "89.221.203.195",
       "server_port": 0,
       "type": "vless",
-      "uuid": "c4128967-9ba4-445d-a7aa-d38b4fed547a",
-      "flow": "xtls-rprx-vision",
+      "uuid": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
       "tls": {
         "enabled": true,
-        "server_name": "static.252.108.99.91.clients.your-server.de",
-        "alpn": {
+        "server_name": "www.telekom.de",
+        "reality": {
           "enabled": true,
-          "protocols": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "vless_91.99.108.252_0",
-      "server": "91.99.108.252",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "c4128967-9ba4-445d-a7aa-d38b4fed547a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.252.108.99.91.clients.your-server.de",
-        "alpn": {
-          "enabled": true,
-          "protocols": [
-            "h2",
-            "http/1.1"
-          ]
+          "public_key": "547blw-mw8th_c4p82at5aplre_jhryz3dinqrj4wjy",
+          "short_id": "821a1a4f"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "vless_91.99.108.252_0",
-      "server": "91.99.108.252",
+      "tag": "vless_89.221.203.195_0",
+      "server": "89.221.203.195",
       "server_port": 0,
       "type": "vless",
-      "uuid": "c4128967-9ba4-445d-a7aa-d38b4fed547a",
+      "uuid": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.telekom.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "547blw-mW8th_C4P82at5AplRE_jHryZ3dINqRj4wjY",
+          "short_id": "821a1a4f"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "vless_167.233.188.113_0",
+      "server": "167.233.188.113",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "c6857724-4678-463f-908d-4201fbc2b275",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "static.252.108.99.91.clients.your-server.de",
+        "server_name": "static.189.190.109.65.clients.your-server.de",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -2227,56 +2581,181 @@
       }
     },
     {
-      "tag": "vless_62.238.79.109_0",
-      "server": "62.238.79.109",
+      "tag": "vless_5.222.55.6_0",
+      "server": "5.222.55.6",
       "server_port": 0,
       "type": "vless",
-      "uuid": "d4620566-8c68-477c-a97a-887fdf2502e1",
+      "uuid": "e5f57a95-4386-41aa-bf25-c913536b8a6b",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "graphs.4cdn.de",
+        "server_name": "static.6.55.222.5.clients.your-server.de",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "vless_213.189.8.113_0",
+      "server": "213.189.8.113",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "e601730d-7585-4fce-a455-820d4346499b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.fraunhofer.de",
         "reality": {
           "enabled": true,
-          "public_key": "tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc",
-          "short_id": "eb11f7630faaaf60"
+          "public_key": "ha6eLmVDwa-u2WFfNhBuElTlPnZKptuYPOJW-wqzijg",
+          "short_id": "49fb1ae53be106cf"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "vless_91.98.101.120_0",
-      "server": "91.98.101.120",
+      "tag": "vless_213.189.8.113_0",
+      "server": "213.189.8.113",
       "server_port": 0,
       "type": "vless",
-      "uuid": "d71b3ba3-84ad-405b-9716-6c3177f55141",
+      "uuid": "e601730d-7585-4fce-a455-820d4346499b",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "static.120.101.98.91.clients.your-server.de",
+        "server_name": "www.fraunhofer.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "ha6eLmVDwa-u2WFfNhBuElTlPnZKptuYPOJW-wqzijg",
+          "short_id": "49fb1ae53be106cf"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "vless_91.98.97.148_0",
-      "server": "91.98.97.148",
+      "tag": "vless_185.151.241.227_0",
+      "server": "185.151.241.227",
       "server_port": 0,
       "type": "vless",
-      "uuid": "d71b3ba3-84ad-405b-9716-6c3177f55141",
+      "uuid": "ea3c32ff-8f23-4cde-b6ff-beed320fba82",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "static.148.97.98.91.clients.your-server.de",
+        "server_name": "studio.lindenmark-studio.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "khJAhRisz0WPCosPf6GQBF8zqDG1bsBk9_QVdiZXREQ",
+          "short_id": "60cfa5be"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "tag": "vless_185.151.241.227_0",
+      "server": "185.151.241.227",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "ea3c32ff-8f23-4cde-b6ff-beed320fba82",
+      "tls": {
+        "enabled": true,
+        "server_name": "studio.lindenmark-studio.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "khJAhRisz0WPCosPf6GQBF8zqDG1bsBk9_QVdiZXREQ",
+          "short_id": "60cfa5be"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "cas-gb"
+      }
+    },
+    {
+      "tag": "vless_185.151.241.227_0",
+      "server": "185.151.241.227",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "ea3c32ff-8f23-4cde-b6ff-beed320fba82",
+      "tls": {
+        "enabled": true,
+        "server_name": "studio.lindenmark-studio.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "khJAhRisz0WPCosPf6GQBF8zqDG1bsBk9_QVdiZXREQ",
+          "short_id": "60cfa5be"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "cas-gb"
+      }
+    },
+    {
+      "tag": "vless_185.151.241.227_0",
+      "server": "185.151.241.227",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "ea3c32ff-8f23-4cde-b6ff-beed320fba82",
+      "tls": {
+        "enabled": true,
+        "server_name": "studio.lindenmark-studio.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "khJAhRisz0WPCosPf6GQBF8zqDG1bsBk9_QVdiZXREQ",
+          "short_id": "60cfa5be"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "cas-gb"
+      }
+    },
+    {
+      "tag": "vless_185.151.241.227_0",
+      "server": "185.151.241.227",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "ea3c32ff-8f23-4cde-b6ff-beed320fba82",
+      "tls": {
+        "enabled": true,
+        "server_name": "studio.lindenmark-studio.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "WcTdiIeDMkJ2Fx9WwBi8bPccen2b8KqDmk9IGwUQGjw",
+          "short_id": "967bff6a"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "cas-nl"
       }
     },
     {
@@ -2293,7 +2772,6 @@
         "vless_167.233.183.188_0",
         "vless_167.233.183.188_0",
         "vless_167.233.183.188_0",
-        "vless_2.28.112.108_0",
         "vless_162.159.152.4_0",
         "vless_162.159.152.4_0",
         "vless_164.38.155.61_0",
@@ -2303,8 +2781,9 @@
         "vless_192.169.223.61_0",
         "vless_198.202.211.61_0",
         "vless_94.247.142.61_0",
-        "vless_79.137.207.130_0",
-        "vless_79.137.207.130_0",
+        "vless_167.233.183.188_0",
+        "vless_167.233.183.188_0",
+        "vless_static.104.108.98.91.clients.your-server.de_0",
         "vless_162.159.135.42_0",
         "vless_104.16.33.150_0",
         "vless_104.16.33.150_0",
@@ -2325,43 +2804,55 @@
         "vless_172.67.161.104_0",
         "vless_198.41.208.23_0",
         "vless_198.41.208.23_0",
+        "vless_chatgpt.com_0",
+        "vless_62.238.77.47_0",
         "vless_104.16.122.175_0",
         "vless_104.16.124.175_0",
         "vless_2.28.138.224_0",
-        "vless_2.28.138.224_0",
-        "vless_2.28.138.224_0",
-        "vless_78.18.7.104_0",
-        "vless_78.18.7.104_0",
-        "vless_78.18.7.104_0",
         "vless_185.194.29.177_0",
-        "vless_194.146.223.27:443?type=xhttp&security=reality&fp=firefox&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&sid=916f4eab&sni=www.hornbach.de&path=/x7k2m9qa&mode=auto&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0",
+        "vless_185.194.29.177_0",
+        "vless_194.146.223.27_0",
+        "vless_194.146.223.27_0",
+        "vless_194.146.223.27:443?mode=auto&path=/x7k2m9qa&security=reality&encryption=none&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0",
+        "vless_194.146.223.27_0",
+        "vless_194.146.223.27_0",
+        "vless_195.96.132.231_0",
+        "vless_195.96.132.231_0",
+        "vless_195.96.132.231_0",
+        "vless_195.96.132.231_0",
+        "vless_195.96.132.231_0",
+        "vless_195.96.132.231_0",
+        "vless_89.34.219.104_0",
+        "vless_89.34.219.104_0",
+        "vless_89.34.219.104_0",
+        "vless_89.34.219.104_0",
         "vless_104.17.234.114_0",
         "vless_104.17.234.128_0",
         "vless_151.101.134.133_0",
         "vless_104.17.234.128_0",
         "vless_104.18.165.38_0",
-        "vless_65.109.250.27_0",
-        "vless_65.109.255.98_0",
+        "vless_27.50.48.8_0",
         "vless_27.50.48.8_0",
         "vless_27.50.48.8_0",
         "vless_104.17.234.128_0",
-        "vless_78.18.7.104_0",
-        "vless_167.233.217.107_0",
         "vless_104.17.234.128_0",
         "vless_172.64.33.212_0",
         "vless_173.245.59.212_0",
         "vless_49.13.132.54_0",
-        "vless_49.13.132.54_0",
-        "vless_45.145.56.178_0",
         "vless_162.159.135.234_0",
         "vless_162.159.136.234_0",
-        "vless_176.97.210.247_0",
+        "vless_167.233.183.188_0",
+        "vless_2.28.112.108_0",
+        "vless_2.28.112.108_0",
         "vless_193.111.248.54_0",
+        "vless_2.31.173.62_0",
+        "vless_2.31.207.134_0",
+        "vless_5.161.17.97_0",
         "vless_104.17.234.128_0",
         "vless_104.18.39.232_0",
-        "vless_91.99.108.252_0",
-        "vless_91.99.108.252_0",
-        "vless_91.99.108.252_0",
+        "vless_89.221.203.195_0",
+        "vless_89.221.203.195_0",
+        "vless_167.233.188.113_0",
         "vless_154.218.15.1_0",
         "vless_154.218.15.1:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
         "vless_154.218.15.1:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
@@ -2373,9 +2864,14 @@
         "vless_27.50.49.104_0",
         "vless_27.50.49.104:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
         "vless_27.50.49.104:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
-        "vless_62.238.79.109_0",
-        "vless_91.98.101.120_0",
-        "vless_91.98.97.148_0"
+        "vless_5.222.55.6_0",
+        "vless_213.189.8.113_0",
+        "vless_213.189.8.113_0",
+        "vless_185.151.241.227_0",
+        "vless_185.151.241.227_0",
+        "vless_185.151.241.227_0",
+        "vless_185.151.241.227_0",
+        "vless_185.151.241.227_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
