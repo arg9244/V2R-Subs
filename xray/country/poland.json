@@ -53,25 +53,24 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_91.224.75.58_0",
+      "tag": "vless_170.114.45.6_0",
       "protocol": "vless",
       "settings": {
-        "address": "91.224.75.58",
+        "address": "170.114.45.6",
         "port": 0,
-        "id": "1f97e774-b80e-4de3-be02-ac328c9dc331",
+        "id": "4e4f0db4-a71b-42cf-ba19-9f3d4764aed8",
         "tls": "tls"
       },
       "streamSettings": {
-        "security": "reality",
+        "security": "tls",
         "tlsSettings": {
-          "serverName": "wiadomosci.wp.pl",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "P4OSqXzDh2BUzoGsJm8rbR9Usdx-QmCdVrPSuhDL03U",
-            "shortId": "104a504f496f31f1"
-          }
+          "serverName": "the.nmazy.edu.pl",
+          "allowInsecure": false
         },
-        "network": "xhttp"
+        "network": "ws",
+        "wsSettings": {
+          "path": "/"
+        }
       },
       "mux": {
         "enabled": true,
@@ -141,112 +140,6 @@
         "id": "87d52d1d-8d0c-431b-9f48-822752d0c5a5",
         "tls": "tls",
         "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "www.allegro.pl",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "mEnlQ80lAf1HAjMu-zPghicvVgRFLHsDMZTA6izEPVI",
-            "shortId": "0eb1ded4765e4bf4"
-          }
-        },
-        "network": "xhttp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_2.27.244.129_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "2.27.244.129",
-        "port": 0,
-        "id": "87d52d1d-8d0c-431b-9f48-822752d0c5a5",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "www.allegro.pl",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "mEnlQ80lAf1HAjMu-zPghicvVgRFLHsDMZTA6izEPVI",
-            "shortId": "0eb1ded4765e4bf4"
-          }
-        },
-        "network": "xhttp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_2.27.244.129_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "2.27.244.129",
-        "port": 0,
-        "id": "87d52d1d-8d0c-431b-9f48-822752d0c5a5",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "www.allegro.pl",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "mEnlQ80lAf1HAjMu-zPghicvVgRFLHsDMZTA6izEPVI",
-            "shortId": "0eb1ded4765e4bf4"
-          }
-        },
-        "network": "xhttp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_2.27.244.129_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "2.27.244.129",
-        "port": 0,
-        "id": "87d52d1d-8d0c-431b-9f48-822752d0c5a5",
-        "tls": "tls"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "www.allegro.pl",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "mEnlQ80lAf1HAjMu-zPghicvVgRFLHsDMZTA6izEPVI",
-            "shortId": "0eb1ded4765e4bf4"
-          }
-        },
-        "network": "xhttp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_2.27.244.129_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "2.27.244.129",
-        "port": 0,
-        "id": "87d52d1d-8d0c-431b-9f48-822752d0c5a5",
-        "tls": "tls"
       },
       "streamSettings": {
         "security": "reality",
@@ -307,11 +200,7 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_91.224.75.58_0",
-          "vless_2.27.244.129_0",
-          "vless_2.27.244.129_0",
-          "vless_2.27.244.129_0",
-          "vless_2.27.244.129_0",
+          "vless_170.114.45.6_0",
           "vless_2.27.244.129_0",
           "vless_2.27.244.129_0",
           "vless_2.27.244.129_0"

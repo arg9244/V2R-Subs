@@ -80,27 +80,6 @@
       }
     },
     {
-      "tag": "vless_www.gov.se_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "www.gov.se",
-        "port": 0,
-        "id": "989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf",
-        "tls": "none"
-      },
-      "streamSettings": {
-        "security": "none",
-        "network": "ws",
-        "wsSettings": {
-          "path": "/"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -142,8 +121,7 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_143.246.193.215_0",
-          "vless_www.gov.se_0"
+          "vless_143.246.193.215_0"
         ],
         "strategy": {
           "type": "leastPing",

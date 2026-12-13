@@ -72,11 +72,26 @@
       "uuid": "8af1ac56-283b-4fc5-bb33-6892498a0592",
       "tls": {
         "enabled": true,
-        "server_name": "images.gadgetflow.my",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+        "server_name": "images.gadgetflow.my"
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/images/brands",
+        "headers": {
+          "Host": "images.gadgetflow.my"
         }
+      }
+    },
+    {
+      "tag": "vless_188.72.112.1_0",
+      "server": "188.72.112.1",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "8af1ac56-283b-4fc5-bb33-6892498a0592",
+      "tls": {
+        "enabled": true,
+        "server_name": "images.gadgetflow.my"
       },
       "transport": {
         "type": "http",
@@ -253,6 +268,7 @@
       "outbounds": [
         "vless_104.21.79.221_0",
         "vless_5.180.42.57_0",
+        "vless_188.72.112.1_0",
         "vless_188.72.112.1_0",
         "vless_104.16.181.38_0",
         "vless_104.20.30.10_0",

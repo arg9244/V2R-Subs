@@ -44,7 +44,18 @@ proxies:
       uuid: 8af1ac56-283b-4fc5-bb33-6892498a0592
       tls: true
       servername: images.gadgetflow.my
-      client-fingerprint: chrome
+      network: xhttp
+      xhttp-opts:
+        path: /images/brands
+        host: images.gadgetflow.my
+-     name: vless_188.72.112.1_0
+      server: 188.72.112.1
+      port: 0
+      udp: true
+      type: vless
+      uuid: 8af1ac56-283b-4fc5-bb33-6892498a0592
+      tls: true
+      servername: images.gadgetflow.my
       network: xhttp
       xhttp-opts:
         path: /images/brands
@@ -141,7 +152,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_104.21.79.221_0, vless_5.180.42.57_0, vless_188.72.112.1_0, vless_104.16.181.38_0, vless_104.20.30.10_0, vless_188.114.97.6_0, vless_45.88.176.223_0, vless_45.88.176.223_0, vless_45.88.176.223_0, vless_45.88.176.223_0]
+      proxies: [vless_104.21.79.221_0, vless_5.180.42.57_0, vless_188.72.112.1_0, vless_188.72.112.1_0, vless_104.16.181.38_0, vless_104.20.30.10_0, vless_188.114.97.6_0, vless_45.88.176.223_0, vless_45.88.176.223_0, vless_45.88.176.223_0, vless_45.88.176.223_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50
