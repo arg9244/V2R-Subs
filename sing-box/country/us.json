@@ -13,27 +13,24 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_172.67.132.41_0",
-      "server": "172.67.132.41",
+      "tag": "vless_43.155.208.90_0",
+      "server": "43.155.208.90",
       "server_port": 0,
       "type": "vless",
-      "uuid": "0e989a0e-264b-4bbb-baa4-31603314531f",
+      "uuid": "21096a6d-88df-49c7-8882-d09e73b4da95",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nl48.vlessx.us",
+        "server_name": "w.fugui.us",
+        "reality": {
+          "enabled": true,
+          "public_key": "J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4",
+          "short_id": "9cab9354c40d5f68"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "randomized"
+          "fingerprint": "chrome"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?ed=2048"
-      },
-      "multiplex": {
-        "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
       }
     },
     {
@@ -74,71 +71,35 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "vless_104.21.4.8_0",
-      "server": "104.21.4.8",
+      "tag": "vless_43.155.208.90_0",
+      "server": "43.155.208.90",
       "server_port": 0,
       "type": "vless",
-      "uuid": "3ab1e793-7cd7-49a1-bb14-b68043888482",
+      "uuid": "21096a6d-88df-49c7-8882-d09e73b4da95",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nl25.vlessx.us",
+        "server_name": "w.fugui.us",
         "utls": {
           "enabled": true,
-          "fingerprint": "randomized"
+          "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?ed=2048"
-      },
-      "multiplex": {
-        "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
       }
     },
     {
-      "tag": "vless_104.21.12.150_0",
-      "server": "104.21.12.150",
+      "tag": "vless_support.zoom.us_0",
+      "server": "support.zoom.us",
       "server_port": 0,
       "type": "vless",
-      "uuid": "a2dadb95-3f15-4e1c-b517-0b54c336a5fd",
-      "tls": {
-        "enabled": true,
-        "server_name": "nl57.Vlessx.us",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
+      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
       "transport": {
         "type": "ws",
-        "path": "/?ed=2048"
-      },
-      "multiplex": {
-        "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
-      }
-    },
-    {
-      "tag": "vless_104.21.12.150_0",
-      "server": "104.21.12.150",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "a2dadb95-3f15-4e1c-b517-0b54c336a5fd",
-      "tls": {
-        "enabled": true,
-        "server_name": "nl57.vlessx.us"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?ed=2048"
+        "path": "/"
       },
       "multiplex": {
         "enabled": true,
@@ -194,12 +155,11 @@
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
-        "vless_172.67.132.41_0",
         "vless_43.155.208.90_0",
         "vless_43.155.208.90_0",
-        "vless_104.21.4.8_0",
-        "vless_104.21.12.150_0",
-        "vless_104.21.12.150_0",
+        "vless_43.155.208.90_0",
+        "vless_43.155.208.90_0",
+        "vless_support.zoom.us_0",
         "vless_104.21.12.150_0",
         "vless_104.21.12.150_0"
       ],

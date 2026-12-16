@@ -13,30 +13,6 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_170.114.45.6_0",
-      "server": "170.114.45.6",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "4e4f0db4-a71b-42cf-ba19-9f3d4764aed8",
-      "tls": {
-        "enabled": true,
-        "server_name": "the.nmazy.edu.pl",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      },
-      "multiplex": {
-        "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
-      }
-    },
-    {
       "tag": "vless_2.27.244.129_0",
       "server": "2.27.244.129",
       "server_port": 0,
@@ -49,10 +25,6 @@
           "enabled": true,
           "public_key": "mEnlQ80lAf1HAjMu-zPghicvVgRFLHsDMZTA6izEPVI",
           "short_id": "0eb1ded4765e4bf4"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
         }
       },
       "transport": {
@@ -111,7 +83,6 @@
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
-        "vless_170.114.45.6_0",
         "vless_2.27.244.129_0",
         "vless_2.27.244.129_0",
         "vless_2.27.244.129_0"

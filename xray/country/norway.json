@@ -85,38 +85,6 @@
       }
     },
     {
-      "tag": "vless_151.101.129.203_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "151.101.129.203",
-        "port": 0,
-        "id": "29af39ed-f8c8-49b8-9a5f-ea24fad97a09",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "video.nordkapp-boats.no",
-          "alpn": {
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
-          "allowInsecure": false
-        },
-        "network": "ws",
-        "wsSettings": {
-          "path": "/?ed=1024"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "tag": "vless_151.101.1.203_0",
       "protocol": "vless",
       "settings": {
@@ -184,7 +152,6 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_151.101.129.203_0",
           "vless_151.101.129.203_0",
           "vless_151.101.1.203_0"
         ],

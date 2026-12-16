@@ -49,25 +49,10 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: grpc
--     name: vless_88.216.73.74_0
-      server: 88.216.73.74
-      port: 0
-      udp: true
-      type: vless
-      uuid: 493024a4-2da7-4ff9-9bc7-fdd5543141d2
-      tls: true
-      servername: blogs.nvidia.co.jp
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: TL1CK8WVdpIj9WBX6I79EItHrgUy4Gb9qQ31EKr8sww
-        short-id: ddf4cc
-      network: grpc
-      grpc-opts:
-        grpc-service-name: grpc
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [trojan_18.238.109.28_0, trojan_3.168.86.26_0, trojan_3.168.86.35_0, vless_88.216.73.74_0, vless_88.216.73.74_0]
+      proxies: [trojan_18.238.109.28_0, trojan_3.168.86.26_0, trojan_3.168.86.35_0, vless_88.216.73.74_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

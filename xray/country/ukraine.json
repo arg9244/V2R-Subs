@@ -116,6 +116,26 @@
       }
     },
     {
+      "tag": "trojan_mfa.gov.ua_0",
+      "protocol": "trojan",
+      "settings": {
+        "address": "mfa.gov.ua",
+        "port": 0,
+        "password": "87d1bfd4-574e-4c96-ad42-0426f27461ff",
+        "level": 0
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "trojan_172.67.173.64_0",
       "protocol": "trojan",
       "settings": {
@@ -419,40 +439,23 @@
       }
     },
     {
-      "tag": "vless_www.gov.ua_0",
+      "tag": "vless_mfa.gov.ua_0",
       "protocol": "vless",
       "settings": {
-        "address": "www.gov.ua",
+        "address": "mfa.gov.ua",
         "port": 0,
-        "id": "3e553ebf-db9d-4858-b608-03d6ff615a41",
-        "tls": "none"
+        "id": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+        "tls": "tls"
       },
       "streamSettings": {
-        "security": "none",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "senflarelink-node-xir7tw.pages.dev",
+          "allowInsecure": false
+        },
         "network": "ws",
         "wsSettings": {
-          "path": "/pyip=ProxyIP.JP.CMLiussss.net"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_www.gov.ua_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "www.gov.ua",
-        "port": 0,
-        "id": "3e553ebf-db9d-4858-b608-03d6ff615a41",
-        "tls": "none"
-      },
-      "streamSettings": {
-        "security": "none",
-        "network": "ws",
-        "wsSettings": {
-          "path": "/pyip=ProxyIP.JP.CMLiussss.net"
+          "path": "/"
         }
       },
       "mux": {
@@ -809,6 +812,27 @@
       }
     },
     {
+      "tag": "vless_www.gov.ua_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "www.gov.ua",
+        "port": 0,
+        "id": "bbecfa92-4f64-4eb8-82e6-388394d909fe",
+        "tls": "none"
+      },
+      "streamSettings": {
+        "security": "none",
+        "network": "ws",
+        "wsSettings": {
+          "path": "/pyip=ProxyIP.JP.CMLiussss.net"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "vless_104.21.26.17_0",
       "protocol": "vless",
       "settings": {
@@ -996,32 +1020,6 @@
       }
     },
     {
-      "tag": "vless_172.67.149.248_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "172.67.149.248",
-        "port": 0,
-        "id": "ef5c5d5c-08c6-4549-b05e-d1ff29ecc8ba",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "IMg-edGE-M16-3.HUAngsHANg.pP.UA",
-          "allowInsecure": false
-        },
-        "network": "ws",
-        "wsSettings": {
-          "path": "/JRr6VGcSLFc034DC6sDbwyWJLbB"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "tag": "vless_104.21.63.226_0",
       "protocol": "vless",
       "settings": {
@@ -1097,6 +1095,7 @@
           "trojan_104.21.30.167_0",
           "trojan_104.21.26.17_0",
           "trojan_172.67.135.37_0",
+          "trojan_mfa.gov.ua_0",
           "trojan_172.67.173.64_0",
           "trojan_104.21.23.162_0",
           "trojan_141.101.120.153_0",
@@ -1110,8 +1109,7 @@
           "trojan_172.67.212.82_0",
           "vless_104.21.22.133_0",
           "vless_104.21.79.79_0",
-          "vless_www.gov.ua_0",
-          "vless_www.gov.ua_0",
+          "vless_mfa.gov.ua_0",
           "vless_104.21.23.162_0",
           "vless_104.21.71.205_0",
           "vless_172.67.205.22_0",
@@ -1125,6 +1123,7 @@
           "vless_66.179.48.46_0",
           "vless_172.67.163.102_0",
           "vless_172.67.172.91_0",
+          "vless_www.gov.ua_0",
           "vless_104.21.26.17_0",
           "vless_141.101.120.102_0",
           "vless_141.101.120.132_0",
@@ -1132,7 +1131,6 @@
           "vless_141.101.120.198_0",
           "vless_141.101.120.2_0",
           "vless_141.101.121.225_0",
-          "vless_172.67.149.248_0",
           "vless_104.21.63.226_0"
         ],
         "strategy": {

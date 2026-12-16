@@ -10,18 +10,6 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
--     name: vless_170.114.45.6_0
-      server: 170.114.45.6
-      port: 0
-      udp: true
-      type: vless
-      uuid: 4e4f0db4-a71b-42cf-ba19-9f3d4764aed8
-      tls: true
-      servername: the.nmazy.edu.pl
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /
 -     name: vless_2.27.244.129_0
       server: 2.27.244.129
       port: 0
@@ -30,7 +18,6 @@ proxies:
       uuid: 87d52d1d-8d0c-431b-9f48-822752d0c5a5
       tls: true
       servername: www.allegro.pl
-      client-fingerprint: chrome
       reality-opts:
         public-key: mEnlQ80lAf1HAjMu-zPghicvVgRFLHsDMZTA6izEPVI
         short-id: 0eb1ded4765e4bf4
@@ -72,7 +59,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_170.114.45.6_0, vless_2.27.244.129_0, vless_2.27.244.129_0, vless_2.27.244.129_0]
+      proxies: [vless_2.27.244.129_0, vless_2.27.244.129_0, vless_2.27.244.129_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

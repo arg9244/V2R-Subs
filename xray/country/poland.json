@@ -53,31 +53,6 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_170.114.45.6_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "170.114.45.6",
-        "port": 0,
-        "id": "4e4f0db4-a71b-42cf-ba19-9f3d4764aed8",
-        "tls": "tls"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "the.nmazy.edu.pl",
-          "allowInsecure": false
-        },
-        "network": "ws",
-        "wsSettings": {
-          "path": "/"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "tag": "vless_2.27.244.129_0",
       "protocol": "vless",
       "settings": {
@@ -200,7 +175,6 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_170.114.45.6_0",
           "vless_2.27.244.129_0",
           "vless_2.27.244.129_0",
           "vless_2.27.244.129_0"

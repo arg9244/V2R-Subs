@@ -55,7 +55,53 @@
       "server": "216.24.57.1",
       "server_port": 0,
       "type": "vless",
-      "uuid": "2470c1c2-c301-4605-bcc9-b1035b290610",
+      "uuid": "47c5636b-1819-4517-9814-484b7a01352d",
+      "tls": {
+        "enabled": true,
+        "server_name": "us-cdn.nexavps.com.tr",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/usx-7q4n8w",
+        "headers": {
+          "Host": "us-cdn.nexavps.com.tr"
+        }
+      }
+    },
+    {
+      "tag": "vless_216.24.57.1_0",
+      "server": "216.24.57.1",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "9c654da5-6cbf-4bbb-ae53-2a17b3452570",
+      "tls": {
+        "enabled": true,
+        "server_name": "us-cdn.nexavps.com.tr",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/usx-7q4n8w",
+        "headers": {
+          "Host": "us-cdn.nexavps.com.tr"
+        }
+      }
+    },
+    {
+      "tag": "vless_render.com_0",
+      "server": "render.com",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "9c654da5-6cbf-4bbb-ae53-2a17b3452570",
       "tls": {
         "enabled": true,
         "server_name": "us-cdn.nexavps.com.tr",
@@ -104,36 +150,6 @@
       }
     },
     {
-      "tag": "vless_104.18.32.47_0",
-      "server": "104.18.32.47",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "a4b96207-61fd-4ab3-aa1d-1e26fb02dc3b",
-      "tls": {
-        "enabled": true,
-        "server_name": "de.mrtech.com.tr",
-        "alpn": {
-          "enabled": true,
-          "protocols": [
-            "http/1.1"
-          ]
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      },
-      "multiplex": {
-        "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
-      }
-    },
-    {
       "tag": "vless_45.130.125.76_0",
       "server": "45.130.125.76",
       "server_port": 0,
@@ -169,26 +185,6 @@
         "headers": {
           "Host": "drrfddgbv.turbooserver.net.tr"
         }
-      }
-    },
-    {
-      "tag": "vless_45.130.125.76_0",
-      "server": "45.130.125.76",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "b37be529-83c9-4851-a3cf-73d7d05bf308",
-      "tls": {
-        "enabled": true,
-        "server_name": "drrfddgbv.turbooserver.net.tr"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      },
-      "multiplex": {
-        "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
       }
     },
     {
@@ -227,19 +223,43 @@
       }
     },
     {
+      "tag": "vless_render.com_0",
+      "server": "render.com",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "e328b4a8-ccb7-49f0-a471-f0bd0502c04d",
+      "tls": {
+        "enabled": true,
+        "server_name": "us-cdn.nexavps.com.tr",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/usx-7q4n8w",
+        "headers": {
+          "Host": "us-cdn.nexavps.com.tr"
+        }
+      }
+    },
+    {
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
         "vless_162.159.136.234_0",
         "vless_194.76.18.253_0",
         "vless_216.24.57.1_0",
+        "vless_216.24.57.1_0",
+        "vless_render.com_0",
         "vless_104.18.32.47_0",
-        "vless_104.18.32.47_0",
         "vless_45.130.125.76_0",
         "vless_45.130.125.76_0",
         "vless_45.130.125.76_0",
-        "vless_45.130.125.76_0",
-        "vless_104.21.20.192_0"
+        "vless_104.21.20.192_0",
+        "vless_render.com_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",

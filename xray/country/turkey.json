@@ -110,7 +110,53 @@
       "settings": {
         "address": "216.24.57.1",
         "port": 0,
-        "id": "2470c1c2-c301-4605-bcc9-b1035b290610",
+        "id": "47c5636b-1819-4517-9814-484b7a01352d",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "us-cdn.nexavps.com.tr",
+          "allowInsecure": false
+        },
+        "network": "xhttp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_216.24.57.1_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "216.24.57.1",
+        "port": 0,
+        "id": "9c654da5-6cbf-4bbb-ae53-2a17b3452570",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "us-cdn.nexavps.com.tr",
+          "allowInsecure": false
+        },
+        "network": "xhttp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_render.com_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "render.com",
+        "port": 0,
+        "id": "9c654da5-6cbf-4bbb-ae53-2a17b3452570",
         "tls": "tls",
         "encryption": "none"
       },
@@ -159,37 +205,6 @@
       }
     },
     {
-      "tag": "vless_104.18.32.47_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "104.18.32.47",
-        "port": 0,
-        "id": "a4b96207-61fd-4ab3-aa1d-1e26fb02dc3b",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "de.mrtech.com.tr",
-          "alpn": {
-            "alpn": [
-              "http/1.1"
-            ]
-          },
-          "allowInsecure": false
-        },
-        "network": "ws",
-        "wsSettings": {
-          "path": "/"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "tag": "vless_45.130.125.76_0",
       "protocol": "vless",
       "settings": {
@@ -229,32 +244,6 @@
           "allowInsecure": false
         },
         "network": "xhttp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_45.130.125.76_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "45.130.125.76",
-        "port": 0,
-        "id": "b37be529-83c9-4851-a3cf-73d7d05bf308",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "drrfddgbv.turbooserver.net.tr",
-          "allowInsecure": false
-        },
-        "network": "ws",
-        "wsSettings": {
-          "path": "/"
-        }
       },
       "mux": {
         "enabled": true,
@@ -314,6 +303,29 @@
       }
     },
     {
+      "tag": "vless_render.com_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "render.com",
+        "port": 0,
+        "id": "e328b4a8-ccb7-49f0-a471-f0bd0502c04d",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "us-cdn.nexavps.com.tr",
+          "allowInsecure": false
+        },
+        "network": "xhttp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -358,13 +370,14 @@
           "vless_162.159.136.234_0",
           "vless_194.76.18.253_0",
           "vless_216.24.57.1_0",
+          "vless_216.24.57.1_0",
+          "vless_render.com_0",
           "vless_104.18.32.47_0",
-          "vless_104.18.32.47_0",
           "vless_45.130.125.76_0",
           "vless_45.130.125.76_0",
           "vless_45.130.125.76_0",
-          "vless_45.130.125.76_0",
-          "vless_104.21.20.192_0"
+          "vless_104.21.20.192_0",
+          "vless_render.com_0"
         ],
         "strategy": {
           "type": "leastPing",

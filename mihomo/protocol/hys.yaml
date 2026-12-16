@@ -10,17 +10,24 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
--     name: hys_93.119.195.207_0
-      server: 93.119.195.207
+-     name: hys_153.52.144.32_0
+      server: 153.52.144.32
       port: 0
       udp: true
       type: hysteria2
-      password: 0d4fee0a-feb3-47c9-96d8-b44cd0d0969d
-      sni: nl.minon.pro
-      insecure: true
+      password: 00e78e31-8898-4bb9-a772-98338e9721c5
+      sni: netherlands.b240i4.apruxdomain.site
       tls: true
-      skip-cert-verify: true
-      servername: nl.minon.pro
+      servername: netherlands.b240i4.apruxdomain.site
+-     name: hys_153.52.144.32_0
+      server: 153.52.144.32
+      port: 0
+      udp: true
+      type: hysteria2
+      password: 00e78e31-8898-4bb9-a772-98338e9721c5
+      sni: netherlands.b240i4.apruxdomain.site
+      tls: true
+      servername: netherlands.b240i4.apruxdomain.site
 -     name: hys_82.24.142.18_0
       server: 82.24.142.18
       port: 0
@@ -31,8 +38,8 @@ proxies:
       tls: true
       servername: fr3.umarketvpn.pro
       client-fingerprint: firefox
--     name: hys_82.24.142.18_0
-      server: 82.24.142.18
+-     name: hys_fr3.umarketvpn.pro_0
+      server: fr3.umarketvpn.pro
       port: 0
       udp: true
       type: hysteria2
@@ -40,6 +47,7 @@ proxies:
       sni: fr3.umarketvpn.pro
       tls: true
       servername: fr3.umarketvpn.pro
+      client-fingerprint: firefox
 -     name: hys_188.225.38.181_0
       server: 188.225.38.181
       port: 0
@@ -47,27 +55,30 @@ proxies:
       type: hysteria2
       password: 0xJ5rAQVkpnQxcwec26DWh
       sni: www.godotengine.org
+      tls: true
+      servername: www.godotengine.org
+-     name: hys_pixelcast.wwwinternetvideo.click_0
+      server: pixelcast.wwwinternetvideo.click
+      port: 0
+      udp: true
+      type: hysteria2
+      password: 2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o
+      sni: pixelcast.wwwinternetvideo.click
       insecure: true
       tls: true
       skip-cert-verify: true
-      servername: www.godotengine.org
--     name: hys_img.chesslore.wiki_0
-      server: img.chesslore.wiki
+      servername: pixelcast.wwwinternetvideo.click
+-     name: hys_pixelcast.wwwinternetvideo.click_0
+      server: pixelcast.wwwinternetvideo.click
       port: 0
       udp: true
       type: hysteria2
-      password: 106a7dd1-8701-4016-82fb-eb75226390ff
+      password: 2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o
+      sni: pixelcast.wwwinternetvideo.click
+      insecure: true
       tls: true
--     name: hys_img.chesslore.wiki_0
-      server: img.chesslore.wiki
-      port: 0
-      udp: true
-      type: hysteria2
-      password: 106a7dd1-8701-4016-82fb-eb75226390ff
-      sni: img.chesslore.wiki
-      tls: true
-      servername: img.chesslore.wiki
-      client-fingerprint: chrome
+      skip-cert-verify: true
+      servername: pixelcast.wwwinternetvideo.click
 -     name: hys_s5.libertyrunet.store_0
       server: s5.libertyrunet.store
       port: 0
@@ -77,80 +88,6 @@ proxies:
       sni: s5.libertyrunet.store
       tls: true
       servername: s5.libertyrunet.store
--     name: hys_45.139.196.56_0
-      server: 45.139.196.56
-      port: 0
-      udp: true
-      type: hysteria2
-      password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-      sni: edge1.oneokser.com
-      tls: true
-      servername: edge1.oneokser.com
--     name: hys_45.139.196.56_0
-      server: 45.139.196.56
-      port: 0
-      udp: true
-      type: hysteria2
-      password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-      sni: edge1.oneokser.com
-      tls: true
-      servername: edge1.oneokser.com
--     name: hys_45.139.196.59_0
-      server: 45.139.196.59
-      port: 0
-      udp: true
-      type: hysteria2
-      password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-      sni: proxy.oneokser.com
-      tls: true
-      servername: proxy.oneokser.com
--     name: hys_45.139.196.59_0
-      server: 45.139.196.59
-      port: 0
-      udp: true
-      type: hysteria2
-      password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-      sni: proxy.oneokser.com
-      tls: true
-      servername: proxy.oneokser.com
--     name: hys_45.139.196.60_0
-      server: 45.139.196.60
-      port: 0
-      udp: true
-      type: hysteria2
-      password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-      sni: cache.oneokser.com
-      tls: true
-      servername: cache.oneokser.com
--     name: hys_45.139.196.60_0
-      server: 45.139.196.60
-      port: 0
-      udp: true
-      type: hysteria2
-      password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-      sni: cache.oneokser.com
-      tls: true
-      servername: cache.oneokser.com
--     name: hys_136.148.83.69_0
-      server: 136.148.83.69
-      port: 0
-      udp: true
-      type: hysteria2
-      password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
-      sni: szqbx-ru-77dc.my-fade.cloud
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: szqbx-ru-77dc.my-fade.cloud
--     name: hys_136.148.83.69_0
-      server: 136.148.83.69
-      port: 0
-      udp: true
-      type: hysteria2
-      password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
-      sni: szqbx-ru-77dc.my-fade.cloud
-      tls: true
-      servername: szqbx-ru-77dc.my-fade.cloud
 -     name: hys_131.123.42.245_0
       server: 131.123.42.245
       port: 0
@@ -190,15 +127,6 @@ proxies:
       sni: pl.alderfield.apruxdomain.xyz
       tls: true
       servername: pl.alderfield.apruxdomain.xyz
--     name: hys_pl.alderfield.apruxdomain.xyz_0
-      server: pl.alderfield.apruxdomain.xyz
-      port: 0
-      udp: true
-      type: hysteria2
-      password: 96c05d38-f509-4968-8970-4a11918983ec
-      sni: pl.alderfield.apruxdomain.xyz
-      tls: true
-      servername: pl.alderfield.apruxdomain.xyz
 -     name: hys_se-reserv.alderfield.apruxdomain.xyz_0
       server: se-reserv.alderfield.apruxdomain.xyz
       port: 0
@@ -209,25 +137,17 @@ proxies:
       alpn: [h3]
       tls: true
       servername: se-reserv.alderfield.apruxdomain.xyz
--     name: hys_se-reserv.alderfield.apruxdomain.xyz_0
-      server: se-reserv.alderfield.apruxdomain.xyz
+-     name: hys_72.5.43.195_0
+      server: 72.5.43.195
       port: 0
       udp: true
       type: hysteria2
-      password: 96c05d38-f509-4968-8970-4a11918983ec
-      sni: se-reserv.alderfield.apruxdomain.xyz
-      alpn: [h3]
+      password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
+      sni: buch-3.turbo-tunnel.com
+      insecure: true
       tls: true
-      servername: se-reserv.alderfield.apruxdomain.xyz
--     name: hys_146.103.102.187_0
-      server: 146.103.102.187
-      port: 0
-      udp: true
-      type: hysteria2
-      password: 9acefc01-f649-42f8-a09e-9d62414f140b
-      sni: docs.blog-forme.ru
-      tls: true
-      servername: docs.blog-forme.ru
+      skip-cert-verify: true
+      servername: buch-3.turbo-tunnel.com
 -     name: hys_72.5.43.195_0
       server: 72.5.43.195
       port: 0
@@ -237,6 +157,28 @@ proxies:
       sni: buch-3.turbo-tunnel.com
       tls: true
       servername: buch-3.turbo-tunnel.com
+-     name: hys_fin14qr.wwwinternetvideo.click_0
+      server: fin14qr.wwwinternetvideo.click
+      port: 0
+      udp: true
+      type: hysteria2
+      password: "BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs="
+      sni: fin14qr.wwwinternetvideo.click
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: fin14qr.wwwinternetvideo.click
+-     name: hys_fin14qr.wwwinternetvideo.click_0
+      server: fin14qr.wwwinternetvideo.click
+      port: 0
+      udp: true
+      type: hysteria2
+      password: "BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs="
+      sni: fin14qr.wwwinternetvideo.click
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: fin14qr.wwwinternetvideo.click
 -     name: hys_72.56.92.120_0
       server: 72.56.92.120
       port: 0
@@ -259,29 +201,27 @@ proxies:
       tls: true
       skip-cert-verify: true
       servername: hys13.wba-pn.ru
--     name: hys_38.207.136.9_0
-      server: 38.207.136.9
-      port: 0
-      udp: true
-      type: hysteria2
-      password: FuxeHy2_2026Pass
-      sni: jp.fuxe-source.top
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: jp.fuxe-source.top
--     name: hys_51.15.19.206_0
-      server: 51.15.19.206
+-     name: hys_hysteria.udpgw.com_0
+      server: hysteria.udpgw.com
       port: 0
       udp: true
       type: hysteria2
       password: HowdyHysteria2023w0W
       obfs: salamander
-      sni: vk.com
+      sni: hysteria.udpgw.com
       insecure: true
       tls: true
       skip-cert-verify: true
-      servername: vk.com
+      servername: hysteria.udpgw.com
+-     name: hys_31.76.21.209_0
+      server: 31.76.21.209
+      port: 0
+      udp: true
+      type: hysteria2
+      password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
+      sni: pine60.gazette.help
+      tls: true
+      servername: pine60.gazette.help
 -     name: hys_31.76.21.209_0
       server: 31.76.21.209
       port: 0
@@ -340,15 +280,6 @@ proxies:
       tls: true
       skip-cert-verify: true
       servername: hopp-us.yyuyy.com
--     name: hys_177.3.209.210_0
-      server: 177.3.209.210
-      port: 0
-      udp: true
-      type: hysteria2
-      password: a297506d-7144-40dd-95a8-8f36294ca7ba
-      sni: se.alderfield.apruxdomain.xyz
-      tls: true
-      servername: se.alderfield.apruxdomain.xyz
 -     name: hys_48.102.143.105_0
       server: 48.102.143.105
       port: 0
@@ -359,423 +290,322 @@ proxies:
       tls: true
       servername: se-reserv.alderfield.apruxdomain.xyz
       client-fingerprint: firefox
--     name: hys_201.58.184.209_0
-      server: 201.58.184.209
+-     name: hys_217.60.94.247_0
+      server: 217.60.94.247
       port: 0
       udp: true
       type: hysteria2
-      password: bf4a73fb-a07f-4e76-9d60-254347aebea1
-      sni: de.alderfield.apruxdomain.xyz
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      sni: dc1.evilnet.lat
+      tls: true
+      servername: dc1.evilnet.lat
+-     name: hys_217.60.94.247_0
+      server: 217.60.94.247
+      port: 0
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      sni: dc1.evilnet.lat
+      tls: true
+      servername: dc1.evilnet.lat
+-     name: hys_217.60.94.247_0
+      server: 217.60.94.247
+      port: 0
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      sni: dc1.evilnet.lat
+      tls: true
+      servername: dc1.evilnet.lat
+-     name: hys_217.60.94.247_0
+      server: 217.60.94.247
+      port: 0
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      sni: dc1.evilnet.lat
+      tls: true
+      servername: dc1.evilnet.lat
+-     name: hys_31.58.118.183_0
+      server: 31.58.118.183
+      port: 0
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      sni: dc1.evilnet.lat
+      tls: true
+      servername: dc1.evilnet.lat
+-     name: hys_31.58.118.183_0
+      server: 31.58.118.183
+      port: 0
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      sni: dc1.evilnet.lat
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: dc1.evilnet.lat
+-     name: hys_31.58.118.183_0
+      server: 31.58.118.183
+      port: 0
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      sni: dc1.evilnet.lat
+      tls: true
+      servername: dc1.evilnet.lat
+-     name: hys_31.58.118.183_0
+      server: 31.58.118.183
+      port: 0
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      sni: dc1.evilnet.lat
       alpn: [h3]
       tls: true
-      servername: de.alderfield.apruxdomain.xyz
--     name: hys_95.216.27.15_0
-      server: 95.216.27.15
+      servername: dc1.evilnet.lat
+      client-fingerprint: firefox
+-     name: hys_31.58.118.183_0
+      server: 31.58.118.183
       port: 0
       udp: true
       type: hysteria2
-      password: capadm258b1ab7
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      sni: dc1.evilnet.lat
+      tls: true
+      servername: dc1.evilnet.lat
+-     name: hys_dc1.evilnet.lat_443
+      server: dc1.evilnet.lat
+      port: 443
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      tls: true
+-     name: hys_dc1.evilnet.lat_0
+      server: dc1.evilnet.lat
+      port: 0
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      tls: true
+-     name: hys_dc1.evilnet.lat_0
+      server: dc1.evilnet.lat
+      port: 0
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      sni: dc1.evilnet.lat
+      tls: true
+      servername: dc1.evilnet.lat
+-     name: hys_dc1.evilnet.lat_0
+      server: dc1.evilnet.lat
+      port: 0
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      tls: true
+-     name: hys_dc1.evilnet.lat_0
+      server: dc1.evilnet.lat
+      port: 0
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      sni: dc1.evilnet.lat
+      tls: true
+      servername: dc1.evilnet.lat
+-     name: hys_ex.physics.rest_0
+      server: ex.physics.rest
+      port: 0
+      udp: true
+      type: hysteria2
+      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+      sni: ex.physics.rest
+      alpn: [h3]
+      tls: true
+      servername: ex.physics.rest
+      client-fingerprint: firefox
+-     name: hys_62.210.124.146_0
+      server: 62.210.124.146
+      port: 0
+      udp: true
+      type: hysteria2
+      password: dongtaiwang.com
+      sni: www.microsoft.com
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: www.microsoft.com
+-     name: hys_173.249.207.119_0
+      server: 173.249.207.119
+      port: 0
+      udp: true
+      type: hysteria2
+      password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
+      sni: cfg.summerleaf.me
+      tls: true
+      servername: cfg.summerleaf.me
+-     name: hys_172.87.24.53_0
+      server: 172.87.24.53
+      port: 0
+      udp: true
+      type: hysteria2
+      password: fce629d692a7b1ad71a17dae29d8b3c6
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+-     name: hys_172.87.24.53_0
+      server: 172.87.24.53
+      port: 0
+      udp: true
+      type: hysteria2
+      password: fce629d692a7b1ad71a17dae29d8b3c6
+      sni: 172.87.24.53
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: 172.87.24.53
+-     name: hys_172.87.24.53_0
+      server: 172.87.24.53
+      port: 0
+      udp: true
+      type: hysteria2
+      password: fce629d692a7b1ad71a17dae29d8b3c6
+      sni: "hy2k2p.local,us"
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: "hy2k2p.local,us"
+-     name: hys_172.87.24.53_0
+      server: 172.87.24.53
+      port: 0
+      udp: true
+      type: hysteria2
+      password: fce629d692a7b1ad71a17dae29d8b3c6
+      sni: off
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: off
+-     name: hys_172.87.24.53_0
+      server: 172.87.24.53
+      port: 0
+      udp: true
+      type: hysteria2
+      password: fce629d692a7b1ad71a17dae29d8b3c6
+      sni: "off,us"
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: "off,us"
+-     name: hys_66.90.116.144_0
+      server: 66.90.116.144
+      port: 0
+      udp: true
+      type: hysteria2
+      password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+      sni: app.streamru30.net
+      alpn: [h3]
+      tls: true
+      servername: app.streamru30.net
+-     name: hys_66.90.116.144_0
+      server: 66.90.116.144
+      port: 0
+      udp: true
+      type: hysteria2
+      password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+      sni: app.streamru30.net
+      tls: true
+      servername: app.streamru30.net
+-     name: hys_66.90.116.144_0
+      server: 66.90.116.144
+      port: 0
+      udp: true
+      type: hysteria2
+      password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+      sni: app.streamru30.net
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: app.streamru30.net
+-     name: hys_66.90.116.144_0
+      server: 66.90.116.144
+      port: 0
+      udp: true
+      type: hysteria2
+      password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+      sni: app.streamru30.net
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: app.streamru30.net
+-     name: hys_5.129.235.85_0
+      server: 5.129.235.85
+      port: 0
+      udp: true
+      type: hysteria2
+      password: "gf1%3Agfhysteria2024"
+      sni: www.bing.com
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: www.bing.com
+-     name: hys_66.94.121.46_0
+      server: 66.94.121.46
+      port: 0
+      udp: true
+      type: hysteria2
+      password: "gf1%3Agfhysteria2024"
+      sni: www.broadcom.com
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: www.broadcom.com
+-     name: hys_5.129.235.85_0
+      server: 5.129.235.85
+      port: 0
+      udp: true
+      type: hysteria2
+      password: "gf1:gfhysteria2024"
+      sni: 5.129.235.85
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: 5.129.235.85
+-     name: hys_66.94.121.46_0
+      server: 66.94.121.46
+      port: 0
+      udp: true
+      type: hysteria2
+      password: "gf1:gfhysteria2024"
+      sni: 66.94.121.46
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: 66.94.121.46
+-     name: hys_66.94.121.46_0
+      server: 66.94.121.46
+      port: 0
+      udp: true
+      type: hysteria2
+      password: "gf1:gfhysteria2024"
+      sni: www.broadcom.com
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: www.broadcom.com
+-     name: hys_musicclips.videolinks.ru_0
+      server: musicclips.videolinks.ru
+      port: 0
+      udp: true
+      type: hysteria2
+      password: lak374gtxzrxz241
       obfs: salamander
-      sni: vpn.local
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: vpn.local
--     name: hys_217.60.94.247_0
-      server: 217.60.94.247
-      port: 0
-      udp: true
-      type: hysteria2
-      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-      sni: dc1.evilnet.lat
-      tls: true
-      servername: dc1.evilnet.lat
--     name: hys_217.60.94.247_0
-      server: 217.60.94.247
-      port: 0
-      udp: true
-      type: hysteria2
-      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-      sni: dc1.evilnet.lat
-      tls: true
-      servername: dc1.evilnet.lat
--     name: hys_217.60.94.247_0
-      server: 217.60.94.247
-      port: 0
-      udp: true
-      type: hysteria2
-      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-      sni: dc1.evilnet.lat
-      tls: true
-      servername: dc1.evilnet.lat
--     name: hys_217.60.94.247_0
-      server: 217.60.94.247
-      port: 0
-      udp: true
-      type: hysteria2
-      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-      sni: dc1.evilnet.lat
-      tls: true
-      servername: dc1.evilnet.lat
--     name: hys_31.58.118.183_0
-      server: 31.58.118.183
-      port: 0
-      udp: true
-      type: hysteria2
-      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-      sni: dc1.evilnet.lat
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: dc1.evilnet.lat
--     name: hys_31.58.118.183_0
-      server: 31.58.118.183
-      port: 0
-      udp: true
-      type: hysteria2
-      password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-      sni: dc1.evilnet.lat
-      tls: true
-      servername: dc1.evilnet.lat
--     name: hys_62.210.124.146_0
-      server: 62.210.124.146
-      port: 0
-      udp: true
-      type: hysteria2
-      password: dongtaiwang.com
-      sni: www.microsoft.com
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: www.microsoft.com
--     name: hys_62.210.124.146_0
-      server: 62.210.124.146
-      port: 0
-      udp: true
-      type: hysteria2
-      password: dongtaiwang.com
-      sni: www.microsoft.com
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: www.microsoft.com
--     name: hys_62.210.124.146_0
-      server: 62.210.124.146
-      port: 0
-      udp: true
-      type: hysteria2
-      password: dongtaiwang.com
-      sni: www.microsoft.com
-      tls: true
-      servername: www.microsoft.com
--     name: hys_173.249.207.119_0
-      server: 173.249.207.119
-      port: 0
-      udp: true
-      type: hysteria2
-      password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
-      sni: cfg.summerleaf.me
-      tls: true
-      servername: cfg.summerleaf.me
--     name: hys_173.249.207.119_0
-      server: 173.249.207.119
-      port: 0
-      udp: true
-      type: hysteria2
-      password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
-      sni: cfg.summerleaf.me
-      tls: true
-      servername: cfg.summerleaf.me
--     name: hys_172.87.24.53_0
-      server: 172.87.24.53
-      port: 0
-      udp: true
-      type: hysteria2
-      password: fce629d692a7b1ad71a17dae29d8b3c6
-      sni: hy2k2p.local
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: hy2k2p.local
--     name: hys_172.87.24.53_0
-      server: 172.87.24.53
-      port: 0
-      udp: true
-      type: hysteria2
-      password: fce629d692a7b1ad71a17dae29d8b3c6
-      sni: "172.87.24.53%2Cus"
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: "172.87.24.53%2Cus"
--     name: hys_172.87.24.53_0
-      server: 172.87.24.53
-      port: 0
-      udp: true
-      type: hysteria2
-      password: fce629d692a7b1ad71a17dae29d8b3c6
-      sni: "172.87.24.53,us"
-      tls: true
-      servername: "172.87.24.53,us"
--     name: hys_66.90.116.144_0
-      server: 66.90.116.144
-      port: 0
-      udp: true
-      type: hysteria2
-      password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-      sni: app.streamru30.net
+      sni: musicclips.videolinks.ru
       alpn: [h3]
       tls: true
-      servername: app.streamru30.net
--     name: hys_66.90.116.144_0
-      server: 66.90.116.144
-      port: 0
-      udp: true
-      type: hysteria2
-      password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-      sni: app.streamru30.net
-      tls: true
-      servername: app.streamru30.net
--     name: hys_66.90.116.144_0
-      server: 66.90.116.144
-      port: 0
-      udp: true
-      type: hysteria2
-      password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-      sni: app.streamru30.net
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: app.streamru30.net
--     name: hys_66.90.116.144_0
-      server: 66.90.116.144
-      port: 0
-      udp: true
-      type: hysteria2
-      password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-      sni: app.streamru30.net
-      alpn: [h3]
-      tls: true
-      servername: app.streamru30.net
--     name: hys_66.90.116.144_0
-      server: 66.90.116.144
-      port: 0
-      udp: true
-      type: hysteria2
-      password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-      sni: app.streamru30.net
-      tls: true
-      servername: app.streamru30.net
--     name: hys_66.90.116.144_0
-      server: 66.90.116.144
-      port: 0
-      udp: true
-      type: hysteria2
-      password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-      sni: app.streamru30.net
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: app.streamru30.net
--     name: hys_66.90.116.144_0
-      server: 66.90.116.144
-      port: 0
-      udp: true
-      type: hysteria2
-      password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-      sni: app.streamru30.net
-      tls: true
-      servername: app.streamru30.net
--     name: hys_185.156.44.99_0
-      server: 185.156.44.99
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1%3Agfhysteria2024"
-      sni: css.rbxcdn.com
-      down: 50
-      up: 10
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: css.rbxcdn.com
--     name: hys_185.156.44.99_0
-      server: 185.156.44.99
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1%3Agfhysteria2024"
-      sni: whatsapp.com
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: whatsapp.com
--     name: hys_185.156.44.99_0
-      server: 185.156.44.99
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1%3Agfhysteria2024"
-      sni: www.amazon.com
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: www.amazon.com
--     name: hys_185.156.44.99_0
-      server: 185.156.44.99
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1%3Agfhysteria2024"
-      sni: css.rbxcdn.com
-      alpn: [h3]
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: css.rbxcdn.com
--     name: hys_5.129.235.85_0
-      server: 5.129.235.85
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1%3Agfhysteria2024"
-      sni: vk.com
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: vk.com
--     name: hys_5.129.235.85_0
-      server: 5.129.235.85
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1%3Agfhysteria2024"
-      sni: www.linux.com
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: www.linux.com
--     name: hys_66.94.121.46_0
-      server: 66.94.121.46
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1%3Agfhysteria2024"
-      sni: 66.94.121.46
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: 66.94.121.46
--     name: hys_66.94.121.46_0
-      server: 66.94.121.46
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1%3Agfhysteria2024"
-      sni: 66.94.121.46
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: 66.94.121.46
--     name: hys_66.94.121.46_0
-      server: 66.94.121.46
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1%3Agfhysteria2024"
-      sni: www.broadcom.com
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: www.broadcom.com
--     name: hys_66.94.121.46_0
-      server: 66.94.121.46
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1%3Agfhysteria2024"
-      sni: 66.94.121.46
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: 66.94.121.46
--     name: hys_185.156.44.99_0
-      server: 185.156.44.99
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1:gfhysteria2024"
-      sni: www.amazon.com
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: www.amazon.com
--     name: hys_185.156.44.99_0
-      server: 185.156.44.99
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1:gfhysteria2024"
-      sni: 185.156.44.99
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: 185.156.44.99
--     name: hys_185.156.44.99_0
-      server: 185.156.44.99
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1:gfhysteria2024"
-      sni: vk.com
-      down: 50
-      up: 10
-      tls: true
-      servername: vk.com
--     name: hys_66.94.121.46_0
-      server: 66.94.121.46
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1:gfhysteria2024"
-      sni: 66.94.121.46
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: 66.94.121.46
--     name: hys_66.94.121.46_0
-      server: 66.94.121.46
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1:gfhysteria2024"
-      sni: 66.94.121.46
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: 66.94.121.46
--     name: hys_66.94.121.46_0
-      server: 66.94.121.46
-      port: 0
-      udp: true
-      type: hysteria2
-      password: "gf1:gfhysteria2024"
-      sni: www.broadcom.com
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: www.broadcom.com
--     name: hys_66.94.121.46_0
-      server: 66.94.121.46
-      port: 0
-      udp: true
-      type: hysteria2
-      password: gf1
-      sni: 66.94.121.46
-      insecure: true
-      tls: true
-      skip-cert-verify: true
-      servername: 66.94.121.46
+      servername: musicclips.videolinks.ru
+      client-fingerprint: safari
 -     name: hys_201.51.24.4_0
       server: 201.51.24.4
       port: 0
@@ -794,6 +624,102 @@ proxies:
       sni: hys22.wba-pn.ru
       tls: true
       servername: hys22.wba-pn.ru
+-     name: hys_faq.wwwinternetvideo.click_0
+      server: faq.wwwinternetvideo.click
+      port: 0
+      udp: true
+      type: hysteria2
+      password: sOiWCQ2AdIV0OWNuqQVyWp4JZnRxdyLROSjX
+      sni: cabinet.wwwinternetvideo.click
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: cabinet.wwwinternetvideo.click
+-     name: hys_faq.wwwinternetvideo.click_0
+      server: faq.wwwinternetvideo.click
+      port: 0
+      udp: true
+      type: hysteria2
+      password: sOiWCQ2AdIV0OWNuqQVyWp4JZnRxdyLROSjX
+      sni: cabinet.wwwinternetvideo.click
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: cabinet.wwwinternetvideo.click
+-     name: hys_hhhhh.apruxdomain.lol_0
+      server: hhhhh.apruxdomain.lol
+      port: 0
+      udp: true
+      type: hysteria2
+      password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
+      obfs: salamander
+      sni: hhhhh.apruxdomain.lol
+      tls: true
+      servername: hhhhh.apruxdomain.lol
+-     name: hys_hhhhh.apruxdomain.lol_0
+      server: hhhhh.apruxdomain.lol
+      port: 0
+      udp: true
+      type: hysteria2
+      password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
+      obfs: salamander
+      sni: hhhhh.apruxdomain.lol
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: hhhhh.apruxdomain.lol
+-     name: hys_hhhhh.apruxdomain.lol_0
+      server: hhhhh.apruxdomain.lol
+      port: 0
+      udp: true
+      type: hysteria2
+      password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
+      obfs: salamander
+      sni: hhhhh.apruxdomain.lol
+      tls: true
+      servername: hhhhh.apruxdomain.lol
+-     name: hys_hhhhh.apruxdomain.lol_0
+      server: hhhhh.apruxdomain.lol
+      port: 0
+      udp: true
+      type: hysteria2
+      password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
+      obfs: salamander
+      sni: hhhhh.apruxdomain.lol
+      tls: true
+      servername: hhhhh.apruxdomain.lol
+-     name: hys_hhhhh.apruxdomain.lol_0
+      server: hhhhh.apruxdomain.lol
+      port: 0
+      udp: true
+      type: hysteria2
+      password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
+      obfs: salamander
+      sni: hhhhh.apruxdomain.lol
+      tls: true
+      servername: hhhhh.apruxdomain.lol
+-     name: hys_hold.wwwinternetvideo.click_0
+      server: hold.wwwinternetvideo.click
+      port: 0
+      udp: true
+      type: hysteria2
+      password: umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx
+      sni: germany1.h2corp.local
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: germany1.h2corp.local
+-     name: hys_hold.wwwinternetvideo.click_0
+      server: hold.wwwinternetvideo.click
+      port: 0
+      udp: true
+      type: hysteria2
+      password: umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx
+      sni: germany1.h2corp.local
+      insecure: true
+      tls: true
+      skip-cert-verify: true
+      servername: germany1.h2corp.local
 -     name: hys_8.209.247.109_0
       server: 8.209.247.109
       port: 0
@@ -838,19 +764,10 @@ proxies:
       tls: true
       skip-cert-verify: true
       servername: bing.com
--     name: hys_8.209.247.109_0
-      server: 8.209.247.109
-      port: 0
-      udp: true
-      type: hysteria2
-      password: usqmqUKJFIlCmvkCNSY64L3k
-      sni: bing.com
-      tls: true
-      servername: bing.com
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [hys_93.119.195.207_0, hys_82.24.142.18_0, hys_82.24.142.18_0, hys_188.225.38.181_0, hys_img.chesslore.wiki_0, hys_img.chesslore.wiki_0, hys_s5.libertyrunet.store_0, hys_45.139.196.56_0, hys_45.139.196.56_0, hys_45.139.196.59_0, hys_45.139.196.59_0, hys_45.139.196.60_0, hys_45.139.196.60_0, hys_136.148.83.69_0, hys_136.148.83.69_0, hys_131.123.42.245_0, hys_ch.alderfield.apruxdomain.xyz_0, hys_fi.alderfield.apruxdomain.xyz_0, hys_pl.alderfield.apruxdomain.xyz_0, hys_pl.alderfield.apruxdomain.xyz_0, hys_se-reserv.alderfield.apruxdomain.xyz_0, hys_se-reserv.alderfield.apruxdomain.xyz_0, hys_146.103.102.187_0, hys_72.5.43.195_0, hys_72.56.92.120_0, hys_72.56.92.120_0, hys_38.207.136.9_0, hys_51.15.19.206_0, hys_31.76.21.209_0, hys_178.17.58.55_0, hys_195.133.24.124_0, hys_195.133.24.124_0, hys_82.38.60.15_0, hys_82.38.60.15_0, hys_177.3.209.210_0, hys_48.102.143.105_0, hys_201.58.184.209_0, hys_95.216.27.15_0, hys_217.60.94.247_0, hys_217.60.94.247_0, hys_217.60.94.247_0, hys_217.60.94.247_0, hys_31.58.118.183_0, hys_31.58.118.183_0, hys_62.210.124.146_0, hys_62.210.124.146_0, hys_62.210.124.146_0, hys_173.249.207.119_0, hys_173.249.207.119_0, hys_172.87.24.53_0, hys_172.87.24.53_0, hys_172.87.24.53_0, hys_66.90.116.144_0, hys_66.90.116.144_0, hys_66.90.116.144_0, hys_66.90.116.144_0, hys_66.90.116.144_0, hys_66.90.116.144_0, hys_66.90.116.144_0, hys_185.156.44.99_0, hys_185.156.44.99_0, hys_185.156.44.99_0, hys_185.156.44.99_0, hys_5.129.235.85_0, hys_5.129.235.85_0, hys_66.94.121.46_0, hys_66.94.121.46_0, hys_66.94.121.46_0, hys_66.94.121.46_0, hys_185.156.44.99_0, hys_185.156.44.99_0, hys_185.156.44.99_0, hys_66.94.121.46_0, hys_66.94.121.46_0, hys_66.94.121.46_0, hys_66.94.121.46_0, hys_201.51.24.4_0, hys_201.51.24.4_0, hys_8.209.247.109_0, hys_8.209.247.109_0, hys_8.209.247.109_0, hys_8.209.247.109_0, hys_8.209.247.109_0]
+      proxies: [hys_153.52.144.32_0, hys_153.52.144.32_0, hys_82.24.142.18_0, hys_fr3.umarketvpn.pro_0, hys_188.225.38.181_0, hys_pixelcast.wwwinternetvideo.click_0, hys_pixelcast.wwwinternetvideo.click_0, hys_s5.libertyrunet.store_0, hys_131.123.42.245_0, hys_ch.alderfield.apruxdomain.xyz_0, hys_fi.alderfield.apruxdomain.xyz_0, hys_pl.alderfield.apruxdomain.xyz_0, hys_se-reserv.alderfield.apruxdomain.xyz_0, hys_72.5.43.195_0, hys_72.5.43.195_0, hys_fin14qr.wwwinternetvideo.click_0, hys_fin14qr.wwwinternetvideo.click_0, hys_72.56.92.120_0, hys_72.56.92.120_0, hys_hysteria.udpgw.com_0, hys_31.76.21.209_0, hys_31.76.21.209_0, hys_178.17.58.55_0, hys_195.133.24.124_0, hys_195.133.24.124_0, hys_82.38.60.15_0, hys_82.38.60.15_0, hys_48.102.143.105_0, hys_217.60.94.247_0, hys_217.60.94.247_0, hys_217.60.94.247_0, hys_217.60.94.247_0, hys_31.58.118.183_0, hys_31.58.118.183_0, hys_31.58.118.183_0, hys_31.58.118.183_0, hys_31.58.118.183_0, hys_dc1.evilnet.lat_443, hys_dc1.evilnet.lat_0, hys_dc1.evilnet.lat_0, hys_dc1.evilnet.lat_0, hys_dc1.evilnet.lat_0, hys_ex.physics.rest_0, hys_62.210.124.146_0, hys_173.249.207.119_0, hys_172.87.24.53_0, hys_172.87.24.53_0, hys_172.87.24.53_0, hys_172.87.24.53_0, hys_172.87.24.53_0, hys_66.90.116.144_0, hys_66.90.116.144_0, hys_66.90.116.144_0, hys_66.90.116.144_0, hys_5.129.235.85_0, hys_66.94.121.46_0, hys_5.129.235.85_0, hys_66.94.121.46_0, hys_66.94.121.46_0, hys_musicclips.videolinks.ru_0, hys_201.51.24.4_0, hys_201.51.24.4_0, hys_faq.wwwinternetvideo.click_0, hys_faq.wwwinternetvideo.click_0, hys_hhhhh.apruxdomain.lol_0, hys_hhhhh.apruxdomain.lol_0, hys_hhhhh.apruxdomain.lol_0, hys_hhhhh.apruxdomain.lol_0, hys_hhhhh.apruxdomain.lol_0, hys_hold.wwwinternetvideo.click_0, hys_hold.wwwinternetvideo.click_0, hys_8.209.247.109_0, hys_8.209.247.109_0, hys_8.209.247.109_0, hys_8.209.247.109_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

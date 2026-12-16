@@ -10,21 +10,231 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
--     name: vless_130.94.75.163_0
-      server: 130.94.75.163
+-     name: trojan_time.is_0
+      server: time.is
+      port: 0
+      udp: true
+      type: trojan
+      password: 22367c45-f6c4-4ca8-1d52-d9787d7bbe91
+      tls: true
+      servername: cm3-bpg.filegear-sg.me
+-     name: trojan_time.is_0
+      server: time.is
+      port: 0
+      udp: true
+      type: trojan
+      password: vip
+      tls: true
+      servername: heihu880.pages.dev
+-     name: "vless_171.22.18.65:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"scMaxEachPostBytes\":\"9000\",\"scMinPostsIntervalMs\":\"5\",\"seqKey\":\"part_index\",\"seqPlacement\":\"cookie\",\"serverMaxHeaderBytes\":32768,\"sessionIDKey\":\"stream_auth\",\"sessionIDPlacement\":\"cookie\",\"sessionKey\":\"stream_auth\",\"sessionPlacement\":\"cookie\",\"uplinkDataKey\":\"X-Media-Data\",\"uplinkDataPlacement\":\"header\",\"uplinkHTTPMethod\":\"GET\",\"xPaddingBytes\":\"96-1040\",\"xPaddingHeader\":\"X-Media-Token\",\"xPaddingKey\":\"_t\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxLifetimeMs\":0,\"cMaxReuseTimes\":\"36-96\",\"hMaxRequestTimes\":\"320-640\",\"hMaxReusableSecs\":\"720-1800\",\"maxConcurrency\":\"8-32\",\"maxConnections\"_0"
+      server: "171.22.18.65:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"scMaxEachPostBytes\":\"9000\",\"scMinPostsIntervalMs\":\"5\",\"seqKey\":\"part_index\",\"seqPlacement\":\"cookie\",\"serverMaxHeaderBytes\":32768,\"sessionIDKey\":\"stream_auth\",\"sessionIDPlacement\":\"cookie\",\"sessionKey\":\"stream_auth\",\"sessionPlacement\":\"cookie\",\"uplinkDataKey\":\"X-Media-Data\",\"uplinkDataPlacement\":\"header\",\"uplinkHTTPMethod\":\"GET\",\"xPaddingBytes\":\"96-1040\",\"xPaddingHeader\":\"X-Media-Token\",\"xPaddingKey\":\"_t\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxLifetimeMs\":0,\"cMaxReuseTimes\":\"36-96\",\"hMaxRequestTimes\":\"320-640\",\"hMaxReusableSecs\":\"720-1800\",\"maxConcurrency\":\"8-32\",\"maxConnections\""
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      tls: true
+      servername: public.external.exit51.eclipsecore.is
+      client-fingerprint: chrome
+      network: xhttp
+      xhttp-opts:
+        path: /api/v4/media/promo/
+        host: public.external.exit51.eclipsecore.is
+-     name: vless_185.143.178.113_0
+      server: 185.143.178.113
       port: 0
       udp: true
       type: vless
       uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
       flow: xtls-rprx-vision
       tls: true
-      servername: cdn.external.exit76.eclipsecore.is
-      client-fingerprint: ios
+      servername: cdn.external.exit78.eclipsecore.is
       reality-opts:
-        public-key: dRZUx7Nkifyn9U3NYPlI7JU9ux7wvJ4aFePYHm5BdFc
-        short-id: b573a47b8af95779
--     name: "vless_87.228.101.54:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"scMaxEachPostBytes\":9000,\"scMinPostsIntervalMs\":5,\"seqKey\":\"part_index\",\"seqPlacement\":\"cookie\",\"serverMaxHeaderBytes\":32768,\"sessionIDKey\":\"stream_auth\",\"sessionIDPlacement\":\"cookie\",\"sessionKey\":\"stream_auth\",\"sessionPlacement\":\"cookie\",\"uplinkDataKey\":\"X-Media-Data\",\"uplinkDataPlacement\":\"header\",\"uplinkHTTPMethod\":\"GET\",\"xPaddingBytes\":\"96-1040\",\"xPaddingHeader\":\"X-Media-Token\",\"xPaddingKey\":\"_t\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxLifetimeMs\":0,\"cMaxReuseTimes\":\"36-96\",\"hMaxRequestTimes\":\"320-640\",\"hMaxReusableSecs\":\"720-1800\",\"maxConcurrency\":\"8-32\",\"maxConnections\"_0"
-      server: "87.228.101.54:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"scMaxEachPostBytes\":9000,\"scMinPostsIntervalMs\":5,\"seqKey\":\"part_index\",\"seqPlacement\":\"cookie\",\"serverMaxHeaderBytes\":32768,\"sessionIDKey\":\"stream_auth\",\"sessionIDPlacement\":\"cookie\",\"sessionKey\":\"stream_auth\",\"sessionPlacement\":\"cookie\",\"uplinkDataKey\":\"X-Media-Data\",\"uplinkDataPlacement\":\"header\",\"uplinkHTTPMethod\":\"GET\",\"xPaddingBytes\":\"96-1040\",\"xPaddingHeader\":\"X-Media-Token\",\"xPaddingKey\":\"_t\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxLifetimeMs\":0,\"cMaxReuseTimes\":\"36-96\",\"hMaxRequestTimes\":\"320-640\",\"hMaxReusableSecs\":\"720-1800\",\"maxConcurrency\":\"8-32\",\"maxConnections\""
+        public-key: 7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw
+        short-id: f9fa6cd4cd545ba9
+-     name: vless_185.143.178.113_0
+      server: 185.143.178.113
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: cdn.external.exit78.eclipsecore.is
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: 7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw
+        short-id: f9fa6cd4cd545ba9
+-     name: vless_185.143.178.113_0
+      server: 185.143.178.113
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: cdn.external.exit78.eclipsecore.is
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: 7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw
+        short-id: f9fa6cd4cd545ba9
+-     name: vless_185.143.178.113_0
+      server: 185.143.178.113
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: cdn.external.exit78.eclipsecore.is
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: 7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw
+        short-id: f9fa6cd4cd545ba9
+-     name: vless_185.143.178.113_0
+      server: 185.143.178.113
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: cdn.external.exit78.eclipsecore.is
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: 7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw
+        short-id: f9fa6cd4cd545ba9
+-     name: vless_185.143.178.113_0
+      server: 185.143.178.113
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: cdn.external.exit78.eclipsecore.is
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: 7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw
+        short-id: f9fa6cd4cd545ba9
+-     name: vless_185.143.178.113_0
+      server: 185.143.178.113
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: cdn.external.exit78.eclipsecore.is
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: 7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw
+        short-id: f9fa6cd4cd545ba9
+-     name: vless_185.143.178.113_0
+      server: 185.143.178.113
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: cdn.external.exit78.eclipsecore.is
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: 7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw
+        short-id: f9fa6cd4cd545ba9
+-     name: vless_185.143.178.113_0
+      server: 185.143.178.113
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: cdn.external.exit78.eclipsecore.is
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: 7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw
+        short-id: f9fa6cd4cd545ba9
+-     name: vless_185.143.178.113_0
+      server: 185.143.178.113
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: cdn.external.exit78.eclipsecore.is
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: 7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw
+        short-id: f9fa6cd4cd545ba9
+-     name: vless_45.132.179.81_0
+      server: 45.132.179.81
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: ru-out.eclipsecore.is
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw
+        short-id: c167e57472d8b20e
+-     name: vless_45.132.179.81_0
+      server: 45.132.179.81
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: ru-out.eclipsecore.is
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw
+        short-id: c167e57472d8b20e
+-     name: vless_45.132.179.81_0
+      server: 45.132.179.81
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: ru-out.eclipsecore.is
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw
+        short-id: c167e57472d8b20e
+-     name: vless_45.132.179.81_0
+      server: 45.132.179.81
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: ru-out.eclipsecore.is
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw
+        short-id: c167e57472d8b20e
+-     name: vless_45.132.179.81_0
+      server: 45.132.179.81
+      port: 0
+      udp: true
+      type: vless
+      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: ru-out.eclipsecore.is
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw
+        short-id: c167e57472d8b20e
+-     name: "vless_87.228.101.54:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"xmux\": {\"cMaxLifetimeMs\": 0, \"cMaxReuseTimes\": \"36-96\", \"maxConcurrency\": \"8-32\", \"maxConnections\": 0, \"hMaxRequestTimes\": \"320-640\", \"hMaxReusableSecs\": \"720-1800\"}, \"seqKey\": \"part_index\", \"sessionKey\": \"stream_auth\", \"xPaddingKey\": \"_t\", \"seqPlacement\": \"cookie\", \"sessionIDKey\": \"stream_auth\", \"uplinkDataKey\": \"X-Media-Data\", \"xPaddingBytes\": \"96-1040\", \"xPaddingHeader\": \"X-Media-Token\", \"xPaddingMethod\": \"tokenish\", \"sessionPlacement\": \"cookie\", \"uplinkHTTPMethod\": \"GET\", \"xPaddingObfsMode\": true, \"xPaddingPlacement\": \"queryInHeader\", \"scMaxEachPostBytes\": 9000, \"sessionIDPlacement\": \"cookie\", \"uplinkDataPlacement\": \"header\", \"scMinPostsIntervalMs\": 5, \"serverMaxHeaderBytes\"_0"
+      server: "87.228.101.54:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"xmux\": {\"cMaxLifetimeMs\": 0, \"cMaxReuseTimes\": \"36-96\", \"maxConcurrency\": \"8-32\", \"maxConnections\": 0, \"hMaxRequestTimes\": \"320-640\", \"hMaxReusableSecs\": \"720-1800\"}, \"seqKey\": \"part_index\", \"sessionKey\": \"stream_auth\", \"xPaddingKey\": \"_t\", \"seqPlacement\": \"cookie\", \"sessionIDKey\": \"stream_auth\", \"uplinkDataKey\": \"X-Media-Data\", \"xPaddingBytes\": \"96-1040\", \"xPaddingHeader\": \"X-Media-Token\", \"xPaddingMethod\": \"tokenish\", \"sessionPlacement\": \"cookie\", \"uplinkHTTPMethod\": \"GET\", \"xPaddingObfsMode\": true, \"xPaddingPlacement\": \"queryInHeader\", \"scMaxEachPostBytes\": 9000, \"sessionIDPlacement\": \"cookie\", \"uplinkDataPlacement\": \"header\", \"scMinPostsIntervalMs\": 5, \"serverMaxHeaderBytes\""
       port: 0
       udp: true
       type: vless
@@ -39,7 +249,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_130.94.75.163_0, "vless_87.228.101.54:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"scMaxEachPostBytes\":9000,\"scMinPostsIntervalMs\":5,\"seqKey\":\"part_index\",\"seqPlacement\":\"cookie\",\"serverMaxHeaderBytes\":32768,\"sessionIDKey\":\"stream_auth\",\"sessionIDPlacement\":\"cookie\",\"sessionKey\":\"stream_auth\",\"sessionPlacement\":\"cookie\",\"uplinkDataKey\":\"X-Media-Data\",\"uplinkDataPlacement\":\"header\",\"uplinkHTTPMethod\":\"GET\",\"xPaddingBytes\":\"96-1040\",\"xPaddingHeader\":\"X-Media-Token\",\"xPaddingKey\":\"_t\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxLifetimeMs\":0,\"cMaxReuseTimes\":\"36-96\",\"hMaxRequestTimes\":\"320-640\",\"hMaxReusableSecs\":\"720-1800\",\"maxConcurrency\":\"8-32\",\"maxConnections\"_0"]
+      proxies: [trojan_time.is_0, trojan_time.is_0, "vless_171.22.18.65:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"scMaxEachPostBytes\":\"9000\",\"scMinPostsIntervalMs\":\"5\",\"seqKey\":\"part_index\",\"seqPlacement\":\"cookie\",\"serverMaxHeaderBytes\":32768,\"sessionIDKey\":\"stream_auth\",\"sessionIDPlacement\":\"cookie\",\"sessionKey\":\"stream_auth\",\"sessionPlacement\":\"cookie\",\"uplinkDataKey\":\"X-Media-Data\",\"uplinkDataPlacement\":\"header\",\"uplinkHTTPMethod\":\"GET\",\"xPaddingBytes\":\"96-1040\",\"xPaddingHeader\":\"X-Media-Token\",\"xPaddingKey\":\"_t\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxLifetimeMs\":0,\"cMaxReuseTimes\":\"36-96\",\"hMaxRequestTimes\":\"320-640\",\"hMaxReusableSecs\":\"720-1800\",\"maxConcurrency\":\"8-32\",\"maxConnections\"_0", vless_185.143.178.113_0, vless_185.143.178.113_0, vless_185.143.178.113_0, vless_185.143.178.113_0, vless_185.143.178.113_0, vless_185.143.178.113_0, vless_185.143.178.113_0, vless_185.143.178.113_0, vless_185.143.178.113_0, vless_185.143.178.113_0, vless_45.132.179.81_0, vless_45.132.179.81_0, vless_45.132.179.81_0, vless_45.132.179.81_0, vless_45.132.179.81_0, "vless_87.228.101.54:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"xmux\": {\"cMaxLifetimeMs\": 0, \"cMaxReuseTimes\": \"36-96\", \"maxConcurrency\": \"8-32\", \"maxConnections\": 0, \"hMaxRequestTimes\": \"320-640\", \"hMaxReusableSecs\": \"720-1800\"}, \"seqKey\": \"part_index\", \"sessionKey\": \"stream_auth\", \"xPaddingKey\": \"_t\", \"seqPlacement\": \"cookie\", \"sessionIDKey\": \"stream_auth\", \"uplinkDataKey\": \"X-Media-Data\", \"xPaddingBytes\": \"96-1040\", \"xPaddingHeader\": \"X-Media-Token\", \"xPaddingMethod\": \"tokenish\", \"sessionPlacement\": \"cookie\", \"uplinkHTTPMethod\": \"GET\", \"xPaddingObfsMode\": true, \"xPaddingPlacement\": \"queryInHeader\", \"scMaxEachPostBytes\": 9000, \"sessionIDPlacement\": \"cookie\", \"uplinkDataPlacement\": \"header\", \"scMinPostsIntervalMs\": 5, \"serverMaxHeaderBytes\"_0"]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

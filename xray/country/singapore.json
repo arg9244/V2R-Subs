@@ -53,121 +53,19 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_www.visa.com.sg_0",
-      "protocol": "vless",
+      "tag": "trojan_www.visa.com.sg_0",
+      "protocol": "trojan",
       "settings": {
         "address": "www.visa.com.sg",
         "port": 0,
-        "id": "1753c03f-39c4-4bf2-ae83-38e90c847e8e",
-        "tls": "tls",
-        "encryption": "none"
+        "password": "trojan",
+        "level": 0
       },
       "streamSettings": {
         "security": "tls",
         "tlsSettings": {
-          "serverName": "ydyg0908.mynameiszt.eu.org",
+          "serverName": "pangpi.pages.dev",
           "allowInsecure": false
-        },
-        "network": "ws",
-        "wsSettings": {
-          "path": "/?ed=2560"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_www.visa.com.sg_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "www.visa.com.sg",
-        "port": 0,
-        "id": "1753c03f-39c4-4bf2-ae83-38e90c847e8e",
-        "tls": "tls"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "ydyg0908.mynameiszt.eu.org",
-          "allowInsecure": false
-        },
-        "network": "ws",
-        "wsSettings": {
-          "path": "/?ed=2560fp=random"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_www.visa.com.sg_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "www.visa.com.sg",
-        "port": 0,
-        "id": "1753c03f-39c4-4bf2-ae83-38e90c847e8e",
-        "tls": "tls"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "ydyg0908.mynameiszt.eu.org",
-          "allowInsecure": false
-        },
-        "network": "ws",
-        "wsSettings": {
-          "path": "%2F%3Fed%3D2560"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_www.visa.com.sg_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "www.visa.com.sg",
-        "port": 0,
-        "id": "37d0b151-023e-4729-9994-45a7d9df5fd1",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "pardazeshvpn-tg23.pages.dev",
-          "allowInsecure": false
-        },
-        "network": "ws",
-        "wsSettings": {
-          "path": "/TELEGRAM-MARAMBASHI/?ed=2048"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_www.visa.com.sg_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "www.visa.com.sg",
-        "port": 0,
-        "id": "d8235de7-84c7-4454-b333-4d854c393929",
-        "tls": "none"
-      },
-      "streamSettings": {
-        "security": "none",
-        "network": "ws",
-        "wsSettings": {
-          "path": "/pyip=ProxyIP.US.CMLiussss.net"
         }
       },
       "mux": {
@@ -217,11 +115,7 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_www.visa.com.sg_0",
-          "vless_www.visa.com.sg_0",
-          "vless_www.visa.com.sg_0",
-          "vless_www.visa.com.sg_0",
-          "vless_www.visa.com.sg_0"
+          "trojan_www.visa.com.sg_0"
         ],
         "strategy": {
           "type": "leastPing",

@@ -39,7 +39,33 @@ proxies:
       port: 0
       udp: true
       type: vless
-      uuid: 2470c1c2-c301-4605-bcc9-b1035b290610
+      uuid: 47c5636b-1819-4517-9814-484b7a01352d
+      tls: true
+      servername: us-cdn.nexavps.com.tr
+      client-fingerprint: chrome
+      network: xhttp
+      xhttp-opts:
+        path: /usx-7q4n8w
+        host: us-cdn.nexavps.com.tr
+-     name: vless_216.24.57.1_0
+      server: 216.24.57.1
+      port: 0
+      udp: true
+      type: vless
+      uuid: 9c654da5-6cbf-4bbb-ae53-2a17b3452570
+      tls: true
+      servername: us-cdn.nexavps.com.tr
+      client-fingerprint: chrome
+      network: xhttp
+      xhttp-opts:
+        path: /usx-7q4n8w
+        host: us-cdn.nexavps.com.tr
+-     name: vless_render.com_0
+      server: render.com
+      port: 0
+      udp: true
+      type: vless
+      uuid: 9c654da5-6cbf-4bbb-ae53-2a17b3452570
       tls: true
       servername: us-cdn.nexavps.com.tr
       client-fingerprint: chrome
@@ -60,19 +86,6 @@ proxies:
       network: ws
       ws-opts:
         path: /
--     name: vless_104.18.32.47_0
-      server: 104.18.32.47
-      port: 0
-      udp: true
-      type: vless
-      uuid: a4b96207-61fd-4ab3-aa1d-1e26fb02dc3b
-      tls: true
-      servername: de.mrtech.com.tr
-      alpn: [http/1.1]
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /
 -     name: vless_45.130.125.76_0
       server: 45.130.125.76
       port: 0
@@ -97,17 +110,6 @@ proxies:
       xhttp-opts:
         path: /
         host: drrfddgbv.turbooserver.net.tr
--     name: vless_45.130.125.76_0
-      server: 45.130.125.76
-      port: 0
-      udp: true
-      type: vless
-      uuid: b37be529-83c9-4851-a3cf-73d7d05bf308
-      tls: true
-      servername: drrfddgbv.turbooserver.net.tr
-      network: ws
-      ws-opts:
-        path: /
 -     name: vless_45.130.125.76_0
       server: 45.130.125.76
       port: 0
@@ -130,10 +132,23 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: xzy
+-     name: vless_render.com_0
+      server: render.com
+      port: 0
+      udp: true
+      type: vless
+      uuid: e328b4a8-ccb7-49f0-a471-f0bd0502c04d
+      tls: true
+      servername: us-cdn.nexavps.com.tr
+      client-fingerprint: chrome
+      network: xhttp
+      xhttp-opts:
+        path: /usx-7q4n8w
+        host: us-cdn.nexavps.com.tr
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_162.159.136.234_0, vless_194.76.18.253_0, vless_216.24.57.1_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_104.21.20.192_0]
+      proxies: [vless_162.159.136.234_0, vless_194.76.18.253_0, vless_216.24.57.1_0, vless_216.24.57.1_0, vless_render.com_0, vless_104.18.32.47_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_104.21.20.192_0, vless_render.com_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50
