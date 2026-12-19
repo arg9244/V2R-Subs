@@ -51,30 +51,6 @@ proxies:
       password: 19877587-ed94-4033-88cd-4ac50a5e8718
       tls: true
       servername: dimskiee.biz.id
--     name: trojan_170.114.45.6_0
-      server: 170.114.45.6
-      port: 0
-      udp: true
-      type: trojan
-      password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
-      tls: true
-      servername: support.nathaya.web.id
--     name: trojan_170.114.45.6_0
-      server: 170.114.45.6
-      port: 0
-      udp: true
-      type: trojan
-      password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
-      tls: true
-      servername: support.nathaya.web.id
--     name: trojan_170.114.46.6_0
-      server: 170.114.46.6
-      port: 0
-      udp: true
-      type: trojan
-      password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
-      tls: true
-      servername: support.nathaya.web.id
 -     name: trojan_193.180.211.52_0
       server: 193.180.211.52
       port: 0
@@ -83,26 +59,8 @@ proxies:
       password: 72a9357f-8841-4229-ad79-c3fdee0aae51
       tls: true
       servername: joss.dus.biz.id
--     name: trojan_104.21.79.17_0
-      server: 104.21.79.17
-      port: 0
-      udp: true
-      type: trojan
-      password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-      tls: true
-      servername: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
--     name: trojan_104.21.79.17_0
-      server: 104.21.79.17
-      port: 0
-      udp: true
-      type: trojan
-      password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-      tls: true
-      servername: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-      alpn: [http/1.1]
-      client-fingerprint: chrome
--     name: trojan_104.21.79.17_0
-      server: 104.21.79.17
+-     name: trojan_108.62.160.192_0
+      server: 108.62.160.192
       port: 0
       udp: true
       type: trojan
@@ -136,6 +94,7 @@ proxies:
       type: trojan
       password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
       tls: true
+      skip-cert-verify: true
       servername: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
 -     name: trojan_159.69.25.32_0
       server: 159.69.25.32
@@ -146,6 +105,15 @@ proxies:
       tls: true
       skip-cert-verify: true
       servername: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+-     name: trojan_159.69.25.32_0
+      server: 159.69.25.32
+      port: 0
+      udp: true
+      type: trojan
+      password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+      tls: true
+      servername: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+      alpn: [http/1.1]
 -     name: trojan_109.169.76.23_0
       server: 109.169.76.23
       port: 0
@@ -302,7 +270,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [trojan_104.18.32.87_0, trojan_104.21.70.21_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_104.18.153.182_0, trojan_170.114.45.6_0, trojan_170.114.45.6_0, trojan_170.114.46.6_0, trojan_193.180.211.52_0, trojan_104.21.79.17_0, trojan_104.21.79.17_0, trojan_104.21.79.17_0, trojan_159.69.25.32_0, trojan_159.69.25.32_0, trojan_159.69.25.32_0, trojan_159.69.25.32_0, trojan_109.169.76.23_0, trojan_81.22.132.183_0, trojan_104.21.72.109_0, trojan_172.67.156.25_0, trojan_172.67.181.173_0, vless_199.232.0.39_0, vless_199.232.1.47_0, vless_104.26.1.108_0, vless_104.26.0.108_0, vless_172.67.74.133_0, vless_104.18.12.51_0, vless_104.18.13.51_0, vless_104.18.13.51_0, vless_104.17.3.81_0, vless_104.17.3.81_0]
+      proxies: [trojan_104.18.32.87_0, trojan_104.21.70.21_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_104.18.153.182_0, trojan_193.180.211.52_0, trojan_108.62.160.192_0, trojan_159.69.25.32_0, trojan_159.69.25.32_0, trojan_159.69.25.32_0, trojan_159.69.25.32_0, trojan_159.69.25.32_0, trojan_109.169.76.23_0, trojan_81.22.132.183_0, trojan_104.21.72.109_0, trojan_172.67.156.25_0, trojan_172.67.181.173_0, vless_199.232.0.39_0, vless_199.232.1.47_0, vless_104.26.1.108_0, vless_104.26.0.108_0, vless_172.67.74.133_0, vless_104.18.12.51_0, vless_104.18.13.51_0, vless_104.18.13.51_0, vless_104.17.3.81_0, vless_104.17.3.81_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

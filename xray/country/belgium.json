@@ -53,19 +53,24 @@
   ],
   "outbounds": [
     {
-      "tag": "trojan_mfa.gov.ua_0",
-      "protocol": "trojan",
+      "tag": "vless_209.46.30.217_0",
+      "protocol": "vless",
       "settings": {
-        "address": "mfa.gov.ua",
+        "address": "209.46.30.217",
         "port": 0,
-        "password": "87d1bfd4-574e-4c96-ad42-0426f27461ff",
-        "level": 0
+        "id": "775213ac-3976-439a-8977-3277c0e4735d",
+        "tls": "tls",
+        "encryption": "none"
       },
       "streamSettings": {
         "security": "tls",
         "tlsSettings": {
-          "serverName": "_acme-challenge.2go.cloudns.be",
-          "allowInsecure": true
+          "serverName": "fq521.6789.cloudns.be",
+          "allowInsecure": false
+        },
+        "network": "ws",
+        "wsSettings": {
+          "path": "/twitter苏小柠security=tls"
         }
       },
       "mux": {
@@ -74,10 +79,10 @@
       }
     },
     {
-      "tag": "vless_209.46.30.217_0",
+      "tag": "vless_62.72.166.67_0",
       "protocol": "vless",
       "settings": {
-        "address": "209.46.30.217",
+        "address": "62.72.166.67",
         "port": 0,
         "id": "775213ac-3976-439a-8977-3277c0e4735d",
         "tls": "tls",
@@ -167,8 +172,8 @@
       {
         "tag": "leastPing",
         "selector": [
-          "trojan_mfa.gov.ua_0",
           "vless_209.46.30.217_0",
+          "vless_62.72.166.67_0",
           "vless_94.247.142.241_0"
         ],
         "strategy": {

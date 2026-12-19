@@ -23,10 +23,23 @@ proxies:
       reality-opts:
         public-key: W_VahGtN28jS59zNCnex-Bfpz2eNVY5VveQwkHoUZgQ
         short-id: acb05d85369b
+-     name: vless_204.152.198.135_0
+      server: 204.152.198.135
+      port: 0
+      udp: true
+      type: vless
+      uuid: d62f1228-251a-4fa9-a739-093244083cab
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.ie
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: W_VahGtN28jS59zNCnex-Bfpz2eNVY5VveQwkHoUZgQ
+        short-id: acb05d85369b
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_204.152.198.135_0]
+      proxies: [vless_204.152.198.135_0, vless_204.152.198.135_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

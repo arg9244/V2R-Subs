@@ -15,23 +15,14 @@ proxies:
       port: 0
       udp: true
       type: vless
-      uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+      uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
       network: ws
       ws-opts:
-        path: /put
--     name: vless_aisplay.ais.co.th_0
-      server: aisplay.ais.co.th
-      port: 0
-      udp: true
-      type: vless
-      uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
-      network: ws
-      ws-opts:
-        path: /zaya
+        path: /yay
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_aisplay.ais.co.th_0, vless_aisplay.ais.co.th_0]
+      proxies: [vless_aisplay.ais.co.th_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

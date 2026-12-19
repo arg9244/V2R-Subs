@@ -53,55 +53,265 @@
   ],
   "outbounds": [
     {
-      "tag": "trojan_time.is_0",
-      "protocol": "trojan",
-      "settings": {
-        "address": "time.is",
-        "port": 0,
-        "password": "22367c45-f6c4-4ca8-1d52-d9787d7bbe91",
-        "level": 0
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cm3-bpg.filegear-sg.me",
-          "allowInsecure": false
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "trojan_time.is_0",
-      "protocol": "trojan",
-      "settings": {
-        "address": "time.is",
-        "port": 0,
-        "password": "vip",
-        "level": 0
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "heihu880.pages.dev",
-          "allowInsecure": false
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_171.22.18.65:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"scMaxEachPostBytes\":\"9000\",\"scMinPostsIntervalMs\":\"5\",\"seqKey\":\"part_index\",\"seqPlacement\":\"cookie\",\"serverMaxHeaderBytes\":32768,\"sessionIDKey\":\"stream_auth\",\"sessionIDPlacement\":\"cookie\",\"sessionKey\":\"stream_auth\",\"sessionPlacement\":\"cookie\",\"uplinkDataKey\":\"X-Media-Data\",\"uplinkDataPlacement\":\"header\",\"uplinkHTTPMethod\":\"GET\",\"xPaddingBytes\":\"96-1040\",\"xPaddingHeader\":\"X-Media-Token\",\"xPaddingKey\":\"_t\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxLifetimeMs\":0,\"cMaxReuseTimes\":\"36-96\",\"hMaxRequestTimes\":\"320-640\",\"hMaxReusableSecs\":\"720-1800\",\"maxConcurrency\":\"8-32\",\"maxConnections\"_0",
+      "tag": "vless_166.0.132.251_0",
       "protocol": "vless",
       "settings": {
-        "address": "171.22.18.65:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"scMaxEachPostBytes\":\"9000\",\"scMinPostsIntervalMs\":\"5\",\"seqKey\":\"part_index\",\"seqPlacement\":\"cookie\",\"serverMaxHeaderBytes\":32768,\"sessionIDKey\":\"stream_auth\",\"sessionIDPlacement\":\"cookie\",\"sessionKey\":\"stream_auth\",\"sessionPlacement\":\"cookie\",\"uplinkDataKey\":\"X-Media-Data\",\"uplinkDataPlacement\":\"header\",\"uplinkHTTPMethod\":\"GET\",\"xPaddingBytes\":\"96-1040\",\"xPaddingHeader\":\"X-Media-Token\",\"xPaddingKey\":\"_t\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxLifetimeMs\":0,\"cMaxReuseTimes\":\"36-96\",\"hMaxRequestTimes\":\"320-640\",\"hMaxReusableSecs\":\"720-1800\",\"maxConcurrency\":\"8-32\",\"maxConnections\"",
+        "address": "166.0.132.251",
         "port": 0,
         "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls"
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "cdn.external.exit60.eclipsecore.is",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0",
+            "shortId": "4d5f27a11c2c1247"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_166.0.132.251_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "166.0.132.251",
+        "port": 0,
+        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "cdn.external.exit60.eclipsecore.is",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0",
+            "shortId": "4d5f27a11c2c1247"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_166.0.132.251_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "166.0.132.251",
+        "port": 0,
+        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "cdn.external.exit60.eclipsecore.is",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0",
+            "shortId": "4d5f27a11c2c1247"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_166.0.132.251_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "166.0.132.251",
+        "port": 0,
+        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "cdn.external.exit60.eclipsecore.is",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0",
+            "shortId": "4d5f27a11c2c1247"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_166.0.132.251_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "166.0.132.251",
+        "port": 0,
+        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "cdn.external.exit60.eclipsecore.is",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0",
+            "shortId": "4d5f27a11c2c1247"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_166.0.132.251_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "166.0.132.251",
+        "port": 0,
+        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "cdn.external.exit60.eclipsecore.is",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0",
+            "shortId": "4d5f27a11c2c1247"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_166.0.132.251_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "166.0.132.251",
+        "port": 0,
+        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "cdn.external.exit60.eclipsecore.is",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0",
+            "shortId": "4d5f27a11c2c1247"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_166.0.132.251_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "166.0.132.251",
+        "port": 0,
+        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "cdn.external.exit60.eclipsecore.is",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0",
+            "shortId": "4d5f27a11c2c1247"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_166.0.132.251_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "166.0.132.251",
+        "port": 0,
+        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "cdn.external.exit60.eclipsecore.is",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0",
+            "shortId": "4d5f27a11c2c1247"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_171.22.18.65_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "171.22.18.65",
+        "port": 0,
+        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+        "tls": "tls",
+        "encryption": "none"
       },
       "streamSettings": {
         "security": "tls",
@@ -117,27 +327,22 @@
       }
     },
     {
-      "tag": "vless_185.143.178.113_0",
+      "tag": "vless_171.22.18.65_0",
       "protocol": "vless",
       "settings": {
-        "address": "185.143.178.113",
+        "address": "171.22.18.65",
         "port": 0,
         "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
         "tls": "tls",
-        "flow": "xtls-rprx-vision",
         "encryption": "none"
       },
       "streamSettings": {
-        "security": "reality",
+        "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn.external.exit78.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw",
-            "shortId": "f9fa6cd4cd545ba9"
-          }
+          "serverName": "public.external.exit51.eclipsecore.is",
+          "allowInsecure": false
         },
-        "network": "tcp"
+        "network": "xhttp"
       },
       "mux": {
         "enabled": true,
@@ -145,27 +350,22 @@
       }
     },
     {
-      "tag": "vless_185.143.178.113_0",
+      "tag": "vless_171.22.18.65:443?mode=packet-up&path=/api/v4/media/promo/&security=tls&encryption=none&extra={\"xmux\": {\"cMaxLifetimeMs\": 0, \"cMaxReuseTimes\": \"36-96\", \"maxConcurrency\": \"8-32\", \"maxConnections\": \"0\", \"hMaxRequestTimes\": \"320-640\", \"hMaxReusableSecs\": \"720-1800\"}, \"seqKey\": \"part_index\", \"sessionKey\": \"stream_auth\", \"xPaddingKey\": \"_t\", \"seqPlacement\": \"cookie\", \"sessionIDKey\": \"stream_auth\", \"uplinkDataKey\": \"X-Media-Data\", \"xPaddingBytes\": \"96-1040\", \"xPaddingHeader\": \"X-Media-Token\", \"xPaddingMethod\": \"tokenish\", \"sessionPlacement\": \"cookie\", \"uplinkHTTPMethod\": \"GET\", \"xPaddingObfsMode\": true, \"xPaddingPlacement\": \"queryInHeader\", \"scMaxEachPostBytes\": \"9000\", \"sessionIDPlacement\": \"cookie\", \"uplinkDataPlacement\": \"header\", \"scMinPostsIntervalMs\": \"5\", \"serverMaxHeaderBytes\"_0",
       "protocol": "vless",
       "settings": {
-        "address": "185.143.178.113",
+        "address": "171.22.18.65:443?mode=packet-up&path=/api/v4/media/promo/&security=tls&encryption=none&extra={\"xmux\": {\"cMaxLifetimeMs\": 0, \"cMaxReuseTimes\": \"36-96\", \"maxConcurrency\": \"8-32\", \"maxConnections\": \"0\", \"hMaxRequestTimes\": \"320-640\", \"hMaxReusableSecs\": \"720-1800\"}, \"seqKey\": \"part_index\", \"sessionKey\": \"stream_auth\", \"xPaddingKey\": \"_t\", \"seqPlacement\": \"cookie\", \"sessionIDKey\": \"stream_auth\", \"uplinkDataKey\": \"X-Media-Data\", \"xPaddingBytes\": \"96-1040\", \"xPaddingHeader\": \"X-Media-Token\", \"xPaddingMethod\": \"tokenish\", \"sessionPlacement\": \"cookie\", \"uplinkHTTPMethod\": \"GET\", \"xPaddingObfsMode\": true, \"xPaddingPlacement\": \"queryInHeader\", \"scMaxEachPostBytes\": \"9000\", \"sessionIDPlacement\": \"cookie\", \"uplinkDataPlacement\": \"header\", \"scMinPostsIntervalMs\": \"5\", \"serverMaxHeaderBytes\"",
         "port": 0,
         "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
         "tls": "tls",
-        "flow": "xtls-rprx-vision",
         "encryption": "none"
       },
       "streamSettings": {
-        "security": "reality",
+        "security": "tls",
         "tlsSettings": {
-          "serverName": "cdn.external.exit78.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw",
-            "shortId": "f9fa6cd4cd545ba9"
-          }
+          "serverName": "public.external.exit51.eclipsecore.is",
+          "allowInsecure": false
         },
-        "network": "tcp"
+        "network": "xhttp"
       },
       "mux": {
         "enabled": true,
@@ -173,373 +373,10 @@
       }
     },
     {
-      "tag": "vless_185.143.178.113_0",
+      "tag": "vless_171.22.18.65_0",
       "protocol": "vless",
       "settings": {
-        "address": "185.143.178.113",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "cdn.external.exit78.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw",
-            "shortId": "f9fa6cd4cd545ba9"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_185.143.178.113_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "185.143.178.113",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "cdn.external.exit78.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw",
-            "shortId": "f9fa6cd4cd545ba9"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_185.143.178.113_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "185.143.178.113",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "cdn.external.exit78.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw",
-            "shortId": "f9fa6cd4cd545ba9"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_185.143.178.113_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "185.143.178.113",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "cdn.external.exit78.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw",
-            "shortId": "f9fa6cd4cd545ba9"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_185.143.178.113_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "185.143.178.113",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "cdn.external.exit78.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw",
-            "shortId": "f9fa6cd4cd545ba9"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_185.143.178.113_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "185.143.178.113",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "cdn.external.exit78.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw",
-            "shortId": "f9fa6cd4cd545ba9"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_185.143.178.113_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "185.143.178.113",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "cdn.external.exit78.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw",
-            "shortId": "f9fa6cd4cd545ba9"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_185.143.178.113_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "185.143.178.113",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "cdn.external.exit78.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw",
-            "shortId": "f9fa6cd4cd545ba9"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_45.132.179.81_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "45.132.179.81",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "ru-out.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw",
-            "shortId": "c167e57472d8b20e"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_45.132.179.81_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "45.132.179.81",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "ru-out.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw",
-            "shortId": "c167e57472d8b20e"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_45.132.179.81_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "45.132.179.81",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "ru-out.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw",
-            "shortId": "c167e57472d8b20e"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_45.132.179.81_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "45.132.179.81",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "ru-out.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw",
-            "shortId": "c167e57472d8b20e"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_45.132.179.81_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "45.132.179.81",
-        "port": 0,
-        "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "ru-out.eclipsecore.is",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw",
-            "shortId": "c167e57472d8b20e"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_87.228.101.54:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"xmux\": {\"cMaxLifetimeMs\": 0, \"cMaxReuseTimes\": \"36-96\", \"maxConcurrency\": \"8-32\", \"maxConnections\": 0, \"hMaxRequestTimes\": \"320-640\", \"hMaxReusableSecs\": \"720-1800\"}, \"seqKey\": \"part_index\", \"sessionKey\": \"stream_auth\", \"xPaddingKey\": \"_t\", \"seqPlacement\": \"cookie\", \"sessionIDKey\": \"stream_auth\", \"uplinkDataKey\": \"X-Media-Data\", \"xPaddingBytes\": \"96-1040\", \"xPaddingHeader\": \"X-Media-Token\", \"xPaddingMethod\": \"tokenish\", \"sessionPlacement\": \"cookie\", \"uplinkHTTPMethod\": \"GET\", \"xPaddingObfsMode\": true, \"xPaddingPlacement\": \"queryInHeader\", \"scMaxEachPostBytes\": 9000, \"sessionIDPlacement\": \"cookie\", \"uplinkDataPlacement\": \"header\", \"scMinPostsIntervalMs\": 5, \"serverMaxHeaderBytes\"_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "87.228.101.54:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"xmux\": {\"cMaxLifetimeMs\": 0, \"cMaxReuseTimes\": \"36-96\", \"maxConcurrency\": \"8-32\", \"maxConnections\": 0, \"hMaxRequestTimes\": \"320-640\", \"hMaxReusableSecs\": \"720-1800\"}, \"seqKey\": \"part_index\", \"sessionKey\": \"stream_auth\", \"xPaddingKey\": \"_t\", \"seqPlacement\": \"cookie\", \"sessionIDKey\": \"stream_auth\", \"uplinkDataKey\": \"X-Media-Data\", \"xPaddingBytes\": \"96-1040\", \"xPaddingHeader\": \"X-Media-Token\", \"xPaddingMethod\": \"tokenish\", \"sessionPlacement\": \"cookie\", \"uplinkHTTPMethod\": \"GET\", \"xPaddingObfsMode\": true, \"xPaddingPlacement\": \"queryInHeader\", \"scMaxEachPostBytes\": 9000, \"sessionIDPlacement\": \"cookie\", \"uplinkDataPlacement\": \"header\", \"scMinPostsIntervalMs\": 5, \"serverMaxHeaderBytes\"",
+        "address": "171.22.18.65",
         "port": 0,
         "id": "04bceda2-98aa-4de4-bdf5-868773e552bb",
         "tls": "tls"
@@ -599,25 +436,19 @@
       {
         "tag": "leastPing",
         "selector": [
-          "trojan_time.is_0",
-          "trojan_time.is_0",
-          "vless_171.22.18.65:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"scMaxEachPostBytes\":\"9000\",\"scMinPostsIntervalMs\":\"5\",\"seqKey\":\"part_index\",\"seqPlacement\":\"cookie\",\"serverMaxHeaderBytes\":32768,\"sessionIDKey\":\"stream_auth\",\"sessionIDPlacement\":\"cookie\",\"sessionKey\":\"stream_auth\",\"sessionPlacement\":\"cookie\",\"uplinkDataKey\":\"X-Media-Data\",\"uplinkDataPlacement\":\"header\",\"uplinkHTTPMethod\":\"GET\",\"xPaddingBytes\":\"96-1040\",\"xPaddingHeader\":\"X-Media-Token\",\"xPaddingKey\":\"_t\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxLifetimeMs\":0,\"cMaxReuseTimes\":\"36-96\",\"hMaxRequestTimes\":\"320-640\",\"hMaxReusableSecs\":\"720-1800\",\"maxConcurrency\":\"8-32\",\"maxConnections\"_0",
-          "vless_185.143.178.113_0",
-          "vless_185.143.178.113_0",
-          "vless_185.143.178.113_0",
-          "vless_185.143.178.113_0",
-          "vless_185.143.178.113_0",
-          "vless_185.143.178.113_0",
-          "vless_185.143.178.113_0",
-          "vless_185.143.178.113_0",
-          "vless_185.143.178.113_0",
-          "vless_185.143.178.113_0",
-          "vless_45.132.179.81_0",
-          "vless_45.132.179.81_0",
-          "vless_45.132.179.81_0",
-          "vless_45.132.179.81_0",
-          "vless_45.132.179.81_0",
-          "vless_87.228.101.54:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"xmux\": {\"cMaxLifetimeMs\": 0, \"cMaxReuseTimes\": \"36-96\", \"maxConcurrency\": \"8-32\", \"maxConnections\": 0, \"hMaxRequestTimes\": \"320-640\", \"hMaxReusableSecs\": \"720-1800\"}, \"seqKey\": \"part_index\", \"sessionKey\": \"stream_auth\", \"xPaddingKey\": \"_t\", \"seqPlacement\": \"cookie\", \"sessionIDKey\": \"stream_auth\", \"uplinkDataKey\": \"X-Media-Data\", \"xPaddingBytes\": \"96-1040\", \"xPaddingHeader\": \"X-Media-Token\", \"xPaddingMethod\": \"tokenish\", \"sessionPlacement\": \"cookie\", \"uplinkHTTPMethod\": \"GET\", \"xPaddingObfsMode\": true, \"xPaddingPlacement\": \"queryInHeader\", \"scMaxEachPostBytes\": 9000, \"sessionIDPlacement\": \"cookie\", \"uplinkDataPlacement\": \"header\", \"scMinPostsIntervalMs\": 5, \"serverMaxHeaderBytes\"_0"
+          "vless_166.0.132.251_0",
+          "vless_166.0.132.251_0",
+          "vless_166.0.132.251_0",
+          "vless_166.0.132.251_0",
+          "vless_166.0.132.251_0",
+          "vless_166.0.132.251_0",
+          "vless_166.0.132.251_0",
+          "vless_166.0.132.251_0",
+          "vless_166.0.132.251_0",
+          "vless_171.22.18.65_0",
+          "vless_171.22.18.65_0",
+          "vless_171.22.18.65:443?mode=packet-up&path=/api/v4/media/promo/&security=tls&encryption=none&extra={\"xmux\": {\"cMaxLifetimeMs\": 0, \"cMaxReuseTimes\": \"36-96\", \"maxConcurrency\": \"8-32\", \"maxConnections\": \"0\", \"hMaxRequestTimes\": \"320-640\", \"hMaxReusableSecs\": \"720-1800\"}, \"seqKey\": \"part_index\", \"sessionKey\": \"stream_auth\", \"xPaddingKey\": \"_t\", \"seqPlacement\": \"cookie\", \"sessionIDKey\": \"stream_auth\", \"uplinkDataKey\": \"X-Media-Data\", \"xPaddingBytes\": \"96-1040\", \"xPaddingHeader\": \"X-Media-Token\", \"xPaddingMethod\": \"tokenish\", \"sessionPlacement\": \"cookie\", \"uplinkHTTPMethod\": \"GET\", \"xPaddingObfsMode\": true, \"xPaddingPlacement\": \"queryInHeader\", \"scMaxEachPostBytes\": \"9000\", \"sessionIDPlacement\": \"cookie\", \"uplinkDataPlacement\": \"header\", \"scMinPostsIntervalMs\": \"5\", \"serverMaxHeaderBytes\"_0",
+          "vless_171.22.18.65_0"
         ],
         "strategy": {
           "type": "leastPing",

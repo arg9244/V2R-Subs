@@ -13,20 +13,28 @@
   ],
   "outbounds": [
     {
-      "tag": "trojan_mfa.gov.ua_0",
-      "server": "mfa.gov.ua",
+      "tag": "vless_209.46.30.217_0",
+      "server": "209.46.30.217",
       "server_port": 0,
-      "type": "trojan",
-      "password": "87d1bfd4-574e-4c96-ad42-0426f27461ff",
+      "type": "vless",
+      "uuid": "775213ac-3976-439a-8977-3277c0e4735d",
       "tls": {
         "enabled": true,
-        "insecure": true,
-        "server_name": "_acme-challenge.2go.cloudns.be"
+        "server_name": "fq521.6789.cloudns.be"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/twitter苏小柠security=tls"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
       }
     },
     {
-      "tag": "vless_209.46.30.217_0",
-      "server": "209.46.30.217",
+      "tag": "vless_62.72.166.67_0",
+      "server": "62.72.166.67",
       "server_port": 0,
       "type": "vless",
       "uuid": "775213ac-3976-439a-8977-3277c0e4735d",
@@ -68,8 +76,8 @@
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
-        "trojan_mfa.gov.ua_0",
         "vless_209.46.30.217_0",
+        "vless_62.72.166.67_0",
         "vless_94.247.142.241_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
