@@ -24,13 +24,6 @@ proxies:
       type: ss
       cipher: 2022-blake3-aes-256-gcm
       password: "TUBNn9B%2F0qyKsCHPhcDXQxk3MCEXT4P9ZfcSAKRB6ug%3D%3AXSIhH96GHmznuDSqHAGxAFdIvl%2FFtQQqNZf8pzBanf0%3D"
--     name: ss_vip12.farvyboy.ir_39182
-      server: vip12.farvyboy.ir
-      port: 39182
-      udp: true
-      type: ss
-      cipher: 2022-blake3-aes-256-gcm
-      password: "TUBNn9B%2F0qyKsCHPhcDXQxk3MCEXT4P9ZfcSAKRB6ug%3D:XSIhH96GHmznuDSqHAGxAFdIvl%2FFtQQqNZf8pzBanf0%3D"
 -     name: trojan_45.130.125.76_0
       server: 45.130.125.76
       port: 0
@@ -127,6 +120,14 @@ proxies:
       servername: 13l1.diginoshops10.ir
       alpn: [h2, http/1.1]
       client-fingerprint: chrome
+-     name: trojan_www.speedtest.net_0
+      server: www.speedtest.net
+      port: 0
+      udp: true
+      type: trojan
+      password: 578ade22-1e58-4c37-ce01-bfad51a72c62
+      tls: true
+      servername: 13l1.diginoshops10.ir
 -     name: trojan_172.66.47.95_0
       server: 172.66.47.95
       port: 0
@@ -276,6 +277,14 @@ proxies:
       tls: true
       servername: kanale-daily-configs.blackoutconnection.ir
       client-fingerprint: randomized
+-     name: trojan_193.8.139.22_0
+      server: 193.8.139.22
+      port: 0
+      udp: true
+      type: trojan
+      password: DyxOlYWfEYVf
+      tls: true
+      servername: sb24.ir
 -     name: trojan_172.66.45.13_0
       server: 172.66.45.13
       port: 0
@@ -565,49 +574,6 @@ proxies:
       skip-cert-verify: true
       servername: ikk---7-MiTiVPN----o.Maqror.ir
       alpn: [http/1.1]
-      client-fingerprint: chrome
--     name: trojan_www.speedtest.net_0
-      server: www.speedtest.net
-      port: 0
-      udp: true
-      type: trojan
-      password: MITIVPN
-      tls: true
-      servername: germany.App-Cloud.ir
-      alpn: [http/1.1]
-      client-fingerprint: chrome
--     name: trojan_www.speedtest.net_0
-      server: www.speedtest.net
-      port: 0
-      udp: true
-      type: trojan
-      password: MITIVPN
-      tls: true
-      skip-cert-verify: true
-      servername: UsnAba-bUbbks.MaQror.IR
-      alpn: [h2, http/1.1]
-      client-fingerprint: chrome
--     name: trojan_www.speedtest.net_0
-      server: www.speedtest.net
-      port: 0
-      udp: true
-      type: trojan
-      password: MITIVPN
-      tls: true
-      skip-cert-verify: true
-      servername: de-j7o-doo.MaQror.IR
-      alpn: [h2, http/1.1]
-      client-fingerprint: chrome
--     name: trojan_www.speedtest.net_0
-      server: www.speedtest.net
-      port: 0
-      udp: true
-      type: trojan
-      password: MITIVPN
-      tls: true
-      skip-cert-verify: true
-      servername: de-j7o-doo.MaQror.IR
-      alpn: [h2, http/1.1]
       client-fingerprint: chrome
 -     name: trojan_104.16.174.44_0
       server: 104.16.174.44
@@ -1126,8 +1092,8 @@ proxies:
       servername: Swdb-ueu-oe.MaQror.IR
       alpn: [h2, http/1.1]
       client-fingerprint: chrome
--     name: trojan_basecamp.com_0
-      server: basecamp.com
+-     name: trojan_www.speedtest.net_0
+      server: www.speedtest.net
       port: 0
       udp: true
       type: trojan
@@ -1135,28 +1101,6 @@ proxies:
       tls: true
       skip-cert-verify: true
       servername: fl-o--7-fllav.MaQror.IR
-      alpn: [h2, http/1.1]
-      client-fingerprint: chrome
--     name: trojan_www.speedtest.net_0
-      server: www.speedtest.net
-      port: 0
-      udp: true
-      type: trojan
-      password: MiTiVPN
-      tls: true
-      skip-cert-verify: true
-      servername: Swdb-ueu-oe.MaQror.IR
-      alpn: [h2, http/1.1]
-      client-fingerprint: chrome
--     name: trojan_www.speedtest.net_0
-      server: www.speedtest.net
-      port: 0
-      udp: true
-      type: trojan
-      password: MiTiVPN
-      tls: true
-      skip-cert-verify: true
-      servername: nlandif-o-nhdl.MaQror.IR
       alpn: [h2, http/1.1]
       client-fingerprint: chrome
 -     name: trojan_208.103.161.33_0
@@ -1856,6 +1800,12 @@ proxies:
       tls: true
       servername: a.aananas.ir
       client-fingerprint: chrome
+-     name: vless_www.parsvds.ir_0
+      server: www.parsvds.ir
+      port: 0
+      udp: true
+      type: vless
+      uuid: "--VPNCUSTOMIZE--"
 -     name: vless_104.16.61.8_0
       server: 104.16.61.8
       port: 0
@@ -1904,19 +1854,6 @@ proxies:
       network: ws
       ws-opts:
         path: /
--     name: vless_2.27.243.120_0
-      server: 2.27.243.120
-      port: 0
-      udp: true
-      type: vless
-      uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
-      tls: true
-      servername: germanyhetz.onlineblog.ir
-      client-fingerprint: firefox
-      network: http
-      ws-opts:
-        path: /
-        headers: {}
 -     name: vless_2.27.243.120_0
       server: 2.27.243.120
       port: 0
@@ -2040,58 +1977,6 @@ proxies:
       network: ws
       ws-opts:
         path: "Telegram-------V2rayi_net_-_-_-_-Telegram-------V2rayi_net/?ed=2048"
--     name: "vless_206.238.236.12:443?type=xhttp&security=tls&encryption=mlkem768x25519plus.random.0rtt.lztvxzrxuiepkbq5txjtvuyuabqka-cwjjusyxohnpjtbuscsiq9ivcpw6idnvgi5yua6hwabydb1zskk0o8whgobhonj8oa-csb3ovztteb8vonigb2vjuvcjtk34mlijquuharwlrh8xyp8vqnq3tl53unfphqqwsoiog08nyzs9ykdaeklar2iprohqogpgc9qftm3qtqm2gepakdo1egxjjqmerk-1hpxyr23tximgskkfzo1-tgwoep90fjs0coz_owo9i0nmjtdjb62lkbadg-kain_2klzbg5-higasg6saklvyrmfccbpqzfjgczj5ee20a7hmo6tvwgsfour5lu8njkxfeoi9otc2yxrhwdprbehajpi1zeura9ucku3qi6uqqspkqoxdwiphln1rnmaiex3xsfhzyvwlvfcxxeebsneqel2now-kocjegtrwydvnuhfqxdbhisyhou1mczbvqmsdk16wleedynzwgzq0gx2jk2adhm1jk_cqk-dndqdzscircwi3eod-ymbsoxnsrj9afk7nxqqkouajovyqmlj4x3yzr6b-qjhapbm6y8kuuualvpbaur6lxj7ooj6avqfggxiwkyysmmoqeb9ufoevq0ifbce5gh2_s2xxcmzvlojtertlqo0kmx8_wxonwf3lpbp1a87eotwzjvjjlv_cz4ykdl8lriuczy23rghfgjsicbinsp_8khndhnuamcxha5aiypitcznzonlfjf-amm1qmfzvgbcfcaknwbdwhblnerltoceswhlvdnpdk3atpvxlgs-8ht_nhaieb49wii7aifrkbknais1jbcwkc5majequn8dtuqbubmhls1uymkjse8nrgmhlaysnqoj6hshlur0lskk3terms7_fsuwnpoodei5cotnkft-zmehbknbkj_lnq3sgxchqvnnbo-97jmdunawwyfgecpwdiot1iphdymiyqaclsz_erznuk75sornci5akficxxonhcvh7df3zvjbxhay6z0b6uv5fjfqucesgycyovdknascbp5bgsz5ubvd2sumaz0opcrxxre4xa6dkp-goo1a6fk7oda3zggsvvsc_qpp6jpwvf0uho8x0ahkah-cog5lmxa3lipizvwmynabzm-fiareau19kh9nmtliefcy_abgtuheie8g9uxgbbj4ueke8kb95wjvyfvisc2bpobc-w9teisjgwhtqqyvcfdvqfukcxdedkyrtxd5fcasrj1aiqrdhj9krcc3_ed2uk7cagezhicllch0wcazzl5kmrq0onpvsxtmrqluhzd8zydrnjtmfyvmcuc6ipqk4wfgtoo45ewpgzqoomiaj2jkrijw-vodjdlthykgin-regdvfunpenl-cmd0rc7hzkyflxlsmhfb0q6hzvosbtwppqwcbhetamgywj7fbouaxv3rvqoisu_bvhey6gtpmiesvykilkwomb7u8bailimomyr5oapfyvpiuic47ili5wjxgcqt_jbmskskjodufbrgzasearnos2ttxczgvwvryjmj7-wzfgxpxu&fp=unsafe&sni=decdn3.gymyoga.ir&path=/assets/cdn/b8Rt5nWe1Zh6/stream&host=decdn3.gymyoga.ir&mode=auto&extra={\"scMaxEachPostBytes\":\"2000000\",\"scMinPostsIntervalMs\":\"10\",\"uplinkHTTPMethod\":\"POST\",\"xPaddingBytes\":\"40-400\",\"xPaddingKey\":\"stream\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxReuseTimes\":\"16-64\",\"hMaxRequestTimes\":\"100-400\",\"hMaxReusableSecs\":\"60-120\",\"maxConnections\"_0"
-      server: "206.238.236.12:443?type=xhttp&security=tls&encryption=mlkem768x25519plus.random.0rtt.lztvxzrxuiepkbq5txjtvuyuabqka-cwjjusyxohnpjtbuscsiq9ivcpw6idnvgi5yua6hwabydb1zskk0o8whgobhonj8oa-csb3ovztteb8vonigb2vjuvcjtk34mlijquuharwlrh8xyp8vqnq3tl53unfphqqwsoiog08nyzs9ykdaeklar2iprohqogpgc9qftm3qtqm2gepakdo1egxjjqmerk-1hpxyr23tximgskkfzo1-tgwoep90fjs0coz_owo9i0nmjtdjb62lkbadg-kain_2klzbg5-higasg6saklvyrmfccbpqzfjgczj5ee20a7hmo6tvwgsfour5lu8njkxfeoi9otc2yxrhwdprbehajpi1zeura9ucku3qi6uqqspkqoxdwiphln1rnmaiex3xsfhzyvwlvfcxxeebsneqel2now-kocjegtrwydvnuhfqxdbhisyhou1mczbvqmsdk16wleedynzwgzq0gx2jk2adhm1jk_cqk-dndqdzscircwi3eod-ymbsoxnsrj9afk7nxqqkouajovyqmlj4x3yzr6b-qjhapbm6y8kuuualvpbaur6lxj7ooj6avqfggxiwkyysmmoqeb9ufoevq0ifbce5gh2_s2xxcmzvlojtertlqo0kmx8_wxonwf3lpbp1a87eotwzjvjjlv_cz4ykdl8lriuczy23rghfgjsicbinsp_8khndhnuamcxha5aiypitcznzonlfjf-amm1qmfzvgbcfcaknwbdwhblnerltoceswhlvdnpdk3atpvxlgs-8ht_nhaieb49wii7aifrkbknais1jbcwkc5majequn8dtuqbubmhls1uymkjse8nrgmhlaysnqoj6hshlur0lskk3terms7_fsuwnpoodei5cotnkft-zmehbknbkj_lnq3sgxchqvnnbo-97jmdunawwyfgecpwdiot1iphdymiyqaclsz_erznuk75sornci5akficxxonhcvh7df3zvjbxhay6z0b6uv5fjfqucesgycyovdknascbp5bgsz5ubvd2sumaz0opcrxxre4xa6dkp-goo1a6fk7oda3zggsvvsc_qpp6jpwvf0uho8x0ahkah-cog5lmxa3lipizvwmynabzm-fiareau19kh9nmtliefcy_abgtuheie8g9uxgbbj4ueke8kb95wjvyfvisc2bpobc-w9teisjgwhtqqyvcfdvqfukcxdedkyrtxd5fcasrj1aiqrdhj9krcc3_ed2uk7cagezhicllch0wcazzl5kmrq0onpvsxtmrqluhzd8zydrnjtmfyvmcuc6ipqk4wfgtoo45ewpgzqoomiaj2jkrijw-vodjdlthykgin-regdvfunpenl-cmd0rc7hzkyflxlsmhfb0q6hzvosbtwppqwcbhetamgywj7fbouaxv3rvqoisu_bvhey6gtpmiesvykilkwomb7u8bailimomyr5oapfyvpiuic47ili5wjxgcqt_jbmskskjodufbrgzasearnos2ttxczgvwvryjmj7-wzfgxpxu&fp=unsafe&sni=decdn3.gymyoga.ir&path=/assets/cdn/b8Rt5nWe1Zh6/stream&host=decdn3.gymyoga.ir&mode=auto&extra={\"scMaxEachPostBytes\":\"2000000\",\"scMinPostsIntervalMs\":\"10\",\"uplinkHTTPMethod\":\"POST\",\"xPaddingBytes\":\"40-400\",\"xPaddingKey\":\"stream\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxReuseTimes\":\"16-64\",\"hMaxRequestTimes\":\"100-400\",\"hMaxReusableSecs\":\"60-120\",\"maxConnections\""
-      port: 0
-      udp: true
-      type: vless
-      uuid: 0dfd64b9-3592-40dd-a73a-194a5686cdc2
-      tls: true
-      servername: decdn3.gymyoga.ir
-      client-fingerprint: unsafe
-      network: xhttp
-      xhttp-opts:
-        path: /assets/cdn/b8Rt5nWe1Zh6/stream
-        host: decdn3.gymyoga.ir
--     name: vless_45.150.115.0_0
-      server: 45.150.115.0
-      port: 0
-      udp: true
-      type: vless
-      uuid: 0dfd64b9-3592-40dd-a73a-194a5686cdc2
-      tls: true
-      servername: decdn1.gymyoga.ir
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /assets/cdn/b8Rt5nWe1Zh6/stream
-        host: ""
--     name: "vless_45.150.115.0:443?type=xhttp&security=tls&encryption=mlkem768x25519plus.random.0rtt.lztvxzrxuiepkbq5txjtvuyuabqka-cwjjusyxohnpjtbuscsiq9ivcpw6idnvgi5yua6hwabydb1zskk0o8whgobhonj8oa-csb3ovztteb8vonigb2vjuvcjtk34mlijquuharwlrh8xyp8vqnq3tl53unfphqqwsoiog08nyzs9ykdaeklar2iprohqogpgc9qftm3qtqm2gepakdo1egxjjqmerk-1hpxyr23tximgskkfzo1-tgwoep90fjs0coz_owo9i0nmjtdjb62lkbadg-kain_2klzbg5-higasg6saklvyrmfccbpqzfjgczj5ee20a7hmo6tvwgsfour5lu8njkxfeoi9otc2yxrhwdprbehajpi1zeura9ucku3qi6uqqspkqoxdwiphln1rnmaiex3xsfhzyvwlvfcxxeebsneqel2now-kocjegtrwydvnuhfqxdbhisyhou1mczbvqmsdk16wleedynzwgzq0gx2jk2adhm1jk_cqk-dndqdzscircwi3eod-ymbsoxnsrj9afk7nxqqkouajovyqmlj4x3yzr6b-qjhapbm6y8kuuualvpbaur6lxj7ooj6avqfggxiwkyysmmoqeb9ufoevq0ifbce5gh2_s2xxcmzvlojtertlqo0kmx8_wxonwf3lpbp1a87eotwzjvjjlv_cz4ykdl8lriuczy23rghfgjsicbinsp_8khndhnuamcxha5aiypitcznzonlfjf-amm1qmfzvgbcfcaknwbdwhblnerltoceswhlvdnpdk3atpvxlgs-8ht_nhaieb49wii7aifrkbknais1jbcwkc5majequn8dtuqbubmhls1uymkjse8nrgmhlaysnqoj6hshlur0lskk3terms7_fsuwnpoodei5cotnkft-zmehbknbkj_lnq3sgxchqvnnbo-97jmdunawwyfgecpwdiot1iphdymiyqaclsz_erznuk75sornci5akficxxonhcvh7df3zvjbxhay6z0b6uv5fjfqucesgycyovdknascbp5bgsz5ubvd2sumaz0opcrxxre4xa6dkp-goo1a6fk7oda3zggsvvsc_qpp6jpwvf0uho8x0ahkah-cog5lmxa3lipizvwmynabzm-fiareau19kh9nmtliefcy_abgtuheie8g9uxgbbj4ueke8kb95wjvyfvisc2bpobc-w9teisjgwhtqqyvcfdvqfukcxdedkyrtxd5fcasrj1aiqrdhj9krcc3_ed2uk7cagezhicllch0wcazzl5kmrq0onpvsxtmrqluhzd8zydrnjtmfyvmcuc6ipqk4wfgtoo45ewpgzqoomiaj2jkrijw-vodjdlthykgin-regdvfunpenl-cmd0rc7hzkyflxlsmhfb0q6hzvosbtwppqwcbhetamgywj7fbouaxv3rvqoisu_bvhey6gtpmiesvykilkwomb7u8bailimomyr5oapfyvpiuic47ili5wjxgcqt_jbmskskjodufbrgzasearnos2ttxczgvwvryjmj7-wzfgxpxu&fp=firefox&sni=decdn1.gymyoga.ir&path=/assets/cdn/b8Rt5nWe1Zh6/stream&mode=auto&extra={\"scMaxEachPostBytes\":\"2000000\",\"scMinPostsIntervalMs\":\"10\",\"uplinkHTTPMethod\":\"POST\",\"xPaddingBytes\":\"40-400\",\"xPaddingKey\":\"stream\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxReuseTimes\":\"16-64\",\"hMaxRequestTimes\":\"100-400\",\"hMaxReusableSecs\":\"60-120\",\"maxConnections\"_0"
-      server: "45.150.115.0:443?type=xhttp&security=tls&encryption=mlkem768x25519plus.random.0rtt.lztvxzrxuiepkbq5txjtvuyuabqka-cwjjusyxohnpjtbuscsiq9ivcpw6idnvgi5yua6hwabydb1zskk0o8whgobhonj8oa-csb3ovztteb8vonigb2vjuvcjtk34mlijquuharwlrh8xyp8vqnq3tl53unfphqqwsoiog08nyzs9ykdaeklar2iprohqogpgc9qftm3qtqm2gepakdo1egxjjqmerk-1hpxyr23tximgskkfzo1-tgwoep90fjs0coz_owo9i0nmjtdjb62lkbadg-kain_2klzbg5-higasg6saklvyrmfccbpqzfjgczj5ee20a7hmo6tvwgsfour5lu8njkxfeoi9otc2yxrhwdprbehajpi1zeura9ucku3qi6uqqspkqoxdwiphln1rnmaiex3xsfhzyvwlvfcxxeebsneqel2now-kocjegtrwydvnuhfqxdbhisyhou1mczbvqmsdk16wleedynzwgzq0gx2jk2adhm1jk_cqk-dndqdzscircwi3eod-ymbsoxnsrj9afk7nxqqkouajovyqmlj4x3yzr6b-qjhapbm6y8kuuualvpbaur6lxj7ooj6avqfggxiwkyysmmoqeb9ufoevq0ifbce5gh2_s2xxcmzvlojtertlqo0kmx8_wxonwf3lpbp1a87eotwzjvjjlv_cz4ykdl8lriuczy23rghfgjsicbinsp_8khndhnuamcxha5aiypitcznzonlfjf-amm1qmfzvgbcfcaknwbdwhblnerltoceswhlvdnpdk3atpvxlgs-8ht_nhaieb49wii7aifrkbknais1jbcwkc5majequn8dtuqbubmhls1uymkjse8nrgmhlaysnqoj6hshlur0lskk3terms7_fsuwnpoodei5cotnkft-zmehbknbkj_lnq3sgxchqvnnbo-97jmdunawwyfgecpwdiot1iphdymiyqaclsz_erznuk75sornci5akficxxonhcvh7df3zvjbxhay6z0b6uv5fjfqucesgycyovdknascbp5bgsz5ubvd2sumaz0opcrxxre4xa6dkp-goo1a6fk7oda3zggsvvsc_qpp6jpwvf0uho8x0ahkah-cog5lmxa3lipizvwmynabzm-fiareau19kh9nmtliefcy_abgtuheie8g9uxgbbj4ueke8kb95wjvyfvisc2bpobc-w9teisjgwhtqqyvcfdvqfukcxdedkyrtxd5fcasrj1aiqrdhj9krcc3_ed2uk7cagezhicllch0wcazzl5kmrq0onpvsxtmrqluhzd8zydrnjtmfyvmcuc6ipqk4wfgtoo45ewpgzqoomiaj2jkrijw-vodjdlthykgin-regdvfunpenl-cmd0rc7hzkyflxlsmhfb0q6hzvosbtwppqwcbhetamgywj7fbouaxv3rvqoisu_bvhey6gtpmiesvykilkwomb7u8bailimomyr5oapfyvpiuic47ili5wjxgcqt_jbmskskjodufbrgzasearnos2ttxczgvwvryjmj7-wzfgxpxu&fp=firefox&sni=decdn1.gymyoga.ir&path=/assets/cdn/b8Rt5nWe1Zh6/stream&mode=auto&extra={\"scMaxEachPostBytes\":\"2000000\",\"scMinPostsIntervalMs\":\"10\",\"uplinkHTTPMethod\":\"POST\",\"xPaddingBytes\":\"40-400\",\"xPaddingKey\":\"stream\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxReuseTimes\":\"16-64\",\"hMaxRequestTimes\":\"100-400\",\"hMaxReusableSecs\":\"60-120\",\"maxConnections\""
-      port: 0
-      udp: true
-      type: vless
-      uuid: 0dfd64b9-3592-40dd-a73a-194a5686cdc2
-      tls: true
-      servername: decdn1.gymyoga.ir
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /assets/cdn/b8Rt5nWe1Zh6/stream
-        host: ""
--     name: "vless_45.67.215.1:443?type=xhttp&security=tls&encryption=mlkem768x25519plus.random.0rtt.lztvxzrxuiepkbq5txjtvuyuabqka-cwjjusyxohnpjtbuscsiq9ivcpw6idnvgi5yua6hwabydb1zskk0o8whgobhonj8oa-csb3ovztteb8vonigb2vjuvcjtk34mlijquuharwlrh8xyp8vqnq3tl53unfphqqwsoiog08nyzs9ykdaeklar2iprohqogpgc9qftm3qtqm2gepakdo1egxjjqmerk-1hpxyr23tximgskkfzo1-tgwoep90fjs0coz_owo9i0nmjtdjb62lkbadg-kain_2klzbg5-higasg6saklvyrmfccbpqzfjgczj5ee20a7hmo6tvwgsfour5lu8njkxfeoi9otc2yxrhwdprbehajpi1zeura9ucku3qi6uqqspkqoxdwiphln1rnmaiex3xsfhzyvwlvfcxxeebsneqel2now-kocjegtrwydvnuhfqxdbhisyhou1mczbvqmsdk16wleedynzwgzq0gx2jk2adhm1jk_cqk-dndqdzscircwi3eod-ymbsoxnsrj9afk7nxqqkouajovyqmlj4x3yzr6b-qjhapbm6y8kuuualvpbaur6lxj7ooj6avqfggxiwkyysmmoqeb9ufoevq0ifbce5gh2_s2xxcmzvlojtertlqo0kmx8_wxonwf3lpbp1a87eotwzjvjjlv_cz4ykdl8lriuczy23rghfgjsicbinsp_8khndhnuamcxha5aiypitcznzonlfjf-amm1qmfzvgbcfcaknwbdwhblnerltoceswhlvdnpdk3atpvxlgs-8ht_nhaieb49wii7aifrkbknais1jbcwkc5majequn8dtuqbubmhls1uymkjse8nrgmhlaysnqoj6hshlur0lskk3terms7_fsuwnpoodei5cotnkft-zmehbknbkj_lnq3sgxchqvnnbo-97jmdunawwyfgecpwdiot1iphdymiyqaclsz_erznuk75sornci5akficxxonhcvh7df3zvjbxhay6z0b6uv5fjfqucesgycyovdknascbp5bgsz5ubvd2sumaz0opcrxxre4xa6dkp-goo1a6fk7oda3zggsvvsc_qpp6jpwvf0uho8x0ahkah-cog5lmxa3lipizvwmynabzm-fiareau19kh9nmtliefcy_abgtuheie8g9uxgbbj4ueke8kb95wjvyfvisc2bpobc-w9teisjgwhtqqyvcfdvqfukcxdedkyrtxd5fcasrj1aiqrdhj9krcc3_ed2uk7cagezhicllch0wcazzl5kmrq0onpvsxtmrqluhzd8zydrnjtmfyvmcuc6ipqk4wfgtoo45ewpgzqoomiaj2jkrijw-vodjdlthykgin-regdvfunpenl-cmd0rc7hzkyflxlsmhfb0q6hzvosbtwppqwcbhetamgywj7fbouaxv3rvqoisu_bvhey6gtpmiesvykilkwomb7u8bailimomyr5oapfyvpiuic47ili5wjxgcqt_jbmskskjodufbrgzasearnos2ttxczgvwvryjmj7-wzfgxpxu&fp=firefox&sni=decdn2.gymyoga.ir&path=/assets/cdn/b8Rt5nWe1Zh6/stream&mode=auto&extra={\"scMaxEachPostBytes\":\"2000000\",\"scMinPostsIntervalMs\":\"10\",\"uplinkHTTPMethod\":\"POST\",\"xPaddingBytes\":\"40-400\",\"xPaddingKey\":\"stream\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxReuseTimes\":\"16-64\",\"hMaxRequestTimes\":\"100-400\",\"hMaxReusableSecs\":\"60-120\",\"maxConnections\"_0"
-      server: "45.67.215.1:443?type=xhttp&security=tls&encryption=mlkem768x25519plus.random.0rtt.lztvxzrxuiepkbq5txjtvuyuabqka-cwjjusyxohnpjtbuscsiq9ivcpw6idnvgi5yua6hwabydb1zskk0o8whgobhonj8oa-csb3ovztteb8vonigb2vjuvcjtk34mlijquuharwlrh8xyp8vqnq3tl53unfphqqwsoiog08nyzs9ykdaeklar2iprohqogpgc9qftm3qtqm2gepakdo1egxjjqmerk-1hpxyr23tximgskkfzo1-tgwoep90fjs0coz_owo9i0nmjtdjb62lkbadg-kain_2klzbg5-higasg6saklvyrmfccbpqzfjgczj5ee20a7hmo6tvwgsfour5lu8njkxfeoi9otc2yxrhwdprbehajpi1zeura9ucku3qi6uqqspkqoxdwiphln1rnmaiex3xsfhzyvwlvfcxxeebsneqel2now-kocjegtrwydvnuhfqxdbhisyhou1mczbvqmsdk16wleedynzwgzq0gx2jk2adhm1jk_cqk-dndqdzscircwi3eod-ymbsoxnsrj9afk7nxqqkouajovyqmlj4x3yzr6b-qjhapbm6y8kuuualvpbaur6lxj7ooj6avqfggxiwkyysmmoqeb9ufoevq0ifbce5gh2_s2xxcmzvlojtertlqo0kmx8_wxonwf3lpbp1a87eotwzjvjjlv_cz4ykdl8lriuczy23rghfgjsicbinsp_8khndhnuamcxha5aiypitcznzonlfjf-amm1qmfzvgbcfcaknwbdwhblnerltoceswhlvdnpdk3atpvxlgs-8ht_nhaieb49wii7aifrkbknais1jbcwkc5majequn8dtuqbubmhls1uymkjse8nrgmhlaysnqoj6hshlur0lskk3terms7_fsuwnpoodei5cotnkft-zmehbknbkj_lnq3sgxchqvnnbo-97jmdunawwyfgecpwdiot1iphdymiyqaclsz_erznuk75sornci5akficxxonhcvh7df3zvjbxhay6z0b6uv5fjfqucesgycyovdknascbp5bgsz5ubvd2sumaz0opcrxxre4xa6dkp-goo1a6fk7oda3zggsvvsc_qpp6jpwvf0uho8x0ahkah-cog5lmxa3lipizvwmynabzm-fiareau19kh9nmtliefcy_abgtuheie8g9uxgbbj4ueke8kb95wjvyfvisc2bpobc-w9teisjgwhtqqyvcfdvqfukcxdedkyrtxd5fcasrj1aiqrdhj9krcc3_ed2uk7cagezhicllch0wcazzl5kmrq0onpvsxtmrqluhzd8zydrnjtmfyvmcuc6ipqk4wfgtoo45ewpgzqoomiaj2jkrijw-vodjdlthykgin-regdvfunpenl-cmd0rc7hzkyflxlsmhfb0q6hzvosbtwppqwcbhetamgywj7fbouaxv3rvqoisu_bvhey6gtpmiesvykilkwomb7u8bailimomyr5oapfyvpiuic47ili5wjxgcqt_jbmskskjodufbrgzasearnos2ttxczgvwvryjmj7-wzfgxpxu&fp=firefox&sni=decdn2.gymyoga.ir&path=/assets/cdn/b8Rt5nWe1Zh6/stream&mode=auto&extra={\"scMaxEachPostBytes\":\"2000000\",\"scMinPostsIntervalMs\":\"10\",\"uplinkHTTPMethod\":\"POST\",\"xPaddingBytes\":\"40-400\",\"xPaddingKey\":\"stream\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxReuseTimes\":\"16-64\",\"hMaxRequestTimes\":\"100-400\",\"hMaxReusableSecs\":\"60-120\",\"maxConnections\""
-      port: 0
-      udp: true
-      type: vless
-      uuid: 0dfd64b9-3592-40dd-a73a-194a5686cdc2
-      tls: true
-      servername: decdn2.gymyoga.ir
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /assets/cdn/b8Rt5nWe1Zh6/stream
-        host: ""
 -     name: vless_104.18.32.47_0
       server: 104.18.32.47
       port: 0
@@ -2233,19 +2118,6 @@ proxies:
       network: ws
       ws-opts:
         path: "/iXNpb8TL5D4uHOQC?ed"
--     name: vless_104.16.216.241_0
-      server: 104.16.216.241
-      port: 0
-      udp: true
-      type: vless
-      uuid: 10716279-b1ee-41d8-b63e-87782088305b
-      tls: true
-      servername: heY.bACHeBiapAiN.Ir
-      alpn: [h2, http/1.1]
-      client-fingerprint: randomized
-      network: ws
-      ws-opts:
-        path: "/iXNpb8TL5D4uHOQC?ed=2560"
 -     name: vless_91.107.161.63_0
       server: 91.107.161.63
       port: 0
@@ -2256,16 +2128,6 @@ proxies:
       tls: true
       servername: 24c-48cf-8-de-d.vitaminp.ir
       client-fingerprint: firefox
--     name: vless_91.107.161.63_0
-      server: 91.107.161.63
-      port: 0
-      udp: true
-      type: vless
-      uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
-      flow: xtls-rprx-vision
-      tls: true
-      servername: 24c-48cf-8-de-d.vitaminp.ir
-      client-fingerprint: chrome
 -     name: vless_91.107.161.63_0
       server: 91.107.161.63
       port: 0
@@ -2298,19 +2160,8 @@ proxies:
       servername: 24c-48cf-8-de-d.vitaminp.ir
       alpn: [h2, http/1.1]
       client-fingerprint: chrome
--     name: vless_91.107.175.106_0
-      server: 91.107.175.106
-      port: 0
-      udp: true
-      type: vless
-      uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
-      flow: xtls-rprx-vision
-      tls: true
-      servername: 24c-48cf-8-de-d.vitaminp.ir
-      alpn: [h2, http/1.1]
-      client-fingerprint: chrome
--     name: vless_91.107.175.106_0
-      server: 91.107.175.106
+-     name: vless_91.107.176.87_0
+      server: 91.107.176.87
       port: 0
       udp: true
       type: vless
@@ -2331,8 +2182,18 @@ proxies:
       servername: 24c-48cf-8-de-d.vitaminp.ir
       alpn: [h2, http/1.1]
       client-fingerprint: chrome
--     name: vless_91.107.189.138_0
-      server: 91.107.189.138
+-     name: vless_91.107.190.225_0
+      server: 91.107.190.225
+      port: 0
+      udp: true
+      type: vless
+      uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 24c-48cf-8-de-d.vitaminp.ir
+      client-fingerprint: chrome
+-     name: vless_91.107.190.225_0
+      server: 91.107.190.225
       port: 0
       udp: true
       type: vless
@@ -2341,8 +2202,8 @@ proxies:
       tls: true
       servername: 24c-48cf-8-de-d.vitaminp.ir
       client-fingerprint: firefox
--     name: vless_91.107.189.138_0
-      server: 91.107.189.138
+-     name: vless_91.107.251.238_0
+      server: 91.107.251.238
       port: 0
       udp: true
       type: vless
@@ -2350,7 +2211,8 @@ proxies:
       flow: xtls-rprx-vision
       tls: true
       servername: 24c-48cf-8-de-d.vitaminp.ir
-      client-fingerprint: firefox
+      alpn: [h2, http/1.1]
+      client-fingerprint: chrome
 -     name: vless_91.107.251.238_0
       server: 91.107.251.238
       port: 0
@@ -2400,6 +2262,20 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: Alfred-Config/Alfred-Config/qAlfred-Config/Alfred-Config/Alfred-Config/Alfred-Config/Alfred-Config/Alfred-Config/Alfred-Config/Alfred-Config
+-     name: vless_172.64.155.209_0
+      server: 172.64.155.209
+      port: 0
+      udp: true
+      type: vless
+      uuid: 14eccb4f-ca88-4732-b191-d8daacf63448
+      tls: true
+      servername: sinavm3.soft10.ir
+      alpn: [http/1.1, h2, h3]
+      client-fingerprint: chrome
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
 -     name: vless_104.16.41.28_0
       server: 104.16.41.28
       port: 0
@@ -2548,18 +2424,6 @@ proxies:
       network: ws
       ws-opts:
         path: "/@V2RAYFAST_7@V2RAYFAST_7@V2RAYFAST_7@V2RAYFAST_7@V2RAYFAST_7@V2RAYFAST_7@V2RAYFAST_7@V2RAYFAST_7@V2RAYFAST_7"
--     name: vless_45.77.77.174_0
-      server: 45.77.77.174
-      port: 0
-      udp: true
-      type: vless
-      uuid: 203b1c0a-085c-4009-935a-c7059ed3a068
-      tls: true
-      servername: oxkcirrh.easyiran.org
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
 -     name: vless_104.16.174.36_0
       server: 104.16.174.36
       port: 0
@@ -2673,6 +2537,20 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: asriran.com.tasnimnews.com.sharghdaily.com.entekhab.ir.farsnews.ir.isna.ir.irdiplomacy.ir
+-     name: vless_nl2-cf.manicoder.ir_0
+      server: nl2-cf.manicoder.ir
+      port: 0
+      udp: true
+      type: vless
+      uuid: 26e32143-1d5a-411f-900a-4609300c4f1f
+      tls: true
+      servername: nl2-cf.manicoder.ir
+      alpn: [http/1.1]
+      client-fingerprint: chrome
+      network: http
+      ws-opts:
+        path: /
+        headers: {}
 -     name: vless_104.21.80.252_0
       server: 104.21.80.252
       port: 0
@@ -2686,17 +2564,6 @@ proxies:
       network: ws
       ws-opts:
         path: /OvFDUa0OIcxzDtAe/MjEzLjE0OC4xMC4xNzc
--     name: vless_51.83.134.180_0
-      server: 51.83.134.180
-      port: 0
-      udp: true
-      type: vless
-      uuid: 298e20f6-2890-4ed5-841d-39716252baff
-      tls: true
-      servername: bmi.ir
-      network: ws
-      ws-opts:
-        path: /vless
 -     name: vless_104.21.32.1_0
       server: 104.21.32.1
       port: 0
@@ -2895,16 +2762,6 @@ proxies:
       network: ws
       ws-opts:
         path: /
--     name: vless_31.59.58.248_0
-      server: 31.59.58.248
-      port: 0
-      udp: true
-      type: vless
-      uuid: 39bcd21c-264f-4f9c-a137-179dfeea46bb
-      tls: true
-      servername: OwtlaNet.sorixset.ir
-      alpn: [h2, http/1.1]
-      client-fingerprint: firefox
 -     name: vless_188.114.97.7_0
       server: 188.114.97.7
       port: 0
@@ -3632,19 +3489,6 @@ proxies:
       client-fingerprint: chrome
       network: ws
       ws-opts:
-        path: "/?ed=2048"
--     name: vless_188.114.99.91_0
-      server: 188.114.99.91
-      port: 0
-      udp: true
-      type: vless
-      uuid: 4f9219f6-ba56-4e5a-a676-0978d8b613e4
-      tls: true
-      servername: Noshteri.hooplnqpb.ir
-      alpn: [h2, http/1.1]
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
         path: "/Telegram-------V2rayi_net_-_-_-_-Telegram-------V2rayi_net/?ed=2560"
 -     name: vless_188.114.99.91_0
       server: 188.114.99.91
@@ -3818,16 +3662,6 @@ proxies:
       network: ws
       ws-opts:
         path: /stream/PANEL_ZEUS/9c45f3fee7fb
--     name: vless_94.184.37.243_0
-      server: 94.184.37.243
-      port: 0
-      udp: true
-      type: vless
-      uuid: 508fb976-ba25-4ca0-8f10-2ec4a1131faa
-      tls: true
-      servername: access.dastanacloud.ir
-      alpn: [http/1.1]
-      client-fingerprint: chrome
 -     name: vless_185.143.234.46_0
       server: 185.143.234.46
       port: 0
@@ -3955,18 +3789,6 @@ proxies:
       xhttp-opts:
         path: /
         host: mobile.zandix.ir
--     name: vless_104.18.32.47_0
-      server: 104.18.32.47
-      port: 0
-      udp: true
-      type: vless
-      uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-      tls: true
-      servername: sinavm2.soft10.ir
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
 -     name: vless_172.64.155.209_0
       server: 172.64.155.209
       port: 0
@@ -3980,18 +3802,6 @@ proxies:
       network: ws
       ws-opts:
         path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
--     name: vless_172.64.155.209_0
-      server: 172.64.155.209
-      port: 0
-      udp: true
-      type: vless
-      uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-      tls: true
-      servername: sinavm2.soft10.ir
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
 -     name: vless_172.64.155.209_0
       server: 172.64.155.209
       port: 0
@@ -4015,49 +3825,10 @@ proxies:
       tls: true
       servername: sinavm2.soft10.ir
       client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
--     name: vless_chatgpt.com_0
-      server: chatgpt.com
-      port: 0
-      udp: true
-      type: vless
-      uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-      tls: true
-      servername: sinavm2.soft10.ir
-      client-fingerprint: chrome
       network: xhttp
       xhttp-opts:
         path: /
         host: ""
--     name: vless_chatgpt.com_0
-      server: chatgpt.com
-      port: 0
-      udp: true
-      type: vless
-      uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-      tls: true
-      servername: sinavm2.soft10.ir
-      client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_sourceforge.net_0
-      server: sourceforge.net
-      port: 0
-      udp: true
-      type: vless
-      uuid: 563709ea-3663-4f86-b413-5299897659a5
-      tls: true
-      skip-cert-verify: true
-      servername: laj.iranianmobail.ir
-      alpn: [h2]
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: "/telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----telegram-@alo_v2rayng----9KsgRW1AnYtwZOVz"
 -     name: vless_104.16.139.160_0
       server: 104.16.139.160
       port: 0
@@ -4137,6 +3908,31 @@ proxies:
       ws-opts:
         path: /
         headers: {}
+-     name: vless_45.15.178.98_0
+      server: 45.15.178.98
+      port: 0
+      udp: true
+      type: vless
+      uuid: 5ccdd217-64b3-4db0-a469-670d591b5318
+      tls: true
+      servername: GeRmAnY.sHaYaNsoFTstORe.iR
+      alpn: [http/1.1]
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: "/v3rbuify.yinte.ir.shop.com?ed=2560"
+-     name: vless_45.15.178.98_0
+      server: 45.15.178.98
+      port: 0
+      udp: true
+      type: vless
+      uuid: 5ccdd217-64b3-4db0-a469-670d591b5318
+      tls: true
+      servername: germany.shayansoftstore.ir
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /
 -     name: vless_45.130.125.69_0
       server: 45.130.125.69
       port: 0
@@ -4188,6 +3984,19 @@ proxies:
       xhttp-opts:
         path: /
         host: GGGGDE4.FASTSPEEDS.IR
+-     name: vless_95.38.198.30_0
+      server: 95.38.198.30
+      port: 0
+      udp: true
+      type: vless
+      uuid: 61ffee55-e946-4cad-91d9-38dde936db59
+      flow: xtls-rprx-vision
+      tls: true
+      servername: nobitex.ir
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: dMBDL7ry94pavIxYmzimeyaCqor6fUNb0v3dzHif9xY
+        short-id: e64e9f5eefbffc15
 -     name: vless_104.21.62.144_0
       server: 104.21.62.144
       port: 0
@@ -4350,6 +4159,18 @@ proxies:
       network: ws
       ws-opts:
         path: "/?ed=2048"
+-     name: vless_69.84.182.120_0
+      server: 69.84.182.120
+      port: 0
+      udp: true
+      type: vless
+      uuid: 6df3cc5d-a9e5-4117-8ddc-bedbe44a6f14
+      tls: true
+      servername: sepah.systemgamingirani.ir
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: "/?ed=2048"
 -     name: vless_188.114.97.7_0
       server: 188.114.97.7
       port: 0
@@ -4363,34 +4184,6 @@ proxies:
       network: ws
       ws-opts:
         path: "/?ed=2048"
--     name: vless_162.159.135.42_0
-      server: 162.159.135.42
-      port: 0
-      udp: true
-      type: vless
-      uuid: 6ee18253-0481-a3e3-9f02-f15741fae9b3
-      tls: true
-      servername: momi.clinickazadi.ir
-      alpn: [http/1.1]
-      client-fingerprint: chrome
-      network: http
-      ws-opts:
-        path: /
-        headers: {}
--     name: vless_162.159.135.42_0
-      server: 162.159.135.42
-      port: 0
-      udp: true
-      type: vless
-      uuid: 6ee18253-0481-a3e3-9f02-f15741fae9b3
-      tls: true
-      servername: momi.clinickazadi.ir
-      alpn: [http/1.1]
-      client-fingerprint: chrome
-      network: http
-      ws-opts:
-        path: /
-        headers: {}
 -     name: vless_185.143.233.5_0
       server: 185.143.233.5
       port: 0
@@ -4511,6 +4304,242 @@ proxies:
       network: ws
       ws-opts:
         path: /
+-     name: vless_167.233.182.246_0
+      server: 167.233.182.246
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: rcnlhy.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_5.78.27.103_0
+      server: 5.78.27.103
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
+      tls: true
+      servername: rcnlhy.qevdul.ir
+      client-fingerprint: chrome
+-     name: vless_5.78.27.142_0
+      server: 5.78.27.142
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: rcnlhy.qevdul.ir
+      alpn: [h2, http/1.1]
+      client-fingerprint: chrome
+-     name: vless_5.78.27.142_0
+      server: 5.78.27.142
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: rcnlhy.qevdul.ir
+      client-fingerprint: chrome
+-     name: vless_167.233.182.246_0
+      server: 167.233.182.246
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: f75264.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_167.233.182.246_0
+      server: 167.233.182.246
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: f75264.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_5.78.27.142_0
+      server: 5.78.27.142
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: f75264.qevdul.ir
+      alpn: [h2, http/1.1]
+      client-fingerprint: chrome
+-     name: vless_5.78.27.142_0
+      server: 5.78.27.142
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
+      tls: true
+      servername: f75264.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_5.78.27.142_0
+      server: 5.78.27.142
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: f75264.qevdul.ir
+      client-fingerprint: chrome
+-     name: vless_78.232.4.117_0
+      server: 78.232.4.117
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
+      tls: true
+      servername: f75264.qevdul.ir
+      client-fingerprint: chrome
+-     name: vless_212.189.119.151_0
+      server: 212.189.119.151
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: ohe34b.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_5.78.27.142_0
+      server: 5.78.27.142
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4008-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: ohe34b.qevdul.ir
+      alpn: [h2, http/1.1]
+      client-fingerprint: chrome
+-     name: vless_5.78.24.75_0
+      server: 5.78.24.75
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: y0ag4t.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_78.232.2.237_0
+      server: 78.232.2.237
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+      tls: true
+      servername: y0ag4t.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_78.232.2.237_0
+      server: 78.232.2.237
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+      tls: true
+      servername: y0ag4t.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_5.78.24.42_0
+      server: 5.78.24.42
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: e2wvh8.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_5.78.27.142_0
+      server: 5.78.27.142
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: e2wvh8.qevdul.ir
+      client-fingerprint: chrome
+-     name: vless_212.189.119.151_0
+      server: 212.189.119.151
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: a7hyvz.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_212.189.119.151_0
+      server: 212.189.119.151
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: a7hyvz.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_212.189.119.151_0
+      server: 212.189.119.151
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+      tls: true
+      servername: a7hyvz.qevdul.ir
+      client-fingerprint: chrome
+-     name: vless_167.233.182.246_0
+      server: 167.233.182.246
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4020-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: caf38x.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_167.233.182.246_0
+      server: 167.233.182.246
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4020-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: caf38x.qevdul.ir
+      client-fingerprint: firefox
+-     name: vless_78.232.5.178_0
+      server: 78.232.5.178
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4020-ac34-1aabea0cbe30
+      tls: true
+      servername: caf38x.qevdul.ir
+      client-fingerprint: chrome
+-     name: vless_91.98.103.42_0
+      server: 91.98.103.42
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7b7eb5c3-dc0c-4020-ac34-1aabea0cbe30
+      flow: xtls-rprx-vision
+      tls: true
+      servername: caf38x.qevdul.ir
+      client-fingerprint: firefox
 -     name: vless_172.67.169.94_0
       server: 172.67.169.94
       port: 0
@@ -4547,6 +4576,19 @@ proxies:
       network: ws
       ws-opts:
         path: /
+-     name: vless_185.113.10.108_0
+      server: 185.113.10.108
+      port: 0
+      udp: true
+      type: vless
+      uuid: 8110f4c1-9f71-464c-bb3e-8f573fdd82f0
+      tls: true
+      servername: vi.amiranvip.sbs
+      client-fingerprint: firefox
+      network: http
+      ws-opts:
+        path: /
+        headers: {}
 -     name: vless_162.159.135.232_0
       server: 162.159.135.232
       port: 0
@@ -4602,18 +4644,6 @@ proxies:
       uuid: 83aaab84-9450-4cd1-b714-1bbc05d79a9e
       tls: true
       servername: mahdIServer-46E.PagES.dev
-      network: ws
-      ws-opts:
-        path: /
--     name: vless_65.20.113.58_0
-      server: 65.20.113.58
-      port: 0
-      udp: true
-      type: vless
-      uuid: 849b0eac-dbdb-42a5-9812-d6e8f8e142f7
-      tls: true
-      servername: 74m6p37e.easyiran.org
-      client-fingerprint: firefox
       network: ws
       ws-opts:
         path: /
@@ -5393,19 +5423,6 @@ proxies:
       network: ws
       ws-opts:
         path: "/H?ed=2560"
--     name: vless_www.speedtest.net_0
-      server: www.speedtest.net
-      port: 0
-      udp: true
-      type: vless
-      uuid: 89b3cbba-e6ac-485a-9481-976a0415eab9
-      tls: true
-      servername: iRANSOFTWare85985611.PaGes.dEV
-      alpn: [h2, http/1.1]
-      client-fingerprint: randomized
-      network: ws
-      ws-opts:
-        path: "/3ixeZxIuzmrYVV6J?ed=2560"
 -     name: vless_31.43.179.4_0
       server: 31.43.179.4
       port: 0
@@ -5825,6 +5842,33 @@ proxies:
       network: ws
       ws-opts:
         path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/de2---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
+-     name: vless_94.103.168.210_0
+      server: 94.103.168.210
+      port: 0
+      udp: true
+      type: vless
+      uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+      tls: true
+      servername: yutrtgb.localip.ir
+      client-fingerprint: chrome
+-     name: vless_94.103.168.210_0
+      server: 94.103.168.210
+      port: 0
+      udp: true
+      type: vless
+      uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+      tls: true
+      servername: yutrtgb.localip.ir
+      client-fingerprint: chrome
+-     name: vless_94.103.168.210_0
+      server: 94.103.168.210
+      port: 0
+      udp: true
+      type: vless
+      uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+      tls: true
+      servername: yutrtgb.localip.ir
+      client-fingerprint: chrome
 -     name: vless_94.103.168.62_0
       server: 94.103.168.62
       port: 0
@@ -5833,19 +5877,27 @@ proxies:
       uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
       tls: true
       servername: uuyjnfbv.localip.ir
--     name: "vless_188.114.97.6:443?path=/cloud-vps&security=tls&alpn=http/1.1&encryption=none&fm={\"udp\":[{\"settings\":{\"header\":\"\",\"value\":\"\"},\"type\"_0"
-      server: "188.114.97.6:443?path=/cloud-vps&security=tls&alpn=http/1.1&encryption=none&fm={\"udp\":[{\"settings\":{\"header\":\"\",\"value\":\"\"},\"type\""
+-     name: vless_94.103.168.94_0
+      server: 94.103.168.94
       port: 0
       udp: true
       type: vless
-      uuid: 94498f1a-26c1-4d86-a38c-fb33e0eb1ded
+      uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
       tls: true
-      servername: icloud-ios-chrome.yas-nowin.ir
-      alpn: [http/1.1]
+      servername: wdefrer.iddns.ir
       client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /cloud-vps
+-     name: vless_45.145.227.181_0
+      server: 45.145.227.181
+      port: 0
+      udp: true
+      type: vless
+      uuid: 93c9d2a7-b277-15b7-f7b5-2f7bd4671fba
+      tls: true
+      servername: www.telewebion.ir
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: _smP2DagpmFYrm52Q2YekfWUQ9yjKO6peKWCb9d1jWo
+        short-id: 8dcc0808
 -     name: vless_81.12.30.46_0
       server: 81.12.30.46
       port: 0
@@ -6371,6 +6423,19 @@ proxies:
       network: ws
       ws-opts:
         path: /
+-     name: vless_209.94.90.201_0
+      server: 209.94.90.201
+      port: 0
+      udp: true
+      type: vless
+      uuid: a6ad7987-f17e-41fa-a752-72db9a725eb2
+      tls: true
+      servername: vipfree.dr-ping.ir
+      alpn: [h2, http/1.1, h3]
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /
 -     name: vless_209.94.90.47_0
       server: 209.94.90.47
       port: 0
@@ -6736,17 +6801,6 @@ proxies:
       uuid: b538377e-c372-414d-bd02-becfed21852f
       tls: true
       servername: shazam.wbciran.com
-      network: ws
-      ws-opts:
-        path: /usiHjIz
--     name: vless_185.16.110.62_0
-      server: 185.16.110.62
-      port: 0
-      udp: true
-      type: vless
-      uuid: b538377e-c372-414d-bd02-becfed21852f
-      tls: true
-      servername: shazam.wbciran.com
       client-fingerprint: chrome
       network: ws
       ws-opts:
@@ -6763,6 +6817,19 @@ proxies:
       network: ws
       ws-opts:
         path: /usiHjIz
+-     name: vless_188.114.98.0_0
+      server: 188.114.98.0
+      port: 0
+      udp: true
+      type: vless
+      uuid: b538377e-c372-414d-bd02-becfed21852f
+      tls: true
+      servername: shazam.wbciran.com
+      alpn: [http/1.1]
+      client-fingerprint: unsafe
+      network: ws
+      ws-opts:
+        path: /usJ7vui
 -     name: vless_104.18.32.151_0
       server: 104.18.32.151
       port: 0
@@ -6819,6 +6886,19 @@ proxies:
       network: ws
       ws-opts:
         path: /
+-     name: "vless_45.67.215.12:443?type=xhttp&security=tls&encryption=mlkem768x25519plus.native.0rtt.xpv_kvfugginuohi4zeurxe3gdgsfjpkbwsls9otjjsauhx5l1ifsiyw6qauxpaytrbrjjamnoo4gurupxct8yv-oogov-unnjv8wxzbajoxssc6uxemu7n2nrbtiveb1wemxxqhaai_-qaz0nwsq2i6ookhy7fkllivafpgskbi8zvgwxudhiwnvxaqihkjxagghsn59nmzkpp39gy0imowsnedwsijchmkgmckymjqqxfoyckh2xcj8eiosqszrbesdvafoiulp9l3kyxppihjhfmci0w4tape8iwu3qdtt_t_7poo_wutojx3itquuyturbpe2omkhkpg90bz4_mzkhmfbdef3lgd8myihbulzthd_0igo2c7cgkfmyq0__uu4tqdeybf40ghzewwuzzhyegq_kotcukavzwxutahjsqmlsazrcehbqcvguiwyygkvywsragdhsuuopvxnwbnvse7gopptdnz1ovywxa-pdt88idhrfd2r_zbwgt13dcq6hb6ayoesgk-ytjitjy1cdoulnn54tjcvpnabtlnz2hdobwmoqewlvs5whg4txqwzvdnsmlwzowyjdwn3clocwdwodpin3c_ucsg85o0-bgbwkzae_by-wotvsdsvgr7z0gmasyhcpewh7a7itmsl8iivjuk9plej3ntozkqolyjkkyttwkiftmn5izwfbkxu_eudlv0xmrnyflx8ulxqppkokpr0vhoqhjve8yniflfczmvl_isixfnvzh8p3p7owdsqkfln1qwkrnfi5cmlvktteaw4gourhq_f7ip9yq8aquoghanqvbxvgs-sia6mqgkrhncgpfyj6i6qdkcyyapdtyjcyiipilqnwa1d5nn8onkrzsmw9x76busx9d08pq3igbljztcuyiyj2nfmuqnrguy4qrl2qhze8spx4cdknyiwodtjkgnvlaylqveyiuj5ycd3ra_anura_yew5gtgkg6-ouefowxogvn_eywtaggpgtlw0zx1pj0jnkvaajup5w_jes40tzhseo_bye3wjt2ixcqevmtnbfhwlwyq-evsfs4a6soork8byt_pzunfvojklm_l7pdsehg6xcod_cqfzpjvvc23zyjtaezjic9phke2lnhgjlevylrd4o-odedxspku4nul8fm5vqc_hoziyrvfjivtbk_ihjkdki1xrjprupi4pv305mjmgko8bkwbehd-4fq4nxql5xt46ilw1nw8kxyj2q0obozndqcw_vf5lwddmwocvwdcwsvgragbso3yedphrk7mkyehrue0ww_6gwrxlyjkxttp1dfn8vfxrsfnynewrxx4qxmxgmddtqiqebscdvfn2wrrzqaufa_79qd-kzknezx7xo0e_ssy-msu6gmw3khophkwnv8seonribmp_hsovyihhqkphoxnrcyo8orr7ge9xckkub-xlojkmulrqocxfrz-lypwlksicwhqvsymhaweqf-5fiw1vje_mmez3vm5gurz2e_yqkxfgx8u_etpgtwu4zhmdvwywwtc7wcdzos4o25clmgvnucm3y&fp=firefox&sni=dader.clinickazadi.ir&path=/assets/cdn/b8Rt5nWe1Zh6/stream&host=dader.clinickazadi.ir&mode=auto&extra={\"scMaxEachPostBytes\":\"2000000\",\"scMinPostsIntervalMs\":\"10\",\"uplinkHTTPMethod\":\"POST\",\"xPaddingBytes\":\"40-400\",\"xPaddingKey\":\"stream\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxReuseTimes\":\"16-64\",\"hMaxRequestTimes\":\"100-400\",\"hMaxReusableSecs\":\"60-120\",\"maxConnections\"_0"
+      server: "45.67.215.12:443?type=xhttp&security=tls&encryption=mlkem768x25519plus.native.0rtt.xpv_kvfugginuohi4zeurxe3gdgsfjpkbwsls9otjjsauhx5l1ifsiyw6qauxpaytrbrjjamnoo4gurupxct8yv-oogov-unnjv8wxzbajoxssc6uxemu7n2nrbtiveb1wemxxqhaai_-qaz0nwsq2i6ookhy7fkllivafpgskbi8zvgwxudhiwnvxaqihkjxagghsn59nmzkpp39gy0imowsnedwsijchmkgmckymjqqxfoyckh2xcj8eiosqszrbesdvafoiulp9l3kyxppihjhfmci0w4tape8iwu3qdtt_t_7poo_wutojx3itquuyturbpe2omkhkpg90bz4_mzkhmfbdef3lgd8myihbulzthd_0igo2c7cgkfmyq0__uu4tqdeybf40ghzewwuzzhyegq_kotcukavzwxutahjsqmlsazrcehbqcvguiwyygkvywsragdhsuuopvxnwbnvse7gopptdnz1ovywxa-pdt88idhrfd2r_zbwgt13dcq6hb6ayoesgk-ytjitjy1cdoulnn54tjcvpnabtlnz2hdobwmoqewlvs5whg4txqwzvdnsmlwzowyjdwn3clocwdwodpin3c_ucsg85o0-bgbwkzae_by-wotvsdsvgr7z0gmasyhcpewh7a7itmsl8iivjuk9plej3ntozkqolyjkkyttwkiftmn5izwfbkxu_eudlv0xmrnyflx8ulxqppkokpr0vhoqhjve8yniflfczmvl_isixfnvzh8p3p7owdsqkfln1qwkrnfi5cmlvktteaw4gourhq_f7ip9yq8aquoghanqvbxvgs-sia6mqgkrhncgpfyj6i6qdkcyyapdtyjcyiipilqnwa1d5nn8onkrzsmw9x76busx9d08pq3igbljztcuyiyj2nfmuqnrguy4qrl2qhze8spx4cdknyiwodtjkgnvlaylqveyiuj5ycd3ra_anura_yew5gtgkg6-ouefowxogvn_eywtaggpgtlw0zx1pj0jnkvaajup5w_jes40tzhseo_bye3wjt2ixcqevmtnbfhwlwyq-evsfs4a6soork8byt_pzunfvojklm_l7pdsehg6xcod_cqfzpjvvc23zyjtaezjic9phke2lnhgjlevylrd4o-odedxspku4nul8fm5vqc_hoziyrvfjivtbk_ihjkdki1xrjprupi4pv305mjmgko8bkwbehd-4fq4nxql5xt46ilw1nw8kxyj2q0obozndqcw_vf5lwddmwocvwdcwsvgragbso3yedphrk7mkyehrue0ww_6gwrxlyjkxttp1dfn8vfxrsfnynewrxx4qxmxgmddtqiqebscdvfn2wrrzqaufa_79qd-kzknezx7xo0e_ssy-msu6gmw3khophkwnv8seonribmp_hsovyihhqkphoxnrcyo8orr7ge9xckkub-xlojkmulrqocxfrz-lypwlksicwhqvsymhaweqf-5fiw1vje_mmez3vm5gurz2e_yqkxfgx8u_etpgtwu4zhmdvwywwtc7wcdzos4o25clmgvnucm3y&fp=firefox&sni=dader.clinickazadi.ir&path=/assets/cdn/b8Rt5nWe1Zh6/stream&host=dader.clinickazadi.ir&mode=auto&extra={\"scMaxEachPostBytes\":\"2000000\",\"scMinPostsIntervalMs\":\"10\",\"uplinkHTTPMethod\":\"POST\",\"xPaddingBytes\":\"40-400\",\"xPaddingKey\":\"stream\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxReuseTimes\":\"16-64\",\"hMaxRequestTimes\":\"100-400\",\"hMaxReusableSecs\":\"60-120\",\"maxConnections\""
+      port: 0
+      udp: true
+      type: vless
+      uuid: b749554e-a203-a634-a741-014125f43597
+      tls: true
+      servername: dader.clinickazadi.ir
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /assets/cdn/b8Rt5nWe1Zh6/stream
+        host: dader.clinickazadi.ir
 -     name: vless_104.21.62.144_0
       server: 104.21.62.144
       port: 0
@@ -6991,18 +7071,6 @@ proxies:
       servername: cdn-no.lopzo.ir
       alpn: [h2, http/1.1]
       client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /
--     name: vless_8.6.112.0_0
-      server: 8.6.112.0
-      port: 0
-      udp: true
-      type: vless
-      uuid: bf3303bd-17ee-4508-bf01-14c378802e61
-      tls: true
-      skip-cert-verify: true
-      servername: cdn-uk.fxcdn.ir
       network: ws
       ws-opts:
         path: /
@@ -7537,18 +7605,6 @@ proxies:
       network: ws
       ws-opts:
         path: /
--     name: vless_104.21.13.115_0
-      server: 104.21.13.115
-      port: 0
-      udp: true
-      type: vless
-      uuid: cca722eb-3b14-40b3-992c-c83417640b6b
-      tls: true
-      servername: cdn.memepunks.ir
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /vless-ws
 -     name: vless_104.21.25.185_0
       server: 104.21.25.185
       port: 0
@@ -7557,6 +7613,30 @@ proxies:
       uuid: cca722eb-3b14-40b3-992c-c83417640b6b
       tls: true
       servername: cdn.mempunk.ir
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /vless-ws
+-     name: vless_104.21.3.43_0
+      server: 104.21.3.43
+      port: 0
+      udp: true
+      type: vless
+      uuid: cca722eb-3b14-40b3-992c-c83417640b6b
+      tls: true
+      servername: cdn.memetic.ir
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /vless-ws
+-     name: vless_104.21.30.107_0
+      server: 104.21.30.107
+      port: 0
+      udp: true
+      type: vless
+      uuid: cca722eb-3b14-40b3-992c-c83417640b6b
+      tls: true
+      servername: cdn.ramzpaper.ir
       client-fingerprint: chrome
       network: ws
       ws-opts:
@@ -7573,6 +7653,18 @@ proxies:
       network: ws
       ws-opts:
         path: /vless-ws
+-     name: vless_104.21.61.123_0
+      server: 104.21.61.123
+      port: 0
+      udp: true
+      type: vless
+      uuid: cca722eb-3b14-40b3-992c-c83417640b6b
+      tls: true
+      servername: cdn.memetics.ir
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /vless-ws
 -     name: vless_104.21.62.109_0
       server: 104.21.62.109
       port: 0
@@ -7581,6 +7673,18 @@ proxies:
       uuid: cca722eb-3b14-40b3-992c-c83417640b6b
       tls: true
       servername: cdn.mempunks.ir
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /vless-ws
+-     name: vless_104.21.62.113_0
+      server: 104.21.62.113
+      port: 0
+      udp: true
+      type: vless
+      uuid: cca722eb-3b14-40b3-992c-c83417640b6b
+      tls: true
+      servername: cdn.memegift.ir
       client-fingerprint: chrome
       network: ws
       ws-opts:
@@ -7609,6 +7713,18 @@ proxies:
       network: ws
       ws-opts:
         path: /vless-ws
+-     name: vless_104.21.68.231_0
+      server: 104.21.68.231
+      port: 0
+      udp: true
+      type: vless
+      uuid: cca722eb-3b14-40b3-992c-c83417640b6b
+      tls: true
+      servername: cdn.memepunk.ir
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /vless-ws
 -     name: vless_104.21.75.191_0
       server: 104.21.75.191
       port: 0
@@ -7617,18 +7733,6 @@ proxies:
       uuid: cca722eb-3b14-40b3-992c-c83417640b6b
       tls: true
       servername: cdn.membot.ir
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /vless-ws
--     name: vless_104.21.79.59_0
-      server: 104.21.79.59
-      port: 0
-      udp: true
-      type: vless
-      uuid: cca722eb-3b14-40b3-992c-c83417640b6b
-      tls: true
-      servername: cdn.geochain.ir
       client-fingerprint: chrome
       network: ws
       ws-opts:
@@ -7652,7 +7756,7 @@ proxies:
       type: vless
       uuid: cca722eb-3b14-40b3-992c-c83417640b6b
       tls: true
-      servername: cdn.gempaper.ir
+      servername: cdn.geochain.ir
       client-fingerprint: chrome
       network: ws
       ws-opts:
@@ -7665,18 +7769,6 @@ proxies:
       uuid: cca722eb-3b14-40b3-992c-c83417640b6b
       tls: true
       servername: cdn.gisoracle.ir
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /vless-ws
--     name: vless_172.67.172.194_0
-      server: 172.67.172.194
-      port: 0
-      udp: true
-      type: vless
-      uuid: cca722eb-3b14-40b3-992c-c83417640b6b
-      tls: true
-      servername: cdn.ramzpaper.ir
       client-fingerprint: chrome
       network: ws
       ws-opts:
@@ -7833,6 +7925,19 @@ proxies:
       network: ws
       ws-opts:
         path: "/RsAMasAPMX5yb1YZ?ed=2560"
+-     name: vless_108.61.210.19_0
+      server: 108.61.210.19
+      port: 0
+      udp: true
+      type: vless
+      uuid: d5c55b67-3495-40f2-986e-7cf756e6addf
+      tls: true
+      servername: s4.ir-learn.com
+      alpn: [http/1.1]
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: "/Cpanel/api/logs/key=65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef"
 -     name: vless_46.62.152.237_0
       server: 46.62.152.237
       port: 0
@@ -7851,14 +7956,6 @@ proxies:
       tls: true
       servername: hy.cksurge.ir
       client-fingerprint: chrome
--     name: vless_46.62.152.237_0
-      server: 46.62.152.237
-      port: 0
-      udp: true
-      type: vless
-      uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-      tls: true
-      servername: hy.cksurge.ir
 -     name: vless_46.62.152.237_0
       server: 46.62.152.237
       port: 0
@@ -7895,15 +7992,6 @@ proxies:
       uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
       tls: true
       servername: hy.cksurge.ir
-      alpn: [h2, http/1.1]
--     name: vless_46.62.152.237_0
-      server: 46.62.152.237
-      port: 0
-      udp: true
-      type: vless
-      uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-      tls: true
-      servername: hy.cksurge.ir
       client-fingerprint: edge
 -     name: vless_46.62.152.237_0
       server: 46.62.152.237
@@ -7940,42 +8028,6 @@ proxies:
       uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
       tls: true
       servername: hy.cksurge.ir
--     name: vless_46.62.152.237_0
-      server: 46.62.152.237
-      port: 0
-      udp: true
-      type: vless
-      uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-      tls: true
-      servername: hy.cksurge.ir
-      client-fingerprint: edge
--     name: vless_46.62.152.237_0
-      server: 46.62.152.237
-      port: 0
-      udp: true
-      type: vless
-      uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-      tls: true
-      servername: hy.cksurge.ir
-      client-fingerprint: edge
--     name: vless_46.62.152.237_0
-      server: 46.62.152.237
-      port: 0
-      udp: true
-      type: vless
-      uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-      tls: true
-      servername: hy.cksurge.ir
-      client-fingerprint: chrome
--     name: vless_46.62.152.237_0
-      server: 46.62.152.237
-      port: 0
-      udp: true
-      type: vless
-      uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-      tls: true
-      servername: hy.cksurge.ir
-      client-fingerprint: edge
 -     name: vless_46.62.152.237_0
       server: 46.62.152.237
       port: 0
@@ -8010,19 +8062,6 @@ proxies:
       network: ws
       ws-opts:
         path: /ws
--     name: vless_66.135.11.209_0
-      server: 66.135.11.209
-      port: 0
-      udp: true
-      type: vless
-      uuid: d8a478d7-f1a3-49eb-b1a4-9c9e35c55e2b
-      tls: true
-      servername: 46hk9n71.easyiran.org
-      alpn: [h2, http/1.1, h3]
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /
 -     name: vless_185.237.85.243_0
       server: 185.237.85.243
       port: 0
@@ -8038,32 +8077,6 @@ proxies:
       xhttp-opts:
         path: /
         host: iran.ir
--     name: "vless_188.114.97.6:443?path=/cloud-vps&security=tls&alpn=http/1.1&encryption=none&fm={\"udp\":[{\"settings\":{\"header\":\"\",\"value\":\"\"},\"type\"_0"
-      server: "188.114.97.6:443?path=/cloud-vps&security=tls&alpn=http/1.1&encryption=none&fm={\"udp\":[{\"settings\":{\"header\":\"\",\"value\":\"\"},\"type\""
-      port: 0
-      udp: true
-      type: vless
-      uuid: d98c757d-2be3-49ff-8b9f-76ffdc924a61
-      tls: true
-      servername: chrome.yas-nowin.ir
-      alpn: [http/1.1]
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /cloud-vps
--     name: "vless_45.130.125.66:443?path=/cloud-vps&security=tls&alpn=http/1.1&encryption=none&fm={\"udp\":[{\"settings\":{\"header\":\"\",\"value\":\"\"},\"type\"_0"
-      server: "45.130.125.66:443?path=/cloud-vps&security=tls&alpn=http/1.1&encryption=none&fm={\"udp\":[{\"settings\":{\"header\":\"\",\"value\":\"\"},\"type\""
-      port: 0
-      udp: true
-      type: vless
-      uuid: d98c757d-2be3-49ff-8b9f-76ffdc924a61
-      tls: true
-      servername: chrome.yas-nowin.ir
-      alpn: [http/1.1]
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /cloud-vps
 -     name: vless_162.159.152.4_0
       server: 162.159.152.4
       port: 0
@@ -8168,6 +8181,19 @@ proxies:
       xhttp-opts:
         path: /
         host: aa.farxmode.ir
+-     name: vless_104.21.43.168_0
+      server: 104.21.43.168
+      port: 0
+      udp: true
+      type: vless
+      uuid: e2c0a0ac-0270-4ebc-acbd-75df71153b0e
+      tls: true
+      servername: 2.link-kon.ir
+      alpn: [h3, h2, http/1.1]
+      client-fingerprint: randomized
+      network: ws
+      ws-opts:
+        path: "/bDUGlAj9BFG7zebG?ed=2560"
 -     name: vless_104.21.43.168_0
       server: 104.21.43.168
       port: 0
@@ -8516,18 +8542,6 @@ proxies:
       network: ws
       ws-opts:
         path: "/Javid-SHAH-KingRezaPahlavi/?ed=2560"
--     name: vless_154.92.9.46_0
-      server: 154.92.9.46
-      port: 0
-      udp: true
-      type: vless
-      uuid: ec8a65ad-aafc-4095-9b8c-ea10890ca629
-      tls: true
-      servername: simorgh.hpcode.ir
-      client-fingerprint: firefox
-      network: ws
-      ws-opts:
-        path: "/Javid-SHAH-KingRezaPahlavi/?ed=2560"
 -     name: vless_185.146.173.167_0
       server: 185.146.173.167
       port: 0
@@ -8746,19 +8760,19 @@ proxies:
       network: ws
       ws-opts:
         path: /
--     name: vless_188.114.96.1_0
-      server: 188.114.96.1
+-     name: vless_45.15.178.98_0
+      server: 45.15.178.98
       port: 0
       udp: true
       type: vless
-      uuid: f87e8701-9fe5-7c3e-8f96-ec9d8f80740f
+      uuid: f85c938a-8d24-434f-8127-310d23375711
       tls: true
-      servername: mom.modernstore3.ir
+      servername: GeRmAnY.sHaYaNsoFTstORe.iR
       alpn: [http/1.1]
       client-fingerprint: chrome
       network: ws
       ws-opts:
-        path: /ws
+        path: "/v3rbuify.yinte.ir.shop.com?ed=2560"
 -     name: vless_188.114.96.1_0
       server: 188.114.96.1
       port: 0
@@ -8784,7 +8798,7 @@ proxies:
       client-fingerprint: chrome
       network: ws
       ws-opts:
-        path: /ws
+        path: "/ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
 -     name: vless_188.114.97.3_0
       server: 188.114.97.3
       port: 0
@@ -8884,19 +8898,6 @@ proxies:
       xhttp-opts:
         path: /
         host: bulghari.appleseraj.ir
--     name: vless_188.114.97.3_0
-      server: 188.114.97.3
-      port: 0
-      udp: true
-      type: vless
-      uuid: fc82d812-90a7-ecf8-b623-c0519aab63db
-      tls: true
-      servername: momi.clinickazadi.ir
-      alpn: [http/1.1]
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /ws
 -     name: vless_104.17.108.69_0
       server: 104.17.108.69
       port: 0
@@ -8978,7 +8979,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [ss_do.mufvaz.ir_8080, ss_vip12.farvyboy.ir_39182, ss_vip12.farvyboy.ir_39182, trojan_45.130.125.76_0, trojan_104.21.57.88_0, trojan_172.67.162.74_0, trojan_172.67.203.189_0, trojan_104.21.84.58_0, trojan_172.67.161.74_0, trojan_104.17.148.22_0, trojan_188.114.97.82_0, trojan_188.114.99.91_0, trojan_104.17.147.22_0, trojan_104.17.148.22_0, trojan_172.66.47.95_0, trojan_104.21.29.75_0, trojan_167.82.30.71_0, trojan_199.232.197.231_0, trojan_199.232.95.123_0, trojan_104.21.71.8_0, trojan_104.21.15.33_0, trojan_104.18.32.47_0, trojan_209.250.236.93_0, trojan_209.250.236.93_0, trojan_104.21.80.1_0, trojan_104.18.12.229_0, trojan_172.64.155.209_0, trojan_172.67.161.104_0, trojan_104.17.91.181_0, trojan_104.18.37.146_0, trojan_162.159.153.2_0, trojan_172.66.44.110_0, trojan_172.66.45.13_0, trojan_104.21.64.1_0, trojan_172.67.202.155_0, trojan_104.21.44.185_0, trojan_104.21.48.1_0, trojan_104.16.174.36_0, trojan_104.16.239.120_0, trojan_104.16.72.41_0, trojan_104.17.147.22_0, trojan_104.17.148.22_0, trojan_104.17.148.22_0, trojan_104.18.152.225_0, trojan_104.18.16.56_0, trojan_104.18.39.172_0, trojan_104.18.42.68_0, trojan_104.19.229.21_0, trojan_104.19.229.21_0, trojan_104.20.6.134_0, trojan_162.159.252.15_0, trojan_162.159.38.119_0, trojan_162.159.38.62_0, trojan_162.159.38.62_0, trojan_162.159.38.62_0, trojan_172.64.53.65_0, trojan_172.67.138.53_0, trojan_188.114.97.6_0, trojan_188.114.98.0_0, trojan_45.130.125.112_0, trojan_www.speedtest.net_0, trojan_www.speedtest.net_0, trojan_www.speedtest.net_0, trojan_www.speedtest.net_0, trojan_104.16.174.44_0, trojan_104.16.26.90_0, trojan_104.16.26.90_0, trojan_104.16.6.189_0, trojan_104.16.71.213_0, trojan_104.16.72.251_0, trojan_104.16.72.41_0, trojan_104.16.98.215_0, trojan_104.17.100.120_0, trojan_104.17.112.113_0, trojan_104.17.122.62_0, trojan_104.17.122.62_0, trojan_104.18.152.229_0, trojan_104.18.152.229_0, trojan_104.18.16.56_0, trojan_104.18.34.13_0, trojan_104.18.36.192_0, trojan_104.18.6.178_0, trojan_104.18.6.178_0, trojan_104.18.7.178_0, trojan_104.19.230.21_0, trojan_104.20.39.109_0, trojan_104.21.18.41_0, trojan_104.21.40.208_0, trojan_104.26.12.41_0, trojan_104.26.15.137_0, trojan_104.26.2.173_0, trojan_162.159.140.91_0, trojan_162.159.44.100_0, trojan_170.114.45.6_0, trojan_170.114.45.6_0, trojan_172.64.146.59_0, trojan_172.66.174.41_0, trojan_172.66.40.99_0, trojan_172.66.40.99_0, trojan_172.67.210.215_0, trojan_185.133.35.22_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_202.37.33.80_0, trojan_45.130.125.0_0, trojan_46.202.30.27_0, trojan_66.81.247.155_0, trojan_88.216.67.230_0, trojan_89.116.250.135_0, trojan_89.116.250.135_0, trojan_basecamp.com_0, trojan_www.speedtest.net_0, trojan_www.speedtest.net_0, trojan_208.103.161.33_0, trojan_172.67.161.74_0, trojan_172.67.134.185_0, trojan_104.17.148.22_0, trojan_104.21.80.1_0, trojan_104.21.71.8_0, trojan_104.21.32.1_0, trojan_104.21.64.1_0, trojan_198.202.211.2_0, trojan_104.21.112.1_0, trojan_104.21.48.1_0, trojan_104.21.80.1_0, trojan_104.18.7.21_0, trojan_104.18.15.8_0, trojan_104.18.2.11_0, trojan_104.18.3.11_0, trojan_172.66.45.36_0, trojan_172.66.47.183_0, trojan_172.67.175.40_0, trojan_104.18.13.229_0, trojan_104.18.26.94_0, trojan_104.18.27.94_0, trojan_104.18.38.122_0, trojan_104.27.7.142_0, trojan_172.64.149.134_0, trojan_104.21.15.33_0, trojan_51.38.99.96_0, trojan_51.38.99.96_0, trojan_51.38.99.96_0, trojan_104.17.207.36_0, trojan_104.18.6.36_0, trojan_185.143.232.200_0, trojan_185.143.233.200_0, trojan_185.143.235.200_0, trojan_185.143.235.200_0, trojan_104.21.44.185_0, trojan_51.91.11.29_0, trojan_51.91.11.29_0, trojan_172.67.141.68_0, trojan_165.22.30.47_0, trojan_104.21.32.1_0, trojan_172.66.44.172_0, trojan_172.66.47.84_0, trojan_172.67.175.40_0, trojan_104.18.41.190_0, trojan_104.18.7.36_0, trojan_104.21.69.44_0, trojan_172.64.146.66_0, trojan_104.16.72.70_0, trojan_104.18.20.213_0, trojan_14.102.228.76_0, trojan_14.102.228.76_0, trojan_14.102.228.76_0, trojan_14.102.228.76_0, trojan_14.102.228.76_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_212.183.88.136_0, trojan_27.50.48.49_0, trojan_45.130.125.76_0, trojan_45.130.125.76_0, trojan_45.130.125.76_0, trojan_45.130.125.76_0, trojan_45.130.125.76_0, trojan_104.21.15.33_0, trojan_104.21.96.1_0, trojan_104.21.54.208_0, trojan_104.21.112.1_0, trojan_104.21.80.1_0, trojan_172.66.44.194_0, trojan_104.21.48.6_0, trojan_104.21.112.1_0, trojan_104.18.4.250_0, trojan_172.64.155.16_0, trojan_45.130.125.75_0, vless_104.16.61.8_0, vless_45.130.125.96_0, vless_209.250.246.161_0, vless_104.16.75.234_0, vless_2.27.243.120_0, vless_2.27.243.120_0, vless_2.27.243.120_0, vless_188.114.97.6_0, "vless_188.114.97.6:443?path=/pgcfws-d7k&security=tls&alpn=http/1.1&encryption=none&fm={\"tcp\":[{\"type\":\"fragment\",\"settings\":{\"packets\":\"tlshello\",\"lengths\"_0", vless_162.159.3.239_0, vless_185.143.233.202_0, vless_188.114.96.3_0, vless_188.114.97.3_0, vless_172.67.175.86_0, vless_104.18.93.27_0, "vless_206.238.236.12:443?type=xhttp&security=tls&encryption=mlkem768x25519plus.random.0rtt.lztvxzrxuiepkbq5txjtvuyuabqka-cwjjusyxohnpjtbuscsiq9ivcpw6idnvgi5yua6hwabydb1zskk0o8whgobhonj8oa-csb3ovztteb8vonigb2vjuvcjtk34mlijquuharwlrh8xyp8vqnq3tl53unfphqqwsoiog08nyzs9ykdaeklar2iprohqogpgc9qftm3qtqm2gepakdo1egxjjqmerk-1hpxyr23tximgskkfzo1-tgwoep90fjs0coz_owo9i0nmjtdjb62lkbadg-kain_2klzbg5-higasg6saklvyrmfccbpqzfjgczj5ee20a7hmo6tvwgsfour5lu8njkxfeoi9otc2yxrhwdprbehajpi1zeura9ucku3qi6uqqspkqoxdwiphln1rnmaiex3xsfhzyvwlvfcxxeebsneqel2now-kocjegtrwydvnuhfqxdbhisyhou1mczbvqmsdk16wleedynzwgzq0gx2jk2adhm1jk_cqk-dndqdzscircwi3eod-ymbsoxnsrj9afk7nxqqkouajovyqmlj4x3yzr6b-qjhapbm6y8kuuualvpbaur6lxj7ooj6avqfggxiwkyysmmoqeb9ufoevq0ifbce5gh2_s2xxcmzvlojtertlqo0kmx8_wxonwf3lpbp1a87eotwzjvjjlv_cz4ykdl8lriuczy23rghfgjsicbinsp_8khndhnuamcxha5aiypitcznzonlfjf-amm1qmfzvgbcfcaknwbdwhblnerltoceswhlvdnpdk3atpvxlgs-8ht_nhaieb49wii7aifrkbknais1jbcwkc5majequn8dtuqbubmhls1uymkjse8nrgmhlaysnqoj6hshlur0lskk3terms7_fsuwnpoodei5cotnkft-zmehbknbkj_lnq3sgxchqvnnbo-97jmdunawwyfgecpwdiot1iphdymiyqaclsz_erznuk75sornci5akficxxonhcvh7df3zvjbxhay6z0b6uv5fjfqucesgycyovdknascbp5bgsz5ubvd2sumaz0opcrxxre4xa6dkp-goo1a6fk7oda3zggsvvsc_qpp6jpwvf0uho8x0ahkah-cog5lmxa3lipizvwmynabzm-fiareau19kh9nmtliefcy_abgtuheie8g9uxgbbj4ueke8kb95wjvyfvisc2bpobc-w9teisjgwhtqqyvcfdvqfukcxdedkyrtxd5fcasrj1aiqrdhj9krcc3_ed2uk7cagezhicllch0wcazzl5kmrq0onpvsxtmrqluhzd8zydrnjtmfyvmcuc6ipqk4wfgtoo45ewpgzqoomiaj2jkrijw-vodjdlthykgin-regdvfunpenl-cmd0rc7hzkyflxlsmhfb0q6hzvosbtwppqwcbhetamgywj7fbouaxv3rvqoisu_bvhey6gtpmiesvykilkwomb7u8bailimomyr5oapfyvpiuic47ili5wjxgcqt_jbmskskjodufbrgzasearnos2ttxczgvwvryjmj7-wzfgxpxu&fp=unsafe&sni=decdn3.gymyoga.ir&path=/assets/cdn/b8Rt5nWe1Zh6/stream&host=decdn3.gymyoga.ir&mode=auto&extra={\"scMaxEachPostBytes\":\"2000000\",\"scMinPostsIntervalMs\":\"10\",\"uplinkHTTPMethod\":\"POST\",\"xPaddingBytes\":\"40-400\",\"xPaddingKey\":\"stream\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxReuseTimes\":\"16-64\",\"hMaxRequestTimes\":\"100-400\",\"hMaxReusableSecs\":\"60-120\",\"maxConnections\"_0", vless_45.150.115.0_0, "vless_45.150.115.0:443?type=xhttp&security=tls&encryption=mlkem768x25519plus.random.0rtt.lztvxzrxuiepkbq5txjtvuyuabqka-cwjjusyxohnpjtbuscsiq9ivcpw6idnvgi5yua6hwabydb1zskk0o8whgobhonj8oa-csb3ovztteb8vonigb2vjuvcjtk34mlijquuharwlrh8xyp8vqnq3tl53unfphqqwsoiog08nyzs9ykdaeklar2iprohqogpgc9qftm3qtqm2gepakdo1egxjjqmerk-1hpxyr23tximgskkfzo1-tgwoep90fjs0coz_owo9i0nmjtdjb62lkbadg-kain_2klzbg5-higasg6saklvyrmfccbpqzfjgczj5ee20a7hmo6tvwgsfour5lu8njkxfeoi9otc2yxrhwdprbehajpi1zeura9ucku3qi6uqqspkqoxdwiphln1rnmaiex3xsfhzyvwlvfcxxeebsneqel2now-kocjegtrwydvnuhfqxdbhisyhou1mczbvqmsdk16wleedynzwgzq0gx2jk2adhm1jk_cqk-dndqdzscircwi3eod-ymbsoxnsrj9afk7nxqqkouajovyqmlj4x3yzr6b-qjhapbm6y8kuuualvpbaur6lxj7ooj6avqfggxiwkyysmmoqeb9ufoevq0ifbce5gh2_s2xxcmzvlojtertlqo0kmx8_wxonwf3lpbp1a87eotwzjvjjlv_cz4ykdl8lriuczy23rghfgjsicbinsp_8khndhnuamcxha5aiypitcznzonlfjf-amm1qmfzvgbcfcaknwbdwhblnerltoceswhlvdnpdk3atpvxlgs-8ht_nhaieb49wii7aifrkbknais1jbcwkc5majequn8dtuqbubmhls1uymkjse8nrgmhlaysnqoj6hshlur0lskk3terms7_fsuwnpoodei5cotnkft-zmehbknbkj_lnq3sgxchqvnnbo-97jmdunawwyfgecpwdiot1iphdymiyqaclsz_erznuk75sornci5akficxxonhcvh7df3zvjbxhay6z0b6uv5fjfqucesgycyovdknascbp5bgsz5ubvd2sumaz0opcrxxre4xa6dkp-goo1a6fk7oda3zggsvvsc_qpp6jpwvf0uho8x0ahkah-cog5lmxa3lipizvwmynabzm-fiareau19kh9nmtliefcy_abgtuheie8g9uxgbbj4ueke8kb95wjvyfvisc2bpobc-w9teisjgwhtqqyvcfdvqfukcxdedkyrtxd5fcasrj1aiqrdhj9krcc3_ed2uk7cagezhicllch0wcazzl5kmrq0onpvsxtmrqluhzd8zydrnjtmfyvmcuc6ipqk4wfgtoo45ewpgzqoomiaj2jkrijw-vodjdlthykgin-regdvfunpenl-cmd0rc7hzkyflxlsmhfb0q6hzvosbtwppqwcbhetamgywj7fbouaxv3rvqoisu_bvhey6gtpmiesvykilkwomb7u8bailimomyr5oapfyvpiuic47ili5wjxgcqt_jbmskskjodufbrgzasearnos2ttxczgvwvryjmj7-wzfgxpxu&fp=firefox&sni=decdn1.gymyoga.ir&path=/assets/cdn/b8Rt5nWe1Zh6/stream&mode=auto&extra={\"scMaxEachPostBytes\":\"2000000\",\"scMinPostsIntervalMs\":\"10\",\"uplinkHTTPMethod\":\"POST\",\"xPaddingBytes\":\"40-400\",\"xPaddingKey\":\"stream\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxReuseTimes\":\"16-64\",\"hMaxRequestTimes\":\"100-400\",\"hMaxReusableSecs\":\"60-120\",\"maxConnections\"_0", "vless_45.67.215.1:443?type=xhttp&security=tls&encryption=mlkem768x25519plus.random.0rtt.lztvxzrxuiepkbq5txjtvuyuabqka-cwjjusyxohnpjtbuscsiq9ivcpw6idnvgi5yua6hwabydb1zskk0o8whgobhonj8oa-csb3ovztteb8vonigb2vjuvcjtk34mlijquuharwlrh8xyp8vqnq3tl53unfphqqwsoiog08nyzs9ykdaeklar2iprohqogpgc9qftm3qtqm2gepakdo1egxjjqmerk-1hpxyr23tximgskkfzo1-tgwoep90fjs0coz_owo9i0nmjtdjb62lkbadg-kain_2klzbg5-higasg6saklvyrmfccbpqzfjgczj5ee20a7hmo6tvwgsfour5lu8njkxfeoi9otc2yxrhwdprbehajpi1zeura9ucku3qi6uqqspkqoxdwiphln1rnmaiex3xsfhzyvwlvfcxxeebsneqel2now-kocjegtrwydvnuhfqxdbhisyhou1mczbvqmsdk16wleedynzwgzq0gx2jk2adhm1jk_cqk-dndqdzscircwi3eod-ymbsoxnsrj9afk7nxqqkouajovyqmlj4x3yzr6b-qjhapbm6y8kuuualvpbaur6lxj7ooj6avqfggxiwkyysmmoqeb9ufoevq0ifbce5gh2_s2xxcmzvlojtertlqo0kmx8_wxonwf3lpbp1a87eotwzjvjjlv_cz4ykdl8lriuczy23rghfgjsicbinsp_8khndhnuamcxha5aiypitcznzonlfjf-amm1qmfzvgbcfcaknwbdwhblnerltoceswhlvdnpdk3atpvxlgs-8ht_nhaieb49wii7aifrkbknais1jbcwkc5majequn8dtuqbubmhls1uymkjse8nrgmhlaysnqoj6hshlur0lskk3terms7_fsuwnpoodei5cotnkft-zmehbknbkj_lnq3sgxchqvnnbo-97jmdunawwyfgecpwdiot1iphdymiyqaclsz_erznuk75sornci5akficxxonhcvh7df3zvjbxhay6z0b6uv5fjfqucesgycyovdknascbp5bgsz5ubvd2sumaz0opcrxxre4xa6dkp-goo1a6fk7oda3zggsvvsc_qpp6jpwvf0uho8x0ahkah-cog5lmxa3lipizvwmynabzm-fiareau19kh9nmtliefcy_abgtuheie8g9uxgbbj4ueke8kb95wjvyfvisc2bpobc-w9teisjgwhtqqyvcfdvqfukcxdedkyrtxd5fcasrj1aiqrdhj9krcc3_ed2uk7cagezhicllch0wcazzl5kmrq0onpvsxtmrqluhzd8zydrnjtmfyvmcuc6ipqk4wfgtoo45ewpgzqoomiaj2jkrijw-vodjdlthykgin-regdvfunpenl-cmd0rc7hzkyflxlsmhfb0q6hzvosbtwppqwcbhetamgywj7fbouaxv3rvqoisu_bvhey6gtpmiesvykilkwomb7u8bailimomyr5oapfyvpiuic47ili5wjxgcqt_jbmskskjodufbrgzasearnos2ttxczgvwvryjmj7-wzfgxpxu&fp=firefox&sni=decdn2.gymyoga.ir&path=/assets/cdn/b8Rt5nWe1Zh6/stream&mode=auto&extra={\"scMaxEachPostBytes\":\"2000000\",\"scMinPostsIntervalMs\":\"10\",\"uplinkHTTPMethod\":\"POST\",\"xPaddingBytes\":\"40-400\",\"xPaddingKey\":\"stream\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxReuseTimes\":\"16-64\",\"hMaxRequestTimes\":\"100-400\",\"hMaxReusableSecs\":\"60-120\",\"maxConnections\"_0", vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.12.149_0, vless_185.143.233.120_0, vless_104.16.216.241_0, vless_104.16.216.241_0, vless_91.107.161.63_0, vless_91.107.161.63_0, vless_91.107.161.63_0, vless_91.107.169.55_0, vless_91.107.175.106_0, vless_91.107.175.106_0, vless_91.107.175.106_0, vless_91.107.176.87_0, vless_91.107.189.138_0, vless_91.107.189.138_0, vless_91.107.251.238_0, vless_91.107.251.238_0, vless_188.114.97.3_0, vless_185.146.173.82_0, vless_104.16.41.28_0, vless_162.159.1.33_0, vless_162.159.1.33_0, vless_104.17.228.60_0, vless_172.67.73.163_0, vless_104.24.196.20_0, vless_104.18.138.67_0, vless_185.143.233.5_0, vless_45.130.125.69_0, vless_185.143.233.21_0, vless_185.143.234.21_0, vless_104.21.69.44_0, vless_45.77.77.174_0, vless_104.16.174.36_0, vless_104.21.42.117_0, vless_140.248.152.85_0, vless_172.67.159.238_0, vless_104.19.222.79_0, vless_167.82.0.242_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.21.80.252_0, vless_51.83.134.180_0, vless_104.21.32.1_0, vless_104.21.80.1_0, vless_172.66.44.151_0, vless_172.66.47.105_0, vless_172.66.47.62_0, vless_104.17.84.34_0, vless_104.21.46.81_0, vless_104.17.147.22_0, vless_159.65.45.22_0, vless_108.162.194.232_0, vless_31.43.179.111_0, vless_188.114.97.6_0, vless_141.193.27.16_0, vless_45.85.118.16_0, vless_185.143.232.235_0, vless_104.31.16.95_0, vless_172.67.69.216_0, vless_31.59.58.248_0, vless_188.114.97.7_0, vless_45.130.125.160_0, vless_45.130.125.160_0, vless_167.82.101.119_0, vless_212.80.9.143_0, vless_212.80.9.143_0, "vless_212.80.9.143:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=/BetForward&security=tls&encryption=none&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0", vless_185.143.233.200_0, vless_104.21.24.106_0, vless_172.67.218.84_0, vless_185.143.233.68_0, vless_188.114.98.0_0, vless_14.102.228.76_0, vless_45.130.125.160_0, vless_45.130.125.160_0, vless_45.130.125.160_0, vless_104.21.73.239_0, vless_104.21.73.239_0, vless_154.92.9.1_0, vless_154.92.9.2_0, vless_199.34.228.162_0, vless_199.34.228.67_0, vless_205.233.181.174_0, vless_209.208.227.229_0, vless_209.208.227.239_0, vless_108.162.198.154_0, vless_185.143.234.122_0, vless_104.18.8.111_0, vless_167.82.0.103_0, vless_167.82.0.14_0, vless_190.93.244.221_0, vless_185.146.173.69_0, vless_185.146.173.69_0, vless_104.21.62.144_0, vless_104.21.74.214_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_195.137.226.32_0, vless_195.137.226.32_0, vless_195.137.226.32_0, vless_195.137.226.32_0, vless_188.114.97.1_0, vless_188.114.96.4_0, vless_188.42.89.254_0, vless_188.42.89.71_0, vless_195.85.23.229_0, vless_45.131.208.91_0, vless_45.85.118.20_0, vless_104.18.150.234_0, vless_162.159.192.149_0, vless_188.114.99.91_0, vless_188.114.99.91_0, vless_188.114.99.91_0, vless_188.114.99.91_0, vless_188.114.97.6_0, vless_104.21.74.214_0, vless_104.21.74.214_0, vless_104.24.216.129_0, vless_104.24.216.129_0, vless_45.131.4.152_0, vless_45.131.4.152_0, vless_103.116.7.10_0, vless_103.116.7.10_0, vless_103.116.7.10_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_94.184.37.243_0, vless_185.143.234.46_0, vless_104.18.32.47_0, vless_185.143.233.120_0, vless_104.21.56.44_0, vless_104.21.56.44_0, vless_104.21.56.44_0, vless_104.21.96.1_0, vless_104.21.96.1_0, vless_172.67.204.84_0, vless_195.137.226.11_0, vless_104.18.32.47_0, vless_172.64.155.209_0, vless_172.64.155.209_0, vless_172.64.155.209_0, vless_chatgpt.com_0, vless_chatgpt.com_0, vless_chatgpt.com_0, vless_sourceforge.net_0, vless_104.16.139.160_0, vless_45.85.118.209_0, vless_45.85.118.209_0, vless_185.146.173.63_0, vless_162.159.15.252_0, vless_104.21.64.189_0, vless_45.130.125.69_0, vless_172.64.145.38_0, vless_45.130.125.114_0, vless_104.17.148.22_0, vless_104.21.62.144_0, vless_104.18.32.47_0, vless_104.21.48.1_0, vless_104.21.80.1_0, vless_162.159.129.11_0, vless_172.67.182.46_0, vless_104.17.121.37_0, vless_104.17.121.37_0, vless_188.114.97.1_0, vless_188.114.97.2_0, vless_188.114.97.2_0, vless_104.21.37.43_0, vless_69.84.182.120_0, vless_188.114.97.7_0, vless_162.159.135.42_0, vless_162.159.135.42_0, vless_185.143.233.5_0, vless_85.133.221.47_0, vless_104.21.16.169_0, vless_45.142.120.5_0, vless_198.41.196.109_0, vless_172.67.188.6_0, vless_104.16.243.59_0, vless_172.67.92.147_0, vless_43.174.246.46_0, vless_172.66.46.227_0, vless_172.67.169.94_0, vless_104.16.53.11_0, vless_104.26.14.85_0, vless_162.159.135.232_0, vless_188.114.97.141_0, vless_199.232.7.181_0, vless_172.67.137.11_0, vless_104.21.80.1_0, vless_65.20.113.58_0, vless_172.67.219.124_0, vless_172.67.148.150_0, vless_104.156.81.138_0, vless_104.156.81.193_0, vless_104.156.81.93_0, vless_104.156.85.157_0, vless_104.156.85.174_0, vless_104.156.85.203_0, vless_104.156.85.223_0, vless_104.156.85.79_0, vless_104.156.85.97_0, vless_104.156.92.255_0, vless_104.18.59.70_0, vless_104.21.235.239_0, vless_104.21.3.52_0, vless_140.248.144.81_0, vless_140.248.152.40_0, vless_140.248.184.224_0, vless_140.248.65.255_0, vless_151.101.65.122_0, vless_162.159.138.178_0, vless_162.159.138.178_0, vless_172.66.44.167_0, vless_172.66.44.210_0, vless_172.66.44.253_0, vless_172.66.45.11_0, vless_172.66.45.12_0, vless_172.66.47.46_0, vless_172.66.47.5_0, vless_199.232.0.178_0, vless_199.232.0.55_0, vless_199.232.0.73_0, vless_199.232.1.255_0, vless_199.232.11.250_0, vless_199.232.3.27_0, vless_199.232.32.154_0, vless_199.232.32.185_0, vless_199.232.32.234_0, vless_199.232.32.58_0, vless_199.232.33.127_0, vless_199.232.5.101_0, vless_199.232.5.108_0, vless_199.232.5.127_0, vless_199.232.5.133_0, vless_199.232.5.138_0, vless_199.232.5.153_0, vless_199.232.5.157_0, vless_199.232.5.185_0, vless_199.232.5.251_0, vless_199.232.5.68_0, vless_199.232.5.78_0, vless_199.232.5.79_0, vless_199.232.5.96_0, vless_199.232.5.98_0, vless_199.232.6.38_0, vless_199.232.8.111_0, vless_199.232.8.168_0, vless_199.232.8.215_0, vless_199.232.8.31_0, vless_199.232.8.62_0, vless_23.235.33.114_0, vless_23.235.33.159_0, vless_www.speedtest.net_0, vless_31.43.179.4_0, vless_31.43.179.4_0, vless_31.43.179.4_0, vless_172.67.196.17_0, vless_172.67.74.104_0, vless_104.21.226.174_0, vless_162.159.138.171_0, vless_162.159.138.232_0, vless_162.159.138.240_0, vless_185.135.9.195_0, vless_185.135.9.202_0, vless_185.135.9.6_0, vless_104.18.32.47_0, vless_104.21.57.88_0, vless_172.67.202.155_0, vless_91.107.191.188_0, vless_104.16.174.12_0, vless_104.18.152.229_0, vless_104.18.152.229_0, vless_104.18.8.83_0, vless_104.18.8.83_0, vless_104.21.19.53_0, vless_104.21.19.53_0, vless_104.254.140.62_0, vless_162.159.0.8_0, vless_172.64.146.59_0, vless_172.64.146.59_0, vless_188.114.96.3_0, vless_188.114.97.6_0, vless_188.114.97.6_0, vless_205.196.81.159_0, vless_45.130.125.207_0, vless_45.80.111.7_0, vless_45.80.111.7_0, vless_94.103.168.62_0, "vless_188.114.97.6:443?path=/cloud-vps&security=tls&alpn=http/1.1&encryption=none&fm={\"udp\":[{\"settings\":{\"header\":\"\",\"value\":\"\"},\"type\"_0", vless_81.12.30.46_0, vless_45.77.77.174_0, vless_104.21.44.185_0, vless_172.67.202.155_0, vless_141.101.115.71_0, vless_45.130.125.158_0, vless_8.6.112.0_0, vless_8.6.112.0_0, vless_190.93.244.234_0, vless_31.76.252.118_0, vless_104.17.107.134_0, vless_104.21.44.35_0, vless_104.17.121.71_0, vless_104.21.62.144_0, vless_91.107.191.188_0, vless_91.107.191.188_0, vless_104.26.14.85_0, vless_188.114.97.4_0, vless_198.202.211.1_0, vless_104.17.107.134_0, vless_159.246.55.251_0, vless_164.38.155.135_0, vless_188.114.97.6_0, vless_199.181.197.176_0, vless_199.181.197.176_0, vless_45.130.125.66_0, "vless_daredevil_404&security=tls&encryption=mlkem768x25519plus.random.0rtt.H4TEngoua4IvSuVQm_V-eUtsc1ZWzAyp47V-OJqFjcdJbRw56QiP3-JTtphA3iR7JfpNKWu9szw2gsu_sKR0xeVZTTZ8uGYADlwN82cqYCY_gqCFCpe4VWA_nkTDioJtc8Na1Fxg8BMe3JGY5yIC9Sdjjgo8Bqtg5eBkP7UX6YLLGlySAJKYT8hbTKTAhfEZQYnN4BySxowU46PCWasPBqkgSLvI_0QuGOtR0Uo2HrCufroBU9o0Iok8b4SIpMoCv4shPhTEo-CCOFiEQJEM9skBN9du7bMR3TLE1MB4SPNQASkIAEirTIa4xZBOwFrF8Pg9EBV8MWJq2fsVjbqRFyQt87VbY3MZyvCKsiokOOR2DyWIejKXPude-AE8IvJfnhITCoRtpHIS48toDYQ07zpVYoqRCCUKhLAEdmdIFSbGQbE9EBwSBfSmmeVPrruT0OrIMIQYRXo58jZWuJaGTekgSCZ77MxRE5SDzbamFDQvRkUmDypaLYjKh5FBnzduzXHJfKB61iWCHgeTVseyXVCSRBRVxHSC0PXAt2Wh_AmEAG26JcTNelm6NuIqPzk8sipqd3gxLOKtiDCAw4UftWwKfEgyWajALRxJYJDDTAi2UTygohMZ8_lpKstfKvkeZqXPFYw30lxDXfXJZ-aDZciTt1kV7sdNooKYEXJg9cOHQIdGIcaI6nq8_9Iln3SKnJMxKqzK-ElMDzysekOZ84ybqhFcWHaDu7J_rfp0bNlcyubDaQAjHtFdB5FTKzZcxJGAGhS0LHd4ABQS_Xe42iGQGbkh37O0LUK6rLlzRiF7ITAcbDOsN-OBUvpCFRa1OfOoWtMCuel_UQIgmHJwPrYH7tp4CzM_LsSDIUEqxhsvBPMAOujDYVNk-coGJaWtRmFK79KwYotiJUu1S3KAT9E94VIuLaQYDDQlwPidxVMbLEpefJEU1QgbkRAtBmAvIBMgnoEKEJEj6AoMZ3o1RroKzHOBH2pun8YRVMKgotSHtyOfWfBVjpy7_qyuQOFj4LdsCKAjEHIuGlpPNMyB8fXNkEyxI1Y6whVd1bqejQJPEOUED-RZA7jGr3JuTaJE_oi08HcenfyP4rESRZY8W6MxZTSnpimJx1lbzePBBIJYf_F298sOYfGqQ3otzTNFOWA_gGaqAisN0ibAOPa98MOtx_xtHrSMfgW-h5KnOVaE0OKRFcMX7-l7jYZ4dtl6YyYQBmMP8uh2nCFdH8B-gMYXncQSBpvJNegv3NqZIZFkW2c9ShCO79Z0FQB9kqA5KJukeobOs2W21pSG2kI6guFZZbtMgXaLmCYM85a1nKuvwRMdLUQEtmJbtOWyxpovqwDE7kiKwgKFUMCvJ1B4o9Je2xZ6zmdnlpmWDKkZEjcTKYwoQRwZh5pZDSsl6YcwbBE0zowBOgsHFpIc4gwqyBp2NLS-9ciTf0NdALGRDdZRr8GkfOUYQ6tlQstzFaqLh0VRiVGGE0BL-tJmGEeUd9iF7hJTsMN7vEQDpftABBN4ZUNGWli22XZxRDIUo1NJ05L8j4oSuULGbBjA8jhXNdBI_XE1SXoXdocbtybkz00&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0", vless_104.16.80.73_0, "vless_daredevil_404&security=tls&encryption=mlkem768x25519plus.random.0rtt.H4TEngoua4IvSuVQm_V-eUtsc1ZWzAyp47V-OJqFjcdJbRw56QiP3-JTtphA3iR7JfpNKWu9szw2gsu_sKR0xeVZTTZ8uGYADlwN82cqYCY_gqCFCpe4VWA_nkTDioJtc8Na1Fxg8BMe3JGY5yIC9Sdjjgo8Bqtg5eBkP7UX6YLLGlySAJKYT8hbTKTAhfEZQYnN4BySxowU46PCWasPBqkgSLvI_0QuGOtR0Uo2HrCufroBU9o0Iok8b4SIpMoCv4shPhTEo-CCOFiEQJEM9skBN9du7bMR3TLE1MB4SPNQASkIAEirTIa4xZBOwFrF8Pg9EBV8MWJq2fsVjbqRFyQt87VbY3MZyvCKsiokOOR2DyWIejKXPude-AE8IvJfnhITCoRtpHIS48toDYQ07zpVYoqRCCUKhLAEdmdIFSbGQbE9EBwSBfSmmeVPrruT0OrIMIQYRXo58jZWuJaGTekgSCZ77MxRE5SDzbamFDQvRkUmDypaLYjKh5FBnzduzXHJfKB61iWCHgeTVseyXVCSRBRVxHSC0PXAt2Wh_AmEAG26JcTNelm6NuIqPzk8sipqd3gxLOKtiDCAw4UftWwKfEgyWajALRxJYJDDTAi2UTygohMZ8_lpKstfKvkeZqXPFYw30lxDXfXJZ-aDZciTt1kV7sdNooKYEXJg9cOHQIdGIcaI6nq8_9Iln3SKnJMxKqzK-ElMDzysekOZ84ybqhFcWHaDu7J_rfp0bNlcyubDaQAjHtFdB5FTKzZcxJGAGhS0LHd4ABQS_Xe42iGQGbkh37O0LUK6rLlzRiF7ITAcbDOsN-OBUvpCFRa1OfOoWtMCuel_UQIgmHJwPrYH7tp4CzM_LsSDIUEqxhsvBPMAOujDYVNk-coGJaWtRmFK79KwYotiJUu1S3KAT9E94VIuLaQYDDQlwPidxVMbLEpefJEU1QgbkRAtBmAvIBMgnoEKEJEj6AoMZ3o1RroKzHOBH2pun8YRVMKgotSHtyOfWfBVjpy7_qyuQOFj4LdsCKAjEHIuGlpPNMyB8fXNkEyxI1Y6whVd1bqejQJPEOUED-RZA7jGr3JuTaJE_oi08HcenfyP4rESRZY8W6MxZTSnpimJx1lbzePBBIJYf_F298sOYfGqQ3otzTNFOWA_gGaqAisN0ibAOPa98MOtx_xtHrSMfgW-h5KnOVaE0OKRFcMX7-l7jYZ4dtl6YyYQBmMP8uh2nCFdH8B-gMYXncQSBpvJNegv3NqZIZFkW2c9ShCO79Z0FQB9kqA5KJukeobOs2W21pSG2kI6guFZZbtMgXaLmCYM85a1nKuvwRMdLUQEtmJbtOWyxpovqwDE7kiKwgKFUMCvJ1B4o9Je2xZ6zmdnlpmWDKkZEjcTKYwoQRwZh5pZDSsl6YcwbBE0zowBOgsHFpIc4gwqyBp2NLS-9ciTf0NdALGRDdZRr8GkfOUYQ6tlQstzFaqLh0VRiVGGE0BL-tJmGEeUd9iF7hJTsMN7vEQDpftABBN4ZUNGWli22XZxRDIUo1NJ05L8j4oSuULGbBjA8jhXNdBI_XE1SXoXdocbtybkz00&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0", "vless_daredevil_404&security=tls&encryption=mlkem768x25519plus.random.0rtt.H4TEngoua4IvSuVQm_V-eUtsc1ZWzAyp47V-OJqFjcdJbRw56QiP3-JTtphA3iR7JfpNKWu9szw2gsu_sKR0xeVZTTZ8uGYADlwN82cqYCY_gqCFCpe4VWA_nkTDioJtc8Na1Fxg8BMe3JGY5yIC9Sdjjgo8Bqtg5eBkP7UX6YLLGlySAJKYT8hbTKTAhfEZQYnN4BySxowU46PCWasPBqkgSLvI_0QuGOtR0Uo2HrCufroBU9o0Iok8b4SIpMoCv4shPhTEo-CCOFiEQJEM9skBN9du7bMR3TLE1MB4SPNQASkIAEirTIa4xZBOwFrF8Pg9EBV8MWJq2fsVjbqRFyQt87VbY3MZyvCKsiokOOR2DyWIejKXPude-AE8IvJfnhITCoRtpHIS48toDYQ07zpVYoqRCCUKhLAEdmdIFSbGQbE9EBwSBfSmmeVPrruT0OrIMIQYRXo58jZWuJaGTekgSCZ77MxRE5SDzbamFDQvRkUmDypaLYjKh5FBnzduzXHJfKB61iWCHgeTVseyXVCSRBRVxHSC0PXAt2Wh_AmEAG26JcTNelm6NuIqPzk8sipqd3gxLOKtiDCAw4UftWwKfEgyWajALRxJYJDDTAi2UTygohMZ8_lpKstfKvkeZqXPFYw30lxDXfXJZ-aDZciTt1kV7sdNooKYEXJg9cOHQIdGIcaI6nq8_9Iln3SKnJMxKqzK-ElMDzysekOZ84ybqhFcWHaDu7J_rfp0bNlcyubDaQAjHtFdB5FTKzZcxJGAGhS0LHd4ABQS_Xe42iGQGbkh37O0LUK6rLlzRiF7ITAcbDOsN-OBUvpCFRa1OfOoWtMCuel_UQIgmHJwPrYH7tp4CzM_LsSDIUEqxhsvBPMAOujDYVNk-coGJaWtRmFK79KwYotiJUu1S3KAT9E94VIuLaQYDDQlwPidxVMbLEpefJEU1QgbkRAtBmAvIBMgnoEKEJEj6AoMZ3o1RroKzHOBH2pun8YRVMKgotSHtyOfWfBVjpy7_qyuQOFj4LdsCKAjEHIuGlpPNMyB8fXNkEyxI1Y6whVd1bqejQJPEOUED-RZA7jGr3JuTaJE_oi08HcenfyP4rESRZY8W6MxZTSnpimJx1lbzePBBIJYf_F298sOYfGqQ3otzTNFOWA_gGaqAisN0ibAOPa98MOtx_xtHrSMfgW-h5KnOVaE0OKRFcMX7-l7jYZ4dtl6YyYQBmMP8uh2nCFdH8B-gMYXncQSBpvJNegv3NqZIZFkW2c9ShCO79Z0FQB9kqA5KJukeobOs2W21pSG2kI6guFZZbtMgXaLmCYM85a1nKuvwRMdLUQEtmJbtOWyxpovqwDE7kiKwgKFUMCvJ1B4o9Je2xZ6zmdnlpmWDKkZEjcTKYwoQRwZh5pZDSsl6YcwbBE0zowBOgsHFpIc4gwqyBp2NLS-9ciTf0NdALGRDdZRr8GkfOUYQ6tlQstzFaqLh0VRiVGGE0BL-tJmGEeUd9iF7hJTsMN7vEQDpftABBN4ZUNGWli22XZxRDIUo1NJ05L8j4oSuULGbBjA8jhXNdBI_XE1SXoXdocbtybkz00&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0", "vless_daredevil_404&security=tls&encryption=mlkem768x25519plus.random.0rtt.H4TEngoua4IvSuVQm_V-eUtsc1ZWzAyp47V-OJqFjcdJbRw56QiP3-JTtphA3iR7JfpNKWu9szw2gsu_sKR0xeVZTTZ8uGYADlwN82cqYCY_gqCFCpe4VWA_nkTDioJtc8Na1Fxg8BMe3JGY5yIC9Sdjjgo8Bqtg5eBkP7UX6YLLGlySAJKYT8hbTKTAhfEZQYnN4BySxowU46PCWasPBqkgSLvI_0QuGOtR0Uo2HrCufroBU9o0Iok8b4SIpMoCv4shPhTEo-CCOFiEQJEM9skBN9du7bMR3TLE1MB4SPNQASkIAEirTIa4xZBOwFrF8Pg9EBV8MWJq2fsVjbqRFyQt87VbY3MZyvCKsiokOOR2DyWIejKXPude-AE8IvJfnhITCoRtpHIS48toDYQ07zpVYoqRCCUKhLAEdmdIFSbGQbE9EBwSBfSmmeVPrruT0OrIMIQYRXo58jZWuJaGTekgSCZ77MxRE5SDzbamFDQvRkUmDypaLYjKh5FBnzduzXHJfKB61iWCHgeTVseyXVCSRBRVxHSC0PXAt2Wh_AmEAG26JcTNelm6NuIqPzk8sipqd3gxLOKtiDCAw4UftWwKfEgyWajALRxJYJDDTAi2UTygohMZ8_lpKstfKvkeZqXPFYw30lxDXfXJZ-aDZciTt1kV7sdNooKYEXJg9cOHQIdGIcaI6nq8_9Iln3SKnJMxKqzK-ElMDzysekOZ84ybqhFcWHaDu7J_rfp0bNlcyubDaQAjHtFdB5FTKzZcxJGAGhS0LHd4ABQS_Xe42iGQGbkh37O0LUK6rLlzRiF7ITAcbDOsN-OBUvpCFRa1OfOoWtMCuel_UQIgmHJwPrYH7tp4CzM_LsSDIUEqxhsvBPMAOujDYVNk-coGJaWtRmFK79KwYotiJUu1S3KAT9E94VIuLaQYDDQlwPidxVMbLEpefJEU1QgbkRAtBmAvIBMgnoEKEJEj6AoMZ3o1RroKzHOBH2pun8YRVMKgotSHtyOfWfBVjpy7_qyuQOFj4LdsCKAjEHIuGlpPNMyB8fXNkEyxI1Y6whVd1bqejQJPEOUED-RZA7jGr3JuTaJE_oi08HcenfyP4rESRZY8W6MxZTSnpimJx1lbzePBBIJYf_F298sOYfGqQ3otzTNFOWA_gGaqAisN0ibAOPa98MOtx_xtHrSMfgW-h5KnOVaE0OKRFcMX7-l7jYZ4dtl6YyYQBmMP8uh2nCFdH8B-gMYXncQSBpvJNegv3NqZIZFkW2c9ShCO79Z0FQB9kqA5KJukeobOs2W21pSG2kI6guFZZbtMgXaLmCYM85a1nKuvwRMdLUQEtmJbtOWyxpovqwDE7kiKwgKFUMCvJ1B4o9Je2xZ6zmdnlpmWDKkZEjcTKYwoQRwZh5pZDSsl6YcwbBE0zowBOgsHFpIc4gwqyBp2NLS-9ciTf0NdALGRDdZRr8GkfOUYQ6tlQstzFaqLh0VRiVGGE0BL-tJmGEeUd9iF7hJTsMN7vEQDpftABBN4ZUNGWli22XZxRDIUo1NJ05L8j4oSuULGbBjA8jhXNdBI_XE1SXoXdocbtybkz00&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0", vless_104.16.7.70_0, vless_104.18.32.47_0, vless_45.130.125.160_0, vless_192.71.82.2_0, vless_192.71.82.2_0, vless_192.71.82.2_0, vless_192.71.82.2_0, vless_192.71.82.2_0, vless_188.114.97.6_0, vless_206.238.239.20_0, vless_209.94.90.47_0, vless_199.232.130.212_0, vless_185.143.233.5_0, vless_162.159.234.3_0, vless_162.159.152.4_0, vless_45.130.125.69_0, vless_172.67.187.28_0, vless_104.17.148.22_0, vless_198.41.209.2_0, vless_162.251.82.108_0, vless_185.238.228.15_0, vless_154.218.15.175_0, vless_209.102.207.158_0, vless_162.159.82.123_0, vless_162.159.82.123_0, vless_104.16.121.147_0, vless_104.18.4.138_0, vless_104.18.4.138_0, vless_104.18.4.138_0, vless_104.20.6.134_0, vless_104.20.6.134_0, vless_104.25.19.183_0, vless_162.159.240.155_0, vless_172.64.152.33_0, vless_172.64.91.139_0, vless_104.21.16.1_0, vless_172.66.44.197_0, vless_188.114.97.6_0, vless_172.67.133.67_0, vless_162.159.249.219_0, vless_185.16.110.62_0, vless_185.16.110.62_0, vless_185.16.110.62_0, vless_104.18.32.151_0, vless_208.103.161.101_0, vless_63.141.128.5_0, vless_185.143.233.122_0, vless_185.143.234.122_0, vless_104.21.62.144_0, vless_51.38.99.96_0, vless_173.245.59.100_0, vless_172.66.47.181_0, vless_104.27.5.143_0, vless_104.21.16.1_0, vless_172.67.164.239_0, vless_188.114.98.6_0, vless_188.114.98.6_0, vless_185.143.233.233_0, vless_185.143.233.233_0, vless_185.143.233.234_0, vless_185.143.233.234_0, vless_45.130.125.107_0, vless_8.6.112.0_0, vless_104.24.179.164_0, vless_104.16.194.245_0, vless_104.17.106.111_0, vless_104.17.70.206_0, vless_104.17.74.206_0, vless_104.18.12.149_0, vless_104.18.13.149_0, vless_104.18.152.246_0, vless_104.18.16.56_0, vless_104.18.16.56_0, vless_104.18.16.56_0, vless_104.18.32.47_0, vless_104.18.35.164_0, vless_104.18.38.202_0, vless_104.18.39.123_0, vless_104.18.42.157_0, vless_104.18.5.130_0, vless_104.18.6.178_0, vless_104.18.7.178_0, vless_104.19.229.21_0, vless_104.19.229.21_0, vless_104.19.230.21_0, vless_104.20.6.134_0, vless_104.21.58.74_0, vless_104.21.58.74_0, vless_104.21.83.126_0, vless_162.159.140.91_0, vless_172.64.145.99_0, vless_172.66.40.99_0, vless_172.66.40.99_0, vless_188.114.97.6_0, vless_188.114.98.0_0, vless_104.21.41.131_0, vless_172.67.196.25_0, vless_104.21.43.145_0, vless_162.159.193.4_0, vless_162.159.193.4_0, vless_172.67.180.226_0, vless_104.21.62.144_0, vless_104.21.58.126_0, vless_104.18.32.47_0, vless_104.21.13.115_0, vless_104.21.25.185_0, vless_104.21.33.176_0, vless_104.21.62.109_0, vless_104.21.67.80_0, vless_104.21.68.207_0, vless_104.21.75.191_0, vless_104.21.79.59_0, vless_172.67.130.57_0, vless_172.67.144.248_0, vless_172.67.159.226_0, vless_172.67.172.194_0, vless_162.159.7.226_0, vless_66.235.200.146_0, vless_45.131.209.84_0, vless_104.19.223.79_0, vless_45.130.125.69_0, vless_104.21.90.170_0, vless_188.114.97.6_0, vless_188.114.97.6_0, vless_104.27.196.92_0, vless_104.27.196.92_0, vless_172.67.158.55_0, vless_62.60.237.240_0, vless_199.232.8.123_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_209.208.227.239_0, vless_104.21.66.203_0, vless_66.135.11.209_0, vless_185.237.85.243_0, "vless_188.114.97.6:443?path=/cloud-vps&security=tls&alpn=http/1.1&encryption=none&fm={\"udp\":[{\"settings\":{\"header\":\"\",\"value\":\"\"},\"type\"_0", "vless_45.130.125.66:443?path=/cloud-vps&security=tls&alpn=http/1.1&encryption=none&fm={\"udp\":[{\"settings\":{\"header\":\"\",\"value\":\"\"},\"type\"_0", vless_162.159.152.4_0, vless_104.21.32.1_0, vless_104.18.32.47_0, vless_166.62.115.254_0, vless_172.64.152.23_0, vless_45.130.125.76_0, vless_172.66.47.55_0, vless_104.17.108.1_0, vless_104.21.43.168_0, vless_104.21.43.168_0, vless_104.18.4.130_0, vless_45.130.125.160_0, vless_104.21.37.43_0, vless_104.16.250.22_0, vless_104.17.25.173_0, vless_104.17.25.173_0, vless_104.17.25.173_0, vless_104.18.185.26_0, vless_104.20.29.4_0, vless_104.21.224.5_0, vless_162.159.36.20_0, vless_162.159.36.20_0, vless_162.159.36.20_0, vless_162.159.36.5_0, vless_162.159.36.5_0, vless_188.114.97.6_0, vless_198.41.209.2_0, vless_104.17.121.71_0, vless_199.247.18.92_0, vless_199.247.18.92_0, vless_185.143.233.122_0, vless_188.114.97.6_0, vless_167.82.101.119_0, vless_162.159.152.4_0, vless_172.64.152.23_0, vless_154.92.9.46_0, vless_154.92.9.46_0, vless_154.92.9.46_0, vless_185.146.173.167_0, vless_185.146.173.63_0, vless_188.114.97.2_0, vless_172.64.229.81_0, vless_172.233.178.31_0, vless_172.233.181.37_0, vless_172.233.189.188_0, vless_104.19.223.79_0, vless_104.21.25.13_0, vless_104.16.219.215_0, vless_104.16.219.215_0, vless_45.130.125.101_0, vless_104.16.191.195_0, vless_104.21.112.1_0, vless_104.21.16.1_0, vless_104.21.96.1_0, vless_172.67.190.251_0, vless_172.64.152.23_0, vless_188.114.96.1_0, vless_188.114.96.1_0, vless_188.114.97.3_0, vless_188.114.97.3_0, vless_154.83.2.212_0, vless_185.146.173.59_0, vless_45.149.12.119_0, vless_104.21.62.144_0, vless_172.66.47.165_0, vless_199.232.86.55_0, vless_104.18.152.231_0, vless_188.114.97.3_0, vless_104.17.108.69_0, vless_172.66.44.124_0, vless_141.101.113.76_0, vless_185.146.173.18_0, vless_45.130.125.76_0, vless_95.179.138.190_0]
+      proxies: [ss_do.mufvaz.ir_8080, ss_vip12.farvyboy.ir_39182, trojan_45.130.125.76_0, trojan_104.21.57.88_0, trojan_172.67.162.74_0, trojan_172.67.203.189_0, trojan_104.21.84.58_0, trojan_172.67.161.74_0, trojan_104.17.148.22_0, trojan_188.114.97.82_0, trojan_188.114.99.91_0, trojan_104.17.147.22_0, trojan_104.17.148.22_0, trojan_www.speedtest.net_0, trojan_172.66.47.95_0, trojan_104.21.29.75_0, trojan_167.82.30.71_0, trojan_199.232.197.231_0, trojan_199.232.95.123_0, trojan_104.21.71.8_0, trojan_104.21.15.33_0, trojan_104.18.32.47_0, trojan_209.250.236.93_0, trojan_209.250.236.93_0, trojan_104.21.80.1_0, trojan_104.18.12.229_0, trojan_172.64.155.209_0, trojan_172.67.161.104_0, trojan_104.17.91.181_0, trojan_104.18.37.146_0, trojan_162.159.153.2_0, trojan_172.66.44.110_0, trojan_193.8.139.22_0, trojan_172.66.45.13_0, trojan_104.21.64.1_0, trojan_172.67.202.155_0, trojan_104.21.44.185_0, trojan_104.21.48.1_0, trojan_104.16.174.36_0, trojan_104.16.239.120_0, trojan_104.16.72.41_0, trojan_104.17.147.22_0, trojan_104.17.148.22_0, trojan_104.17.148.22_0, trojan_104.18.152.225_0, trojan_104.18.16.56_0, trojan_104.18.39.172_0, trojan_104.18.42.68_0, trojan_104.19.229.21_0, trojan_104.19.229.21_0, trojan_104.20.6.134_0, trojan_162.159.252.15_0, trojan_162.159.38.119_0, trojan_162.159.38.62_0, trojan_162.159.38.62_0, trojan_162.159.38.62_0, trojan_172.64.53.65_0, trojan_172.67.138.53_0, trojan_188.114.97.6_0, trojan_188.114.98.0_0, trojan_45.130.125.112_0, trojan_104.16.174.44_0, trojan_104.16.26.90_0, trojan_104.16.26.90_0, trojan_104.16.6.189_0, trojan_104.16.71.213_0, trojan_104.16.72.251_0, trojan_104.16.72.41_0, trojan_104.16.98.215_0, trojan_104.17.100.120_0, trojan_104.17.112.113_0, trojan_104.17.122.62_0, trojan_104.17.122.62_0, trojan_104.18.152.229_0, trojan_104.18.152.229_0, trojan_104.18.16.56_0, trojan_104.18.34.13_0, trojan_104.18.36.192_0, trojan_104.18.6.178_0, trojan_104.18.6.178_0, trojan_104.18.7.178_0, trojan_104.19.230.21_0, trojan_104.20.39.109_0, trojan_104.21.18.41_0, trojan_104.21.40.208_0, trojan_104.26.12.41_0, trojan_104.26.15.137_0, trojan_104.26.2.173_0, trojan_162.159.140.91_0, trojan_162.159.44.100_0, trojan_170.114.45.6_0, trojan_170.114.45.6_0, trojan_172.64.146.59_0, trojan_172.66.174.41_0, trojan_172.66.40.99_0, trojan_172.66.40.99_0, trojan_172.67.210.215_0, trojan_185.133.35.22_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_202.37.33.80_0, trojan_45.130.125.0_0, trojan_46.202.30.27_0, trojan_66.81.247.155_0, trojan_88.216.67.230_0, trojan_89.116.250.135_0, trojan_89.116.250.135_0, trojan_www.speedtest.net_0, trojan_208.103.161.33_0, trojan_172.67.161.74_0, trojan_172.67.134.185_0, trojan_104.17.148.22_0, trojan_104.21.80.1_0, trojan_104.21.71.8_0, trojan_104.21.32.1_0, trojan_104.21.64.1_0, trojan_198.202.211.2_0, trojan_104.21.112.1_0, trojan_104.21.48.1_0, trojan_104.21.80.1_0, trojan_104.18.7.21_0, trojan_104.18.15.8_0, trojan_104.18.2.11_0, trojan_104.18.3.11_0, trojan_172.66.45.36_0, trojan_172.66.47.183_0, trojan_172.67.175.40_0, trojan_104.18.13.229_0, trojan_104.18.26.94_0, trojan_104.18.27.94_0, trojan_104.18.38.122_0, trojan_104.27.7.142_0, trojan_172.64.149.134_0, trojan_104.21.15.33_0, trojan_51.38.99.96_0, trojan_51.38.99.96_0, trojan_51.38.99.96_0, trojan_104.17.207.36_0, trojan_104.18.6.36_0, trojan_185.143.232.200_0, trojan_185.143.233.200_0, trojan_185.143.235.200_0, trojan_185.143.235.200_0, trojan_104.21.44.185_0, trojan_51.91.11.29_0, trojan_51.91.11.29_0, trojan_172.67.141.68_0, trojan_165.22.30.47_0, trojan_104.21.32.1_0, trojan_172.66.44.172_0, trojan_172.66.47.84_0, trojan_172.67.175.40_0, trojan_104.18.41.190_0, trojan_104.18.7.36_0, trojan_104.21.69.44_0, trojan_172.64.146.66_0, trojan_104.16.72.70_0, trojan_104.18.20.213_0, trojan_14.102.228.76_0, trojan_14.102.228.76_0, trojan_14.102.228.76_0, trojan_14.102.228.76_0, trojan_14.102.228.76_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_188.114.97.6_0, trojan_212.183.88.136_0, trojan_27.50.48.49_0, trojan_45.130.125.76_0, trojan_45.130.125.76_0, trojan_45.130.125.76_0, trojan_45.130.125.76_0, trojan_45.130.125.76_0, trojan_104.21.15.33_0, trojan_104.21.96.1_0, trojan_104.21.54.208_0, trojan_104.21.112.1_0, trojan_104.21.80.1_0, trojan_172.66.44.194_0, trojan_104.21.48.6_0, trojan_104.21.112.1_0, trojan_104.18.4.250_0, trojan_172.64.155.16_0, trojan_45.130.125.75_0, vless_www.parsvds.ir_0, vless_104.16.61.8_0, vless_45.130.125.96_0, vless_209.250.246.161_0, vless_104.16.75.234_0, vless_2.27.243.120_0, vless_2.27.243.120_0, vless_188.114.97.6_0, "vless_188.114.97.6:443?path=/pgcfws-d7k&security=tls&alpn=http/1.1&encryption=none&fm={\"tcp\":[{\"type\":\"fragment\",\"settings\":{\"packets\":\"tlshello\",\"lengths\"_0", vless_162.159.3.239_0, vless_185.143.233.202_0, vless_188.114.96.3_0, vless_188.114.97.3_0, vless_172.67.175.86_0, vless_104.18.93.27_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.12.149_0, vless_185.143.233.120_0, vless_104.16.216.241_0, vless_91.107.161.63_0, vless_91.107.161.63_0, vless_91.107.169.55_0, vless_91.107.175.106_0, vless_91.107.176.87_0, vless_91.107.176.87_0, vless_91.107.190.225_0, vless_91.107.190.225_0, vless_91.107.251.238_0, vless_91.107.251.238_0, vless_91.107.251.238_0, vless_188.114.97.3_0, vless_185.146.173.82_0, vless_172.64.155.209_0, vless_104.16.41.28_0, vless_162.159.1.33_0, vless_162.159.1.33_0, vless_104.17.228.60_0, vless_172.67.73.163_0, vless_104.24.196.20_0, vless_104.18.138.67_0, vless_185.143.233.5_0, vless_45.130.125.69_0, vless_185.143.233.21_0, vless_185.143.234.21_0, vless_104.21.69.44_0, vless_104.16.174.36_0, vless_104.21.42.117_0, vless_140.248.152.85_0, vless_172.67.159.238_0, vless_104.19.222.79_0, vless_167.82.0.242_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_nl2-cf.manicoder.ir_0, vless_104.21.80.252_0, vless_104.21.32.1_0, vless_104.21.80.1_0, vless_172.66.44.151_0, vless_172.66.47.105_0, vless_172.66.47.62_0, vless_104.17.84.34_0, vless_104.21.46.81_0, vless_104.17.147.22_0, vless_159.65.45.22_0, vless_108.162.194.232_0, vless_31.43.179.111_0, vless_188.114.97.6_0, vless_141.193.27.16_0, vless_45.85.118.16_0, vless_185.143.232.235_0, vless_104.31.16.95_0, vless_172.67.69.216_0, vless_188.114.97.7_0, vless_45.130.125.160_0, vless_45.130.125.160_0, vless_167.82.101.119_0, vless_212.80.9.143_0, vless_212.80.9.143_0, "vless_212.80.9.143:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=/BetForward&security=tls&encryption=none&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0", vless_185.143.233.200_0, vless_104.21.24.106_0, vless_172.67.218.84_0, vless_185.143.233.68_0, vless_188.114.98.0_0, vless_14.102.228.76_0, vless_45.130.125.160_0, vless_45.130.125.160_0, vless_45.130.125.160_0, vless_104.21.73.239_0, vless_104.21.73.239_0, vless_154.92.9.1_0, vless_154.92.9.2_0, vless_199.34.228.162_0, vless_199.34.228.67_0, vless_205.233.181.174_0, vless_209.208.227.229_0, vless_209.208.227.239_0, vless_108.162.198.154_0, vless_185.143.234.122_0, vless_104.18.8.111_0, vless_167.82.0.103_0, vless_167.82.0.14_0, vless_190.93.244.221_0, vless_185.146.173.69_0, vless_185.146.173.69_0, vless_104.21.62.144_0, vless_104.21.74.214_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_195.137.226.32_0, vless_195.137.226.32_0, vless_195.137.226.32_0, vless_195.137.226.32_0, vless_188.114.97.1_0, vless_188.114.96.4_0, vless_188.42.89.254_0, vless_188.42.89.71_0, vless_195.85.23.229_0, vless_45.131.208.91_0, vless_45.85.118.20_0, vless_104.18.150.234_0, vless_162.159.192.149_0, vless_188.114.99.91_0, vless_188.114.99.91_0, vless_188.114.99.91_0, vless_188.114.97.6_0, vless_104.21.74.214_0, vless_104.21.74.214_0, vless_104.24.216.129_0, vless_104.24.216.129_0, vless_45.131.4.152_0, vless_45.131.4.152_0, vless_103.116.7.10_0, vless_103.116.7.10_0, vless_103.116.7.10_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_185.143.234.46_0, vless_104.18.32.47_0, vless_185.143.233.120_0, vless_104.21.56.44_0, vless_104.21.56.44_0, vless_104.21.56.44_0, vless_104.21.96.1_0, vless_104.21.96.1_0, vless_172.67.204.84_0, vless_195.137.226.11_0, vless_172.64.155.209_0, vless_172.64.155.209_0, vless_chatgpt.com_0, vless_104.16.139.160_0, vless_45.85.118.209_0, vless_45.85.118.209_0, vless_185.146.173.63_0, vless_162.159.15.252_0, vless_104.21.64.189_0, vless_45.15.178.98_0, vless_45.15.178.98_0, vless_45.130.125.69_0, vless_172.64.145.38_0, vless_45.130.125.114_0, vless_104.17.148.22_0, vless_95.38.198.30_0, vless_104.21.62.144_0, vless_104.18.32.47_0, vless_104.21.48.1_0, vless_104.21.80.1_0, vless_162.159.129.11_0, vless_172.67.182.46_0, vless_104.17.121.37_0, vless_104.17.121.37_0, vless_188.114.97.1_0, vless_188.114.97.2_0, vless_188.114.97.2_0, vless_104.21.37.43_0, vless_69.84.182.120_0, vless_69.84.182.120_0, vless_188.114.97.7_0, vless_185.143.233.5_0, vless_85.133.221.47_0, vless_104.21.16.169_0, vless_45.142.120.5_0, vless_198.41.196.109_0, vless_172.67.188.6_0, vless_104.16.243.59_0, vless_172.67.92.147_0, vless_43.174.246.46_0, vless_172.66.46.227_0, vless_167.233.182.246_0, vless_5.78.27.103_0, vless_5.78.27.142_0, vless_5.78.27.142_0, vless_167.233.182.246_0, vless_167.233.182.246_0, vless_5.78.27.142_0, vless_5.78.27.142_0, vless_5.78.27.142_0, vless_78.232.4.117_0, vless_212.189.119.151_0, vless_5.78.27.142_0, vless_5.78.24.75_0, vless_78.232.2.237_0, vless_78.232.2.237_0, vless_5.78.24.42_0, vless_5.78.27.142_0, vless_212.189.119.151_0, vless_212.189.119.151_0, vless_212.189.119.151_0, vless_167.233.182.246_0, vless_167.233.182.246_0, vless_78.232.5.178_0, vless_91.98.103.42_0, vless_172.67.169.94_0, vless_104.16.53.11_0, vless_104.26.14.85_0, vless_185.113.10.108_0, vless_162.159.135.232_0, vless_188.114.97.141_0, vless_199.232.7.181_0, vless_172.67.137.11_0, vless_104.21.80.1_0, vless_172.67.219.124_0, vless_172.67.148.150_0, vless_104.156.81.138_0, vless_104.156.81.193_0, vless_104.156.81.93_0, vless_104.156.85.157_0, vless_104.156.85.174_0, vless_104.156.85.203_0, vless_104.156.85.223_0, vless_104.156.85.79_0, vless_104.156.85.97_0, vless_104.156.92.255_0, vless_104.18.59.70_0, vless_104.21.235.239_0, vless_104.21.3.52_0, vless_140.248.144.81_0, vless_140.248.152.40_0, vless_140.248.184.224_0, vless_140.248.65.255_0, vless_151.101.65.122_0, vless_162.159.138.178_0, vless_162.159.138.178_0, vless_172.66.44.167_0, vless_172.66.44.210_0, vless_172.66.44.253_0, vless_172.66.45.11_0, vless_172.66.45.12_0, vless_172.66.47.46_0, vless_172.66.47.5_0, vless_199.232.0.178_0, vless_199.232.0.55_0, vless_199.232.0.73_0, vless_199.232.1.255_0, vless_199.232.11.250_0, vless_199.232.3.27_0, vless_199.232.32.154_0, vless_199.232.32.185_0, vless_199.232.32.234_0, vless_199.232.32.58_0, vless_199.232.33.127_0, vless_199.232.5.101_0, vless_199.232.5.108_0, vless_199.232.5.127_0, vless_199.232.5.133_0, vless_199.232.5.138_0, vless_199.232.5.153_0, vless_199.232.5.157_0, vless_199.232.5.185_0, vless_199.232.5.251_0, vless_199.232.5.68_0, vless_199.232.5.78_0, vless_199.232.5.79_0, vless_199.232.5.96_0, vless_199.232.5.98_0, vless_199.232.6.38_0, vless_199.232.8.111_0, vless_199.232.8.168_0, vless_199.232.8.215_0, vless_199.232.8.31_0, vless_199.232.8.62_0, vless_23.235.33.114_0, vless_23.235.33.159_0, vless_31.43.179.4_0, vless_31.43.179.4_0, vless_31.43.179.4_0, vless_172.67.196.17_0, vless_172.67.74.104_0, vless_104.21.226.174_0, vless_162.159.138.171_0, vless_162.159.138.232_0, vless_162.159.138.240_0, vless_185.135.9.195_0, vless_185.135.9.202_0, vless_185.135.9.6_0, vless_104.18.32.47_0, vless_104.21.57.88_0, vless_172.67.202.155_0, vless_91.107.191.188_0, vless_104.16.174.12_0, vless_104.18.152.229_0, vless_104.18.152.229_0, vless_104.18.8.83_0, vless_104.18.8.83_0, vless_104.21.19.53_0, vless_104.21.19.53_0, vless_104.254.140.62_0, vless_162.159.0.8_0, vless_172.64.146.59_0, vless_172.64.146.59_0, vless_188.114.96.3_0, vless_188.114.97.6_0, vless_188.114.97.6_0, vless_205.196.81.159_0, vless_45.130.125.207_0, vless_45.80.111.7_0, vless_45.80.111.7_0, vless_94.103.168.210_0, vless_94.103.168.210_0, vless_94.103.168.210_0, vless_94.103.168.62_0, vless_94.103.168.94_0, vless_45.145.227.181_0, vless_81.12.30.46_0, vless_45.77.77.174_0, vless_104.21.44.185_0, vless_172.67.202.155_0, vless_141.101.115.71_0, vless_45.130.125.158_0, vless_8.6.112.0_0, vless_8.6.112.0_0, vless_190.93.244.234_0, vless_31.76.252.118_0, vless_104.17.107.134_0, vless_104.21.44.35_0, vless_104.17.121.71_0, vless_104.21.62.144_0, vless_91.107.191.188_0, vless_91.107.191.188_0, vless_104.26.14.85_0, vless_188.114.97.4_0, vless_198.202.211.1_0, vless_104.17.107.134_0, vless_159.246.55.251_0, vless_164.38.155.135_0, vless_188.114.97.6_0, vless_199.181.197.176_0, vless_199.181.197.176_0, vless_45.130.125.66_0, "vless_daredevil_404&security=tls&encryption=mlkem768x25519plus.random.0rtt.H4TEngoua4IvSuVQm_V-eUtsc1ZWzAyp47V-OJqFjcdJbRw56QiP3-JTtphA3iR7JfpNKWu9szw2gsu_sKR0xeVZTTZ8uGYADlwN82cqYCY_gqCFCpe4VWA_nkTDioJtc8Na1Fxg8BMe3JGY5yIC9Sdjjgo8Bqtg5eBkP7UX6YLLGlySAJKYT8hbTKTAhfEZQYnN4BySxowU46PCWasPBqkgSLvI_0QuGOtR0Uo2HrCufroBU9o0Iok8b4SIpMoCv4shPhTEo-CCOFiEQJEM9skBN9du7bMR3TLE1MB4SPNQASkIAEirTIa4xZBOwFrF8Pg9EBV8MWJq2fsVjbqRFyQt87VbY3MZyvCKsiokOOR2DyWIejKXPude-AE8IvJfnhITCoRtpHIS48toDYQ07zpVYoqRCCUKhLAEdmdIFSbGQbE9EBwSBfSmmeVPrruT0OrIMIQYRXo58jZWuJaGTekgSCZ77MxRE5SDzbamFDQvRkUmDypaLYjKh5FBnzduzXHJfKB61iWCHgeTVseyXVCSRBRVxHSC0PXAt2Wh_AmEAG26JcTNelm6NuIqPzk8sipqd3gxLOKtiDCAw4UftWwKfEgyWajALRxJYJDDTAi2UTygohMZ8_lpKstfKvkeZqXPFYw30lxDXfXJZ-aDZciTt1kV7sdNooKYEXJg9cOHQIdGIcaI6nq8_9Iln3SKnJMxKqzK-ElMDzysekOZ84ybqhFcWHaDu7J_rfp0bNlcyubDaQAjHtFdB5FTKzZcxJGAGhS0LHd4ABQS_Xe42iGQGbkh37O0LUK6rLlzRiF7ITAcbDOsN-OBUvpCFRa1OfOoWtMCuel_UQIgmHJwPrYH7tp4CzM_LsSDIUEqxhsvBPMAOujDYVNk-coGJaWtRmFK79KwYotiJUu1S3KAT9E94VIuLaQYDDQlwPidxVMbLEpefJEU1QgbkRAtBmAvIBMgnoEKEJEj6AoMZ3o1RroKzHOBH2pun8YRVMKgotSHtyOfWfBVjpy7_qyuQOFj4LdsCKAjEHIuGlpPNMyB8fXNkEyxI1Y6whVd1bqejQJPEOUED-RZA7jGr3JuTaJE_oi08HcenfyP4rESRZY8W6MxZTSnpimJx1lbzePBBIJYf_F298sOYfGqQ3otzTNFOWA_gGaqAisN0ibAOPa98MOtx_xtHrSMfgW-h5KnOVaE0OKRFcMX7-l7jYZ4dtl6YyYQBmMP8uh2nCFdH8B-gMYXncQSBpvJNegv3NqZIZFkW2c9ShCO79Z0FQB9kqA5KJukeobOs2W21pSG2kI6guFZZbtMgXaLmCYM85a1nKuvwRMdLUQEtmJbtOWyxpovqwDE7kiKwgKFUMCvJ1B4o9Je2xZ6zmdnlpmWDKkZEjcTKYwoQRwZh5pZDSsl6YcwbBE0zowBOgsHFpIc4gwqyBp2NLS-9ciTf0NdALGRDdZRr8GkfOUYQ6tlQstzFaqLh0VRiVGGE0BL-tJmGEeUd9iF7hJTsMN7vEQDpftABBN4ZUNGWli22XZxRDIUo1NJ05L8j4oSuULGbBjA8jhXNdBI_XE1SXoXdocbtybkz00&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0", vless_104.16.80.73_0, "vless_daredevil_404&security=tls&encryption=mlkem768x25519plus.random.0rtt.H4TEngoua4IvSuVQm_V-eUtsc1ZWzAyp47V-OJqFjcdJbRw56QiP3-JTtphA3iR7JfpNKWu9szw2gsu_sKR0xeVZTTZ8uGYADlwN82cqYCY_gqCFCpe4VWA_nkTDioJtc8Na1Fxg8BMe3JGY5yIC9Sdjjgo8Bqtg5eBkP7UX6YLLGlySAJKYT8hbTKTAhfEZQYnN4BySxowU46PCWasPBqkgSLvI_0QuGOtR0Uo2HrCufroBU9o0Iok8b4SIpMoCv4shPhTEo-CCOFiEQJEM9skBN9du7bMR3TLE1MB4SPNQASkIAEirTIa4xZBOwFrF8Pg9EBV8MWJq2fsVjbqRFyQt87VbY3MZyvCKsiokOOR2DyWIejKXPude-AE8IvJfnhITCoRtpHIS48toDYQ07zpVYoqRCCUKhLAEdmdIFSbGQbE9EBwSBfSmmeVPrruT0OrIMIQYRXo58jZWuJaGTekgSCZ77MxRE5SDzbamFDQvRkUmDypaLYjKh5FBnzduzXHJfKB61iWCHgeTVseyXVCSRBRVxHSC0PXAt2Wh_AmEAG26JcTNelm6NuIqPzk8sipqd3gxLOKtiDCAw4UftWwKfEgyWajALRxJYJDDTAi2UTygohMZ8_lpKstfKvkeZqXPFYw30lxDXfXJZ-aDZciTt1kV7sdNooKYEXJg9cOHQIdGIcaI6nq8_9Iln3SKnJMxKqzK-ElMDzysekOZ84ybqhFcWHaDu7J_rfp0bNlcyubDaQAjHtFdB5FTKzZcxJGAGhS0LHd4ABQS_Xe42iGQGbkh37O0LUK6rLlzRiF7ITAcbDOsN-OBUvpCFRa1OfOoWtMCuel_UQIgmHJwPrYH7tp4CzM_LsSDIUEqxhsvBPMAOujDYVNk-coGJaWtRmFK79KwYotiJUu1S3KAT9E94VIuLaQYDDQlwPidxVMbLEpefJEU1QgbkRAtBmAvIBMgnoEKEJEj6AoMZ3o1RroKzHOBH2pun8YRVMKgotSHtyOfWfBVjpy7_qyuQOFj4LdsCKAjEHIuGlpPNMyB8fXNkEyxI1Y6whVd1bqejQJPEOUED-RZA7jGr3JuTaJE_oi08HcenfyP4rESRZY8W6MxZTSnpimJx1lbzePBBIJYf_F298sOYfGqQ3otzTNFOWA_gGaqAisN0ibAOPa98MOtx_xtHrSMfgW-h5KnOVaE0OKRFcMX7-l7jYZ4dtl6YyYQBmMP8uh2nCFdH8B-gMYXncQSBpvJNegv3NqZIZFkW2c9ShCO79Z0FQB9kqA5KJukeobOs2W21pSG2kI6guFZZbtMgXaLmCYM85a1nKuvwRMdLUQEtmJbtOWyxpovqwDE7kiKwgKFUMCvJ1B4o9Je2xZ6zmdnlpmWDKkZEjcTKYwoQRwZh5pZDSsl6YcwbBE0zowBOgsHFpIc4gwqyBp2NLS-9ciTf0NdALGRDdZRr8GkfOUYQ6tlQstzFaqLh0VRiVGGE0BL-tJmGEeUd9iF7hJTsMN7vEQDpftABBN4ZUNGWli22XZxRDIUo1NJ05L8j4oSuULGbBjA8jhXNdBI_XE1SXoXdocbtybkz00&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0", "vless_daredevil_404&security=tls&encryption=mlkem768x25519plus.random.0rtt.H4TEngoua4IvSuVQm_V-eUtsc1ZWzAyp47V-OJqFjcdJbRw56QiP3-JTtphA3iR7JfpNKWu9szw2gsu_sKR0xeVZTTZ8uGYADlwN82cqYCY_gqCFCpe4VWA_nkTDioJtc8Na1Fxg8BMe3JGY5yIC9Sdjjgo8Bqtg5eBkP7UX6YLLGlySAJKYT8hbTKTAhfEZQYnN4BySxowU46PCWasPBqkgSLvI_0QuGOtR0Uo2HrCufroBU9o0Iok8b4SIpMoCv4shPhTEo-CCOFiEQJEM9skBN9du7bMR3TLE1MB4SPNQASkIAEirTIa4xZBOwFrF8Pg9EBV8MWJq2fsVjbqRFyQt87VbY3MZyvCKsiokOOR2DyWIejKXPude-AE8IvJfnhITCoRtpHIS48toDYQ07zpVYoqRCCUKhLAEdmdIFSbGQbE9EBwSBfSmmeVPrruT0OrIMIQYRXo58jZWuJaGTekgSCZ77MxRE5SDzbamFDQvRkUmDypaLYjKh5FBnzduzXHJfKB61iWCHgeTVseyXVCSRBRVxHSC0PXAt2Wh_AmEAG26JcTNelm6NuIqPzk8sipqd3gxLOKtiDCAw4UftWwKfEgyWajALRxJYJDDTAi2UTygohMZ8_lpKstfKvkeZqXPFYw30lxDXfXJZ-aDZciTt1kV7sdNooKYEXJg9cOHQIdGIcaI6nq8_9Iln3SKnJMxKqzK-ElMDzysekOZ84ybqhFcWHaDu7J_rfp0bNlcyubDaQAjHtFdB5FTKzZcxJGAGhS0LHd4ABQS_Xe42iGQGbkh37O0LUK6rLlzRiF7ITAcbDOsN-OBUvpCFRa1OfOoWtMCuel_UQIgmHJwPrYH7tp4CzM_LsSDIUEqxhsvBPMAOujDYVNk-coGJaWtRmFK79KwYotiJUu1S3KAT9E94VIuLaQYDDQlwPidxVMbLEpefJEU1QgbkRAtBmAvIBMgnoEKEJEj6AoMZ3o1RroKzHOBH2pun8YRVMKgotSHtyOfWfBVjpy7_qyuQOFj4LdsCKAjEHIuGlpPNMyB8fXNkEyxI1Y6whVd1bqejQJPEOUED-RZA7jGr3JuTaJE_oi08HcenfyP4rESRZY8W6MxZTSnpimJx1lbzePBBIJYf_F298sOYfGqQ3otzTNFOWA_gGaqAisN0ibAOPa98MOtx_xtHrSMfgW-h5KnOVaE0OKRFcMX7-l7jYZ4dtl6YyYQBmMP8uh2nCFdH8B-gMYXncQSBpvJNegv3NqZIZFkW2c9ShCO79Z0FQB9kqA5KJukeobOs2W21pSG2kI6guFZZbtMgXaLmCYM85a1nKuvwRMdLUQEtmJbtOWyxpovqwDE7kiKwgKFUMCvJ1B4o9Je2xZ6zmdnlpmWDKkZEjcTKYwoQRwZh5pZDSsl6YcwbBE0zowBOgsHFpIc4gwqyBp2NLS-9ciTf0NdALGRDdZRr8GkfOUYQ6tlQstzFaqLh0VRiVGGE0BL-tJmGEeUd9iF7hJTsMN7vEQDpftABBN4ZUNGWli22XZxRDIUo1NJ05L8j4oSuULGbBjA8jhXNdBI_XE1SXoXdocbtybkz00&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0", "vless_daredevil_404&security=tls&encryption=mlkem768x25519plus.random.0rtt.H4TEngoua4IvSuVQm_V-eUtsc1ZWzAyp47V-OJqFjcdJbRw56QiP3-JTtphA3iR7JfpNKWu9szw2gsu_sKR0xeVZTTZ8uGYADlwN82cqYCY_gqCFCpe4VWA_nkTDioJtc8Na1Fxg8BMe3JGY5yIC9Sdjjgo8Bqtg5eBkP7UX6YLLGlySAJKYT8hbTKTAhfEZQYnN4BySxowU46PCWasPBqkgSLvI_0QuGOtR0Uo2HrCufroBU9o0Iok8b4SIpMoCv4shPhTEo-CCOFiEQJEM9skBN9du7bMR3TLE1MB4SPNQASkIAEirTIa4xZBOwFrF8Pg9EBV8MWJq2fsVjbqRFyQt87VbY3MZyvCKsiokOOR2DyWIejKXPude-AE8IvJfnhITCoRtpHIS48toDYQ07zpVYoqRCCUKhLAEdmdIFSbGQbE9EBwSBfSmmeVPrruT0OrIMIQYRXo58jZWuJaGTekgSCZ77MxRE5SDzbamFDQvRkUmDypaLYjKh5FBnzduzXHJfKB61iWCHgeTVseyXVCSRBRVxHSC0PXAt2Wh_AmEAG26JcTNelm6NuIqPzk8sipqd3gxLOKtiDCAw4UftWwKfEgyWajALRxJYJDDTAi2UTygohMZ8_lpKstfKvkeZqXPFYw30lxDXfXJZ-aDZciTt1kV7sdNooKYEXJg9cOHQIdGIcaI6nq8_9Iln3SKnJMxKqzK-ElMDzysekOZ84ybqhFcWHaDu7J_rfp0bNlcyubDaQAjHtFdB5FTKzZcxJGAGhS0LHd4ABQS_Xe42iGQGbkh37O0LUK6rLlzRiF7ITAcbDOsN-OBUvpCFRa1OfOoWtMCuel_UQIgmHJwPrYH7tp4CzM_LsSDIUEqxhsvBPMAOujDYVNk-coGJaWtRmFK79KwYotiJUu1S3KAT9E94VIuLaQYDDQlwPidxVMbLEpefJEU1QgbkRAtBmAvIBMgnoEKEJEj6AoMZ3o1RroKzHOBH2pun8YRVMKgotSHtyOfWfBVjpy7_qyuQOFj4LdsCKAjEHIuGlpPNMyB8fXNkEyxI1Y6whVd1bqejQJPEOUED-RZA7jGr3JuTaJE_oi08HcenfyP4rESRZY8W6MxZTSnpimJx1lbzePBBIJYf_F298sOYfGqQ3otzTNFOWA_gGaqAisN0ibAOPa98MOtx_xtHrSMfgW-h5KnOVaE0OKRFcMX7-l7jYZ4dtl6YyYQBmMP8uh2nCFdH8B-gMYXncQSBpvJNegv3NqZIZFkW2c9ShCO79Z0FQB9kqA5KJukeobOs2W21pSG2kI6guFZZbtMgXaLmCYM85a1nKuvwRMdLUQEtmJbtOWyxpovqwDE7kiKwgKFUMCvJ1B4o9Je2xZ6zmdnlpmWDKkZEjcTKYwoQRwZh5pZDSsl6YcwbBE0zowBOgsHFpIc4gwqyBp2NLS-9ciTf0NdALGRDdZRr8GkfOUYQ6tlQstzFaqLh0VRiVGGE0BL-tJmGEeUd9iF7hJTsMN7vEQDpftABBN4ZUNGWli22XZxRDIUo1NJ05L8j4oSuULGbBjA8jhXNdBI_XE1SXoXdocbtybkz00&extra={\"mode\":\"auto\",\"xPaddingBytes\"_0", vless_104.16.7.70_0, vless_104.18.32.47_0, vless_45.130.125.160_0, vless_192.71.82.2_0, vless_192.71.82.2_0, vless_192.71.82.2_0, vless_192.71.82.2_0, vless_192.71.82.2_0, vless_188.114.97.6_0, vless_206.238.239.20_0, vless_209.94.90.201_0, vless_209.94.90.47_0, vless_199.232.130.212_0, vless_185.143.233.5_0, vless_162.159.234.3_0, vless_162.159.152.4_0, vless_45.130.125.69_0, vless_172.67.187.28_0, vless_104.17.148.22_0, vless_198.41.209.2_0, vless_162.251.82.108_0, vless_185.238.228.15_0, vless_154.218.15.175_0, vless_209.102.207.158_0, vless_162.159.82.123_0, vless_162.159.82.123_0, vless_104.16.121.147_0, vless_104.18.4.138_0, vless_104.18.4.138_0, vless_104.18.4.138_0, vless_104.20.6.134_0, vless_104.20.6.134_0, vless_104.25.19.183_0, vless_162.159.240.155_0, vless_172.64.152.33_0, vless_172.64.91.139_0, vless_104.21.16.1_0, vless_172.66.44.197_0, vless_188.114.97.6_0, vless_172.67.133.67_0, vless_162.159.249.219_0, vless_185.16.110.62_0, vless_185.16.110.62_0, vless_188.114.98.0_0, vless_104.18.32.151_0, vless_208.103.161.101_0, vless_63.141.128.5_0, vless_185.143.233.122_0, vless_185.143.234.122_0, "vless_45.67.215.12:443?type=xhttp&security=tls&encryption=mlkem768x25519plus.native.0rtt.xpv_kvfugginuohi4zeurxe3gdgsfjpkbwsls9otjjsauhx5l1ifsiyw6qauxpaytrbrjjamnoo4gurupxct8yv-oogov-unnjv8wxzbajoxssc6uxemu7n2nrbtiveb1wemxxqhaai_-qaz0nwsq2i6ookhy7fkllivafpgskbi8zvgwxudhiwnvxaqihkjxagghsn59nmzkpp39gy0imowsnedwsijchmkgmckymjqqxfoyckh2xcj8eiosqszrbesdvafoiulp9l3kyxppihjhfmci0w4tape8iwu3qdtt_t_7poo_wutojx3itquuyturbpe2omkhkpg90bz4_mzkhmfbdef3lgd8myihbulzthd_0igo2c7cgkfmyq0__uu4tqdeybf40ghzewwuzzhyegq_kotcukavzwxutahjsqmlsazrcehbqcvguiwyygkvywsragdhsuuopvxnwbnvse7gopptdnz1ovywxa-pdt88idhrfd2r_zbwgt13dcq6hb6ayoesgk-ytjitjy1cdoulnn54tjcvpnabtlnz2hdobwmoqewlvs5whg4txqwzvdnsmlwzowyjdwn3clocwdwodpin3c_ucsg85o0-bgbwkzae_by-wotvsdsvgr7z0gmasyhcpewh7a7itmsl8iivjuk9plej3ntozkqolyjkkyttwkiftmn5izwfbkxu_eudlv0xmrnyflx8ulxqppkokpr0vhoqhjve8yniflfczmvl_isixfnvzh8p3p7owdsqkfln1qwkrnfi5cmlvktteaw4gourhq_f7ip9yq8aquoghanqvbxvgs-sia6mqgkrhncgpfyj6i6qdkcyyapdtyjcyiipilqnwa1d5nn8onkrzsmw9x76busx9d08pq3igbljztcuyiyj2nfmuqnrguy4qrl2qhze8spx4cdknyiwodtjkgnvlaylqveyiuj5ycd3ra_anura_yew5gtgkg6-ouefowxogvn_eywtaggpgtlw0zx1pj0jnkvaajup5w_jes40tzhseo_bye3wjt2ixcqevmtnbfhwlwyq-evsfs4a6soork8byt_pzunfvojklm_l7pdsehg6xcod_cqfzpjvvc23zyjtaezjic9phke2lnhgjlevylrd4o-odedxspku4nul8fm5vqc_hoziyrvfjivtbk_ihjkdki1xrjprupi4pv305mjmgko8bkwbehd-4fq4nxql5xt46ilw1nw8kxyj2q0obozndqcw_vf5lwddmwocvwdcwsvgragbso3yedphrk7mkyehrue0ww_6gwrxlyjkxttp1dfn8vfxrsfnynewrxx4qxmxgmddtqiqebscdvfn2wrrzqaufa_79qd-kzknezx7xo0e_ssy-msu6gmw3khophkwnv8seonribmp_hsovyihhqkphoxnrcyo8orr7ge9xckkub-xlojkmulrqocxfrz-lypwlksicwhqvsymhaweqf-5fiw1vje_mmez3vm5gurz2e_yqkxfgx8u_etpgtwu4zhmdvwywwtc7wcdzos4o25clmgvnucm3y&fp=firefox&sni=dader.clinickazadi.ir&path=/assets/cdn/b8Rt5nWe1Zh6/stream&host=dader.clinickazadi.ir&mode=auto&extra={\"scMaxEachPostBytes\":\"2000000\",\"scMinPostsIntervalMs\":\"10\",\"uplinkHTTPMethod\":\"POST\",\"xPaddingBytes\":\"40-400\",\"xPaddingKey\":\"stream\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxReuseTimes\":\"16-64\",\"hMaxRequestTimes\":\"100-400\",\"hMaxReusableSecs\":\"60-120\",\"maxConnections\"_0", vless_104.21.62.144_0, vless_51.38.99.96_0, vless_173.245.59.100_0, vless_172.66.47.181_0, vless_104.27.5.143_0, vless_104.21.16.1_0, vless_172.67.164.239_0, vless_188.114.98.6_0, vless_188.114.98.6_0, vless_185.143.233.233_0, vless_185.143.233.233_0, vless_185.143.233.234_0, vless_185.143.233.234_0, vless_45.130.125.107_0, vless_104.24.179.164_0, vless_104.16.194.245_0, vless_104.17.106.111_0, vless_104.17.70.206_0, vless_104.17.74.206_0, vless_104.18.12.149_0, vless_104.18.13.149_0, vless_104.18.152.246_0, vless_104.18.16.56_0, vless_104.18.16.56_0, vless_104.18.16.56_0, vless_104.18.32.47_0, vless_104.18.35.164_0, vless_104.18.38.202_0, vless_104.18.39.123_0, vless_104.18.42.157_0, vless_104.18.5.130_0, vless_104.18.6.178_0, vless_104.18.7.178_0, vless_104.19.229.21_0, vless_104.19.229.21_0, vless_104.19.230.21_0, vless_104.20.6.134_0, vless_104.21.58.74_0, vless_104.21.58.74_0, vless_104.21.83.126_0, vless_162.159.140.91_0, vless_172.64.145.99_0, vless_172.66.40.99_0, vless_172.66.40.99_0, vless_188.114.97.6_0, vless_188.114.98.0_0, vless_104.21.41.131_0, vless_172.67.196.25_0, vless_104.21.43.145_0, vless_162.159.193.4_0, vless_162.159.193.4_0, vless_172.67.180.226_0, vless_104.21.62.144_0, vless_104.21.58.126_0, vless_104.18.32.47_0, vless_104.21.25.185_0, vless_104.21.3.43_0, vless_104.21.30.107_0, vless_104.21.33.176_0, vless_104.21.61.123_0, vless_104.21.62.109_0, vless_104.21.62.113_0, vless_104.21.67.80_0, vless_104.21.68.207_0, vless_104.21.68.231_0, vless_104.21.75.191_0, vless_172.67.130.57_0, vless_172.67.144.248_0, vless_172.67.159.226_0, vless_162.159.7.226_0, vless_66.235.200.146_0, vless_45.131.209.84_0, vless_104.19.223.79_0, vless_45.130.125.69_0, vless_104.21.90.170_0, vless_188.114.97.6_0, vless_188.114.97.6_0, vless_104.27.196.92_0, vless_104.27.196.92_0, vless_172.67.158.55_0, vless_62.60.237.240_0, vless_199.232.8.123_0, vless_108.61.210.19_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_46.62.152.237_0, vless_209.208.227.239_0, vless_104.21.66.203_0, vless_185.237.85.243_0, vless_162.159.152.4_0, vless_104.21.32.1_0, vless_104.18.32.47_0, vless_166.62.115.254_0, vless_172.64.152.23_0, vless_45.130.125.76_0, vless_172.66.47.55_0, vless_104.17.108.1_0, vless_104.21.43.168_0, vless_104.21.43.168_0, vless_104.21.43.168_0, vless_104.18.4.130_0, vless_45.130.125.160_0, vless_104.21.37.43_0, vless_104.16.250.22_0, vless_104.17.25.173_0, vless_104.17.25.173_0, vless_104.17.25.173_0, vless_104.18.185.26_0, vless_104.20.29.4_0, vless_104.21.224.5_0, vless_162.159.36.20_0, vless_162.159.36.20_0, vless_162.159.36.20_0, vless_162.159.36.5_0, vless_162.159.36.5_0, vless_188.114.97.6_0, vless_198.41.209.2_0, vless_104.17.121.71_0, vless_199.247.18.92_0, vless_199.247.18.92_0, vless_185.143.233.122_0, vless_188.114.97.6_0, vless_167.82.101.119_0, vless_162.159.152.4_0, vless_172.64.152.23_0, vless_154.92.9.46_0, vless_154.92.9.46_0, vless_185.146.173.167_0, vless_185.146.173.63_0, vless_188.114.97.2_0, vless_172.64.229.81_0, vless_172.233.178.31_0, vless_172.233.181.37_0, vless_172.233.189.188_0, vless_104.19.223.79_0, vless_104.21.25.13_0, vless_104.16.219.215_0, vless_104.16.219.215_0, vless_45.130.125.101_0, vless_104.16.191.195_0, vless_104.21.112.1_0, vless_104.21.16.1_0, vless_104.21.96.1_0, vless_172.67.190.251_0, vless_172.64.152.23_0, vless_45.15.178.98_0, vless_188.114.96.1_0, vless_188.114.97.3_0, vless_188.114.97.3_0, vless_154.83.2.212_0, vless_185.146.173.59_0, vless_45.149.12.119_0, vless_104.21.62.144_0, vless_172.66.47.165_0, vless_199.232.86.55_0, vless_104.18.152.231_0, vless_104.17.108.69_0, vless_172.66.44.124_0, vless_141.101.113.76_0, vless_185.146.173.18_0, vless_45.130.125.76_0, vless_95.179.138.190_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

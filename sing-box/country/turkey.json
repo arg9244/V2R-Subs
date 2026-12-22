@@ -200,6 +200,26 @@
       }
     },
     {
+      "tag": "vless_23.228.221.51_0",
+      "server": "23.228.221.51",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "cd7e449a-8613-4c99-b404-833c09c1e19c",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.coffee-shop.com.tr"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/cdn-m8x2"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
@@ -211,7 +231,8 @@
         "vless_45.130.125.76_0",
         "vless_45.130.125.76_0",
         "vless_45.130.125.76_0",
-        "vless_104.21.20.192_0"
+        "vless_104.21.20.192_0",
+        "vless_23.228.221.51_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",

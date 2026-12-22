@@ -10,6 +10,90 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
+-     name: ss_20.234.9.106_443
+      server: 20.234.9.106
+      port: 443
+      udp: true
+      type: ss
+      cipher: chacha20-ietf-poly1305
+      password: i6qj1Qi9bKvFfIM0
+-     name: ss_23.230.52.119_42878
+      server: 23.230.52.119
+      port: 42878
+      udp: true
+      type: ss
+      cipher: chacha20-ietf-poly1305
+      password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+-     name: ss_news.bushyjenz.cyou_42878
+      server: news.bushyjenz.cyou
+      port: 42878
+      udp: true
+      type: ss
+      cipher: chacha20-ietf-poly1305
+      password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+-     name: ss_sg.sth-outline.giize.com_1081
+      server: sg.sth-outline.giize.com
+      port: 1081
+      udp: true
+      type: ss
+      cipher: chacha20-ietf-poly1305
+      password: mXUlAb2kektPns0ThbCPmA
+-     name: ss_66.163.117.245_443
+      server: 66.163.117.245
+      port: 443
+      udp: true
+      type: ss
+      cipher: chacha20-ietf-poly1305
+      password: n87cM0Lv7Y3T
+-     name: ss_208.69.78.133_443
+      server: 208.69.78.133
+      port: 443
+      udp: true
+      type: ss
+      cipher: chacha20-ietf-poly1305
+      password: ncIkubmoDGslAA
+-     name: ss_178.83.185.156_8080
+      server: 178.83.185.156
+      port: 8080
+      udp: true
+      type: ss
+      cipher: chacha20-ietf-poly1305
+      password: oZIoA69Q8yhcQV8ka3Pa3A
+-     name: ss_193.29.139.235_443
+      server: 193.29.139.235
+      port: 443
+      udp: true
+      type: ss
+      cipher: chacha20-ietf-poly1305
+      password: oZIoA69Q8yhcQV8ka3Pa3A
+-     name: ss_82.38.31.157_8080
+      server: 82.38.31.157
+      port: 8080
+      udp: true
+      type: ss
+      cipher: chacha20-ietf-poly1305
+      password: oZIoA69Q8yhcQV8ka3Pa3A
+-     name: ss_82.38.31.35_8080
+      server: 82.38.31.35
+      port: 8080
+      udp: true
+      type: ss
+      cipher: chacha20-ietf-poly1305
+      password: oZIoA69Q8yhcQV8ka3Pa3A
+-     name: ss_82.38.31.79_8080
+      server: 82.38.31.79
+      port: 8080
+      udp: true
+      type: ss
+      cipher: chacha20-ietf-poly1305
+      password: oZIoA69Q8yhcQV8ka3Pa3A
+-     name: ss_213.176.16.147_1080
+      server: 213.176.16.147
+      port: 1080
+      udp: true
+      type: ss
+      cipher: chacha20-ietf-poly1305
+      password: pRwMNRccmphgCtBmb-SftJ8nn3tdXNpo
 -     name: ss_47.245.40.193_5555
       server: 47.245.40.193
       port: 5555
@@ -468,7 +552,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [ss_47.245.40.193_5555, ss_47.245.42.226_5555, ss_47.245.54.15_5555, ss_47.245.32.129_5555, ss_47.74.0.207_5555, ss_47.74.17.125_5555, ss_47.74.49.154_5555, ss_47.74.40.243_5555, ss_47.74.40.77_5555, ss_47.74.41.139_5555, ss_47.74.9.21_5555, ss_47.91.15.175_5555, ss_47.91.15.111_5555, ss_47.91.16.50_5555, ss_47.91.18.202_5555, ss_47.91.29.60_5555, ss_47.91.2.13_5555, ss_47.91.31.150_5555, ss_8.209.196.11_5555, ss_8.209.197.190_5555, ss_8.209.199.75_5555, ss_8.209.245.25_5555, ss_8.209.253.213_5555, ss_8.209.221.90_5555, ss_8.209.221.183_5555, ss_8.209.222.150_5555, ss_8.209.236.164_5555, ss_8.216.0.168_5555, ss_8.216.14.14_5555, ss_8.216.14.94_5555, ss_8.216.15.30_5555, ss_8.216.15.55_5555, ss_8.216.16.102_5555, ss_8.216.17.189_5555, ss_8.216.17.19_5555, ss_8.216.17.52_5555, ss_8.216.18.167_5555, ss_8.216.18.170_5555, ss_8.216.18.173_5555, ss_8.216.18.189_5555, ss_8.216.10.204_5555, ss_8.216.11.25_5555, ss_8.216.3.160_5555, ss_8.216.3.83_5555, ss_8.216.4.146_5555, ss_8.216.4.158_5555, ss_8.216.5.89_5555, ss_8.216.6.223_5555, ss_8.216.7.10_6666, ss_8.216.7.248_5555, ss_8.216.8.176_5555, ss_8.216.8.185_5555, ss_8.216.9.154_5555, ss_8.216.9.15_5555, ss_8.216.9.151_5555, ss_8.216.9.217_5555, ss_8.216.9.41_5555, ss_8.216.9.42_5555, ss_8.211.174.60_5555, ss_8.211.174.191_5555, ss_8.211.128.146_5555, ss_8.211.129.80_5555, ss_8.211.130.59_5555, ss_8.211.131.30_5555, ss_8.211.132.94_5555]
+      proxies: [ss_20.234.9.106_443, ss_23.230.52.119_42878, ss_news.bushyjenz.cyou_42878, ss_sg.sth-outline.giize.com_1081, ss_66.163.117.245_443, ss_208.69.78.133_443, ss_178.83.185.156_8080, ss_193.29.139.235_443, ss_82.38.31.157_8080, ss_82.38.31.35_8080, ss_82.38.31.79_8080, ss_213.176.16.147_1080, ss_47.245.40.193_5555, ss_47.245.42.226_5555, ss_47.245.54.15_5555, ss_47.245.32.129_5555, ss_47.74.0.207_5555, ss_47.74.17.125_5555, ss_47.74.49.154_5555, ss_47.74.40.243_5555, ss_47.74.40.77_5555, ss_47.74.41.139_5555, ss_47.74.9.21_5555, ss_47.91.15.175_5555, ss_47.91.15.111_5555, ss_47.91.16.50_5555, ss_47.91.18.202_5555, ss_47.91.29.60_5555, ss_47.91.2.13_5555, ss_47.91.31.150_5555, ss_8.209.196.11_5555, ss_8.209.197.190_5555, ss_8.209.199.75_5555, ss_8.209.245.25_5555, ss_8.209.253.213_5555, ss_8.209.221.90_5555, ss_8.209.221.183_5555, ss_8.209.222.150_5555, ss_8.209.236.164_5555, ss_8.216.0.168_5555, ss_8.216.14.14_5555, ss_8.216.14.94_5555, ss_8.216.15.30_5555, ss_8.216.15.55_5555, ss_8.216.16.102_5555, ss_8.216.17.189_5555, ss_8.216.17.19_5555, ss_8.216.17.52_5555, ss_8.216.18.167_5555, ss_8.216.18.170_5555, ss_8.216.18.173_5555, ss_8.216.18.189_5555, ss_8.216.10.204_5555, ss_8.216.11.25_5555, ss_8.216.3.160_5555, ss_8.216.3.83_5555, ss_8.216.4.146_5555, ss_8.216.4.158_5555, ss_8.216.5.89_5555, ss_8.216.6.223_5555, ss_8.216.7.10_6666, ss_8.216.7.248_5555, ss_8.216.8.176_5555, ss_8.216.8.185_5555, ss_8.216.9.154_5555, ss_8.216.9.15_5555, ss_8.216.9.151_5555, ss_8.216.9.217_5555, ss_8.216.9.41_5555, ss_8.216.9.42_5555, ss_8.211.174.60_5555, ss_8.211.174.191_5555, ss_8.211.128.146_5555, ss_8.211.129.80_5555, ss_8.211.130.59_5555, ss_8.211.131.30_5555, ss_8.211.132.94_5555]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

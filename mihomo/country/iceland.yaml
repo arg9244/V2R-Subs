@@ -19,19 +19,6 @@ proxies:
       flow: xtls-rprx-vision
       tls: true
       servername: cdn.external.exit60.eclipsecore.is
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
-        short-id: 4d5f27a11c2c1247
--     name: vless_166.0.132.251_0
-      server: 166.0.132.251
-      port: 0
-      udp: true
-      type: vless
-      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn.external.exit60.eclipsecore.is
       client-fingerprint: ios
       reality-opts:
         public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
@@ -45,7 +32,7 @@ proxies:
       flow: xtls-rprx-vision
       tls: true
       servername: cdn.external.exit60.eclipsecore.is
-      client-fingerprint: chrome
+      client-fingerprint: ios
       reality-opts:
         public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
         short-id: 4d5f27a11c2c1247
@@ -101,32 +88,6 @@ proxies:
       reality-opts:
         public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
         short-id: 4d5f27a11c2c1247
--     name: vless_166.0.132.251_0
-      server: 166.0.132.251
-      port: 0
-      udp: true
-      type: vless
-      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn.external.exit60.eclipsecore.is
-      client-fingerprint: ios
-      reality-opts:
-        public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
-        short-id: 4d5f27a11c2c1247
--     name: vless_166.0.132.251_0
-      server: 166.0.132.251
-      port: 0
-      udp: true
-      type: vless
-      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn.external.exit60.eclipsecore.is
-      client-fingerprint: ios
-      reality-opts:
-        public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
-        short-id: 4d5f27a11c2c1247
 -     name: vless_171.22.18.65_0
       server: 171.22.18.65
       port: 0
@@ -139,46 +100,34 @@ proxies:
       xhttp-opts:
         path: /api/v4/media/promo/
         host: public.external.exit51.eclipsecore.is
--     name: vless_171.22.18.65_0
-      server: 171.22.18.65
+-     name: "vless_171.22.18.65:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"scMaxEachPostBytes\":\"9000\",\"scMinPostsIntervalMs\":\"5\",\"seqKey\":\"part_index\",\"seqPlacement\":\"cookie\",\"serverMaxHeaderBytes\":32768,\"sessionIDKey\":\"stream_auth\",\"sessionIDPlacement\":\"cookie\",\"sessionKey\":\"stream_auth\",\"sessionPlacement\":\"cookie\",\"uplinkDataKey\":\"X-Media-Data\",\"uplinkDataPlacement\":\"header\",\"uplinkHTTPMethod\":\"GET\",\"xPaddingBytes\":\"96-1040\",\"xPaddingHeader\":\"X-Media-Token\",\"xPaddingKey\":\"_t\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxLifetimeMs\":0,\"cMaxReuseTimes\":\"36-96\",\"hMaxRequestTimes\":\"320-640\",\"hMaxReusableSecs\":\"720-1800\",\"maxConcurrency\":\"8-32\",\"maxConnections\"_0"
+      server: "171.22.18.65:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"scMaxEachPostBytes\":\"9000\",\"scMinPostsIntervalMs\":\"5\",\"seqKey\":\"part_index\",\"seqPlacement\":\"cookie\",\"serverMaxHeaderBytes\":32768,\"sessionIDKey\":\"stream_auth\",\"sessionIDPlacement\":\"cookie\",\"sessionKey\":\"stream_auth\",\"sessionPlacement\":\"cookie\",\"uplinkDataKey\":\"X-Media-Data\",\"uplinkDataPlacement\":\"header\",\"uplinkHTTPMethod\":\"GET\",\"xPaddingBytes\":\"96-1040\",\"xPaddingHeader\":\"X-Media-Token\",\"xPaddingKey\":\"_t\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxLifetimeMs\":0,\"cMaxReuseTimes\":\"36-96\",\"hMaxRequestTimes\":\"320-640\",\"hMaxReusableSecs\":\"720-1800\",\"maxConcurrency\":\"8-32\",\"maxConnections\""
       port: 0
       udp: true
       type: vless
       uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
       tls: true
       servername: public.external.exit51.eclipsecore.is
+      client-fingerprint: chrome
       network: xhttp
       xhttp-opts:
         path: /api/v4/media/promo/
         host: public.external.exit51.eclipsecore.is
--     name: "vless_171.22.18.65:443?mode=packet-up&path=/api/v4/media/promo/&security=tls&encryption=none&extra={\"xmux\": {\"cMaxLifetimeMs\": 0, \"cMaxReuseTimes\": \"36-96\", \"maxConcurrency\": \"8-32\", \"maxConnections\": \"0\", \"hMaxRequestTimes\": \"320-640\", \"hMaxReusableSecs\": \"720-1800\"}, \"seqKey\": \"part_index\", \"sessionKey\": \"stream_auth\", \"xPaddingKey\": \"_t\", \"seqPlacement\": \"cookie\", \"sessionIDKey\": \"stream_auth\", \"uplinkDataKey\": \"X-Media-Data\", \"xPaddingBytes\": \"96-1040\", \"xPaddingHeader\": \"X-Media-Token\", \"xPaddingMethod\": \"tokenish\", \"sessionPlacement\": \"cookie\", \"uplinkHTTPMethod\": \"GET\", \"xPaddingObfsMode\": true, \"xPaddingPlacement\": \"queryInHeader\", \"scMaxEachPostBytes\": \"9000\", \"sessionIDPlacement\": \"cookie\", \"uplinkDataPlacement\": \"header\", \"scMinPostsIntervalMs\": \"5\", \"serverMaxHeaderBytes\"_0"
-      server: "171.22.18.65:443?mode=packet-up&path=/api/v4/media/promo/&security=tls&encryption=none&extra={\"xmux\": {\"cMaxLifetimeMs\": 0, \"cMaxReuseTimes\": \"36-96\", \"maxConcurrency\": \"8-32\", \"maxConnections\": \"0\", \"hMaxRequestTimes\": \"320-640\", \"hMaxReusableSecs\": \"720-1800\"}, \"seqKey\": \"part_index\", \"sessionKey\": \"stream_auth\", \"xPaddingKey\": \"_t\", \"seqPlacement\": \"cookie\", \"sessionIDKey\": \"stream_auth\", \"uplinkDataKey\": \"X-Media-Data\", \"xPaddingBytes\": \"96-1040\", \"xPaddingHeader\": \"X-Media-Token\", \"xPaddingMethod\": \"tokenish\", \"sessionPlacement\": \"cookie\", \"uplinkHTTPMethod\": \"GET\", \"xPaddingObfsMode\": true, \"xPaddingPlacement\": \"queryInHeader\", \"scMaxEachPostBytes\": \"9000\", \"sessionIDPlacement\": \"cookie\", \"uplinkDataPlacement\": \"header\", \"scMinPostsIntervalMs\": \"5\", \"serverMaxHeaderBytes\""
+-     name: vless_time.is_0
+      server: time.is
       port: 0
       udp: true
       type: vless
-      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+      uuid: 06e4425e-a8cb-4b63-929f-2105604ab0a9
       tls: true
-      servername: public.external.exit51.eclipsecore.is
-      network: xhttp
-      xhttp-opts:
-        path: /api/v4/media/promo/
-        host: public.external.exit51.eclipsecore.is
--     name: vless_171.22.18.65_0
-      server: 171.22.18.65
-      port: 0
-      udp: true
-      type: vless
-      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-      tls: true
-      servername: public.external.exit51.eclipsecore.is
-      network: xhttp
-      xhttp-opts:
-        path: /api/v4/media/promo/
-        host: public.external.exit51.eclipsecore.is
+      servername: jk.ylka.dpdns.org
+      network: ws
+      ws-opts:
+        path: "/?ed=2560&prot_type=vless"
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_171.22.18.65_0, vless_171.22.18.65_0, "vless_171.22.18.65:443?mode=packet-up&path=/api/v4/media/promo/&security=tls&encryption=none&extra={\"xmux\": {\"cMaxLifetimeMs\": 0, \"cMaxReuseTimes\": \"36-96\", \"maxConcurrency\": \"8-32\", \"maxConnections\": \"0\", \"hMaxRequestTimes\": \"320-640\", \"hMaxReusableSecs\": \"720-1800\"}, \"seqKey\": \"part_index\", \"sessionKey\": \"stream_auth\", \"xPaddingKey\": \"_t\", \"seqPlacement\": \"cookie\", \"sessionIDKey\": \"stream_auth\", \"uplinkDataKey\": \"X-Media-Data\", \"xPaddingBytes\": \"96-1040\", \"xPaddingHeader\": \"X-Media-Token\", \"xPaddingMethod\": \"tokenish\", \"sessionPlacement\": \"cookie\", \"uplinkHTTPMethod\": \"GET\", \"xPaddingObfsMode\": true, \"xPaddingPlacement\": \"queryInHeader\", \"scMaxEachPostBytes\": \"9000\", \"sessionIDPlacement\": \"cookie\", \"uplinkDataPlacement\": \"header\", \"scMinPostsIntervalMs\": \"5\", \"serverMaxHeaderBytes\"_0", vless_171.22.18.65_0]
+      proxies: [vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_171.22.18.65_0, "vless_171.22.18.65:443?type=xhttp&security=tls&fp=chrome&sni=public.external.exit51.eclipsecore.is&path=/api/v4/media/promo/&host=public.external.exit51.eclipsecore.is&mode=packet-up&extra={\"scMaxEachPostBytes\":\"9000\",\"scMinPostsIntervalMs\":\"5\",\"seqKey\":\"part_index\",\"seqPlacement\":\"cookie\",\"serverMaxHeaderBytes\":32768,\"sessionIDKey\":\"stream_auth\",\"sessionIDPlacement\":\"cookie\",\"sessionKey\":\"stream_auth\",\"sessionPlacement\":\"cookie\",\"uplinkDataKey\":\"X-Media-Data\",\"uplinkDataPlacement\":\"header\",\"uplinkHTTPMethod\":\"GET\",\"xPaddingBytes\":\"96-1040\",\"xPaddingHeader\":\"X-Media-Token\",\"xPaddingKey\":\"_t\",\"xPaddingMethod\":\"tokenish\",\"xPaddingObfsMode\":true,\"xPaddingPlacement\":\"queryInHeader\",\"xmux\":{\"cMaxLifetimeMs\":0,\"cMaxReuseTimes\":\"36-96\",\"hMaxRequestTimes\":\"320-640\",\"hMaxReusableSecs\":\"720-1800\",\"maxConcurrency\":\"8-32\",\"maxConnections\"_0", vless_time.is_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

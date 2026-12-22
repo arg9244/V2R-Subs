@@ -280,6 +280,32 @@
       }
     },
     {
+      "tag": "vless_23.228.221.51_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "23.228.221.51",
+        "port": 0,
+        "id": "cd7e449a-8613-4c99-b404-833c09c1e19c",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "cdn.coffee-shop.com.tr",
+          "allowInsecure": false
+        },
+        "network": "ws",
+        "wsSettings": {
+          "path": "/cdn-m8x2"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -329,7 +355,8 @@
           "vless_45.130.125.76_0",
           "vless_45.130.125.76_0",
           "vless_45.130.125.76_0",
-          "vless_104.21.20.192_0"
+          "vless_104.21.20.192_0",
+          "vless_23.228.221.51_0"
         ],
         "strategy": {
           "type": "leastPing",
