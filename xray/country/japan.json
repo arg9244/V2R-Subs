@@ -146,6 +146,88 @@
       }
     },
     {
+      "tag": "vless_187.54.52.254_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "187.54.52.254",
+        "port": 0,
+        "id": "601cb3b6-a056-40cb-a8fe-90832111fca2",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.lovelive-anime.jp",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q",
+            "shortId": "d405e0cb146f67f2"
+          }
+        },
+        "network": "raw"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_185.14.160.242_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "185.14.160.242",
+        "port": 0,
+        "id": "8758b09a-2945-4a0e-b1b1-b3bbb8d24e9a",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "blogs.nvidia.co.jp",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "5iovHg9ez84Oe9iNbQtrLQRdmOl0iKAiQAvfH-kFYyM",
+            "shortId": "4896b6de"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_185.14.160.242_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "185.14.160.242",
+        "port": 0,
+        "id": "8758b09a-2945-4a0e-b1b1-b3bbb8d24e9a",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "blogs.nvidia.co.jp",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "5iovHg9ez84Oe9iNbQtrLQRdmOl0iKAiQAvfH-kFYyM",
+            "shortId": "4896b6de"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -190,7 +272,10 @@
           "trojan_18.238.109.28_0",
           "trojan_3.168.86.26_0",
           "trojan_3.168.86.35_0",
-          "vless_88.216.73.74_0"
+          "vless_88.216.73.74_0",
+          "vless_187.54.52.254_0",
+          "vless_185.14.160.242_0",
+          "vless_185.14.160.242_0"
         ],
         "strategy": {
           "type": "leastPing",

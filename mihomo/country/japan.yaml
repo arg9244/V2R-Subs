@@ -49,10 +49,47 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: grpc
+-     name: vless_187.54.52.254_0
+      server: 187.54.52.254
+      port: 0
+      udp: true
+      type: vless
+      uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.lovelive-anime.jp
+      client-fingerprint: ios
+      reality-opts:
+        public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
+        short-id: d405e0cb146f67f2
+-     name: vless_185.14.160.242_0
+      server: 185.14.160.242
+      port: 0
+      udp: true
+      type: vless
+      uuid: 8758b09a-2945-4a0e-b1b1-b3bbb8d24e9a
+      tls: true
+      servername: blogs.nvidia.co.jp
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: 5iovHg9ez84Oe9iNbQtrLQRdmOl0iKAiQAvfH-kFYyM
+        short-id: 4896b6de
+-     name: vless_185.14.160.242_0
+      server: 185.14.160.242
+      port: 0
+      udp: true
+      type: vless
+      uuid: 8758b09a-2945-4a0e-b1b1-b3bbb8d24e9a
+      tls: true
+      servername: blogs.nvidia.co.jp
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: 5iovHg9ez84Oe9iNbQtrLQRdmOl0iKAiQAvfH-kFYyM
+        short-id: 4896b6de
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [trojan_18.238.109.28_0, trojan_3.168.86.26_0, trojan_3.168.86.35_0, vless_88.216.73.74_0]
+      proxies: [trojan_18.238.109.28_0, trojan_3.168.86.26_0, trojan_3.168.86.35_0, vless_88.216.73.74_0, vless_187.54.52.254_0, vless_185.14.160.242_0, vless_185.14.160.242_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

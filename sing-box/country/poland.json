@@ -13,31 +13,34 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_2.27.244.129_0",
-      "server": "2.27.244.129",
+      "tag": "vless_82.158.203.24_0",
+      "server": "82.158.203.24",
       "server_port": 0,
       "type": "vless",
-      "uuid": "87d52d1d-8d0c-431b-9f48-822752d0c5a5",
+      "uuid": "354b0a7a-a517-459f-bd7a-d02b90170b1b",
       "tls": {
         "enabled": true,
-        "server_name": "www.allegro.pl",
+        "server_name": "www.pg.edu.pl",
         "reality": {
           "enabled": true,
-          "public_key": "mEnlQ80lAf1HAjMu-zPghicvVgRFLHsDMZTA6izEPVI",
-          "short_id": "0eb1ded4765e4bf4"
+          "public_key": "O8rTaYtbV_a-uelPE7PLe50ABPGHrVbfxgH2UhA8TDQ",
+          "short_id": "0f6a4283c3fd3cb0"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
         }
       },
       "transport": {
-        "type": "http",
-        "method": "POST",
-        "path": "/"
+        "type": "grpc",
+        "service_name": "ad3eb6ee1529561d"
       }
     },
     {
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
-        "vless_2.27.244.129_0"
+        "vless_82.158.203.24_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",

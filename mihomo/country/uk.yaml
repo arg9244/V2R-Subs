@@ -10,15 +10,6 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
--     name: hys_213.178.141.155_0
-      server: 213.178.141.155
-      port: 0
-      udp: true
-      type: hysteria2
-      password: 5f9bc9fb-5e7b-46de-b745-b30ebdf2827d
-      sni: postinghealth.nemoi-self.co.uk
-      tls: true
-      servername: postinghealth.nemoi-self.co.uk
 -     name: trojan_104.21.47.176_0
       server: 104.21.47.176
       port: 0
@@ -43,6 +34,32 @@ proxies:
       password: bacfc613-672e-5078-b489-3752f8ed0a60
       tls: true
       servername: aboutus.CPiFORpErSIa.uK
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: 02882344-474d-4876-88a2-f9c0d973c4df
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: 02a6e480-81d8-40b7-95d4-de59081337c4
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
 -     name: vless_104.17.121.71_0
       server: 104.17.121.71
       port: 0
@@ -69,6 +86,70 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: mizanonline.com.tabnak.ir.snn.ir.alalamtv.net.irannewsdaily.com.presstv.ir.rajanews.com
+-     name: vless_66.90.90.10_0
+      server: 66.90.90.10
+      port: 0
+      udp: true
+      type: vless
+      uuid: 0428e027-7b01-46c2-ab73-eecf28b25813
+      tls: true
+      servername: 0428e027.ferrin.uk
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
+-     name: vless_66.90.90.10_0
+      server: 66.90.90.10
+      port: 0
+      udp: true
+      type: vless
+      uuid: 0428e027-7b01-46c2-ab73-eecf28b25813
+      tls: true
+      servername: 0428e027.ferrin.uk
+      client-fingerprint: chrome
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
+-     name: vless_66.90.90.10_0
+      server: 66.90.90.10
+      port: 0
+      udp: true
+      type: vless
+      uuid: 0428e027-7b01-46c2-ab73-eecf28b25813
+      tls: true
+      servername: 0428e027.ferrin.uk
+      client-fingerprint: chrome
+      network: xhttp
+      xhttp-opts:
+        path: /ai
+        host: ""
+-     name: vless_66.90.90.10_0
+      server: 66.90.90.10
+      port: 0
+      udp: true
+      type: vless
+      uuid: 0428e027-7b01-46c2-ab73-eecf28b25813
+      tls: true
+      servername: 0428e027.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
+-     name: vless_66.90.90.10_0
+      server: 66.90.90.10
+      port: 0
+      udp: true
+      type: vless
+      uuid: 0428e027-7b01-46c2-ab73-eecf28b25813
+      tls: true
+      servername: 0428e027.ferrin.uk
+      client-fingerprint: ios
+      network: xhttp
+      xhttp-opts:
+        path: /ai
+        host: ""
 -     name: vless_104.18.32.47_0
       server: 104.18.32.47
       port: 0
@@ -109,46 +190,19 @@ proxies:
       xhttp-opts:
         path: /
         host: ""
--     name: vless_196.240.4.23_0
-      server: 196.240.4.23
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
       port: 0
       udp: true
       type: vless
-      uuid: 0a6d793d-c0a7-4085-ab1e-7a8273c6516e
+      uuid: 0f625387-fc2f-48d8-8bbe-12535713e398
+      flow: xtls-rprx-vision
       tls: true
-      servername: 0a6d793d.ferrin.uk
-      client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_196.240.4.23_0
-      server: 196.240.4.23
-      port: 0
-      udp: true
-      type: vless
-      uuid: 0a6d793d-c0a7-4085-ab1e-7a8273c6516e
-      tls: true
-      servername: 0a6d793d.ferrin.uk
-      alpn: [h2]
-      client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
--     name: vless_196.240.6.128_0
-      server: 196.240.6.128
-      port: 0
-      udp: true
-      type: vless
-      uuid: 0baaa7cd-cbfc-4f34-8af7-777e95adf6fb
-      tls: true
-      servername: 0baaa7cd.ferrin.uk
+      servername: www.sony.co.uk
       client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
 -     name: vless_104.17.121.253_0
       server: 104.17.121.253
       port: 0
@@ -214,16 +268,6 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: donya-e-eqtesad.com.fararu.com.alef.ir.hamshahrionline.ir.khabaronline.ir.asriran.com.alalamtv.net
--     name: vless_13.143.141.59_0
-      server: 13.143.141.59
-      port: 0
-      udp: true
-      type: vless
-      uuid: 11cf8d39-2eab-409f-9392-4fe4214901cf
-      flow: xtls-rprx-vision
-      tls: true
-      servername: uyut.dombyt.uk
-      client-fingerprint: firefox
 -     name: vless_66.33.22.232_0
       server: 66.33.22.232
       port: 0
@@ -281,6 +325,32 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: parstoday.com.entekhab.ir.mizanonline.com.hamshahrionline.ir.irannewsdaily.com.financialtribune.com.parstoday.com
+-     name: vless_66.90.90.11_0
+      server: 66.90.90.11
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2b10f340-9fe5-46c8-8440-55251f2fc32b
+      tls: true
+      servername: 2b10f340.ferrin.uk
+      client-fingerprint: android
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: ""
+-     name: vless_66.90.90.11_0
+      server: 66.90.90.11
+      port: 0
+      udp: true
+      type: vless
+      uuid: 2b10f340-9fe5-46c8-8440-55251f2fc32b
+      tls: true
+      servername: 2b10f340.ferrin.uk
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /ai
+        host: ""
 -     name: vless_45.142.30.12_0
       server: 45.142.30.12
       port: 0
@@ -315,17 +385,6 @@ proxies:
       network: ws
       ws-opts:
         path: /
--     name: vless_8.6.112.0_0
-      server: 8.6.112.0
-      port: 0
-      udp: true
-      type: vless
-      uuid: 427d85cd-a2a8-4668-8118-0d43d2d57f77
-      tls: true
-      servername: asmaos.uk
-      network: ws
-      ws-opts:
-        path: /
 -     name: vless_178.159.10.78_0
       server: 178.159.10.78
       port: 0
@@ -378,6 +437,45 @@ proxies:
       reality-opts:
         public-key: 6tORX9bm6UlGJ4dR8L2kzOd21oSrOyzpN7gC6SqGGyc
         short-id: d27683580fc15f1e
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: 43f9d37f-eb1b-422b-95c9-8b871b85cac6
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: B_ECg6QHMzkOBnIooFJF3TmrqTxyi5KZG0hpOdiu3EE
+        short-id: 2defe5aff7b28dea
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: 43f9d37f-eb1b-422b-95c9-8b871b85cac6
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: B_ECg6QHMzkOBnIooFJF3TmrqTxyi5KZG0hpOdiu3EE
+        short-id: 2defe5aff7b28dea
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: 4af24487-4963-407d-8044-727efaa4446c
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
 -     name: vless_196.240.4.22_0
       server: 196.240.4.22
       port: 0
@@ -433,19 +531,6 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: irdiplomacy.ir.rajanews.com.parstoday.com.donya-e-eqtesad.com.alalamtv.net.yjc.ir.tehrantimes.com
--     name: vless_196.240.7.7_0
-      server: 196.240.7.7
-      port: 0
-      udp: true
-      type: vless
-      uuid: 4f958d1d-828b-4c1a-b981-9f3fe1fedb82
-      tls: true
-      servername: 4f958d1d.ferrin.uk
-      client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
 -     name: vless_104.21.3.219_0
       server: 104.21.3.219
       port: 0
@@ -549,6 +634,32 @@ proxies:
       network: ws
       ws-opts:
         path: /57ba2ab1
+-     name: vless_87.239.110.144_0
+      server: 87.239.110.144
+      port: 0
+      udp: true
+      type: vless
+      uuid: 5c787b48-c832-46af-be87-56baad46ea66
+      flow: xtls-rprx-vision
+      tls: true
+      servername: i5sxivlh.fi1.druvaen.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: 9XC5bnhZFqPfxxn4K-kcdr8OQag2jSGI_xJm97kDZVU
+        short-id: f4ce58ed19c07321
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: 5e160c8a-7a29-437b-998d-7f6dcccc96ff
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
 -     name: vless_104.18.32.47_0
       server: 104.18.32.47
       port: 0
@@ -583,21 +694,6 @@ proxies:
       uuid: 611f7695-ade0-48e5-89ff-ba60e8c6f164
       tls: true
       servername: archive.copperfield-notes.uk
-      client-fingerprint: firefox
-      reality-opts:
-        public-key: g29-DSgzTe0f8qfOW7lD_ZD6l2eofb27PUmp_6eooQs
-        short-id: 1674f60a
-      network: grpc
-      grpc-opts:
-        grpc-service-name: cas-nl
--     name: vless_116.206.95.179_0
-      server: 116.206.95.179
-      port: 0
-      udp: true
-      type: vless
-      uuid: 611f7695-ade0-48e5-89ff-ba60e8c6f164
-      tls: true
-      servername: archive.copperfield-notes.uk
       client-fingerprint: chrome
       reality-opts:
         public-key: zCKfJl1f7FdQaBjyMRqLC8pIFY1UgWzfCg2GKJucCk8
@@ -620,21 +716,6 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: cas-gb
--     name: vless_116.206.95.179_0
-      server: 116.206.95.179
-      port: 0
-      udp: true
-      type: vless
-      uuid: 611f7695-ade0-48e5-89ff-ba60e8c6f164
-      tls: true
-      servername: archive.copperfield-notes.uk
-      client-fingerprint: firefox
-      reality-opts:
-        public-key: mEdKQ6ZejBl8WPgca7_zJisehVAUvsS7EJuthOGTUHo
-        short-id: bae2bd02
-      network: grpc
-      grpc-opts:
-        grpc-service-name: cas-kz
 -     name: vless_116.206.95.179_0
       server: 116.206.95.179
       port: 0
@@ -659,28 +740,45 @@ proxies:
       tls: true
       servername: base.hosamobenl.co.uk
       client-fingerprint: chrome
--     name: vless_87.248.149.50_0
-      server: 87.248.149.50
+-     name: vless_196.240.4.28_0
+      server: 196.240.4.28
       port: 0
       udp: true
       type: vless
-      uuid: 667016ca-f02e-4b5f-bfc3-3d8ed81e9bec
+      uuid: 6b79c862-21da-4a27-aba4-40a08d4a5464
       tls: true
-      servername: base.hosamobenl.co.uk
-      client-fingerprint: firefox
--     name: vless_66.90.90.10_0
-      server: 66.90.90.10
-      port: 0
-      udp: true
-      type: vless
-      uuid: 6fdada02-a7a4-4ff1-9f93-abec952aef54
-      tls: true
-      servername: 6fdada02.ferrin.uk
+      servername: 6b79c862.ferrin.uk
       client-fingerprint: firefox
       network: xhttp
       xhttp-opts:
         path: /
         host: ""
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: 71b753e5-e086-4f30-b131-d36b75ba6918
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: 741ba434-b9d0-40fe-bc09-5a9d4e981691
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
 -     name: vless_104.18.32.47_0
       server: 104.18.32.47
       port: 0
@@ -749,6 +847,19 @@ proxies:
       xhttp-opts:
         path: /3a6b3b038ea34622bd1e13ec5798ab03
         host: s3.bamans.uk
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: 932395ae-6528-4ca6-a44b-29c7458da314
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
 -     name: vless_196.240.4.23_0
       server: 196.240.4.23
       port: 0
@@ -799,35 +910,7 @@ proxies:
       tls: true
       servername: 96c7d0b7.ferrin.uk
       alpn: [h2]
-      client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: /lv
-        host: ""
--     name: vless_196.240.5.25_0
-      server: 196.240.5.25
-      port: 0
-      udp: true
-      type: vless
-      uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
-      tls: true
-      servername: 96c7d0b7.ferrin.uk
-      alpn: [h2]
       client-fingerprint: firefox
-      network: xhttp
-      xhttp-opts:
-        path: /lv
-        host: ""
--     name: vless_196.240.5.25_0
-      server: 196.240.5.25
-      port: 0
-      udp: true
-      type: vless
-      uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
-      tls: true
-      servername: 96c7d0b7.ferrin.uk
-      alpn: [h2]
-      client-fingerprint: chrome
       network: xhttp
       xhttp-opts:
         path: /lv
@@ -994,6 +1077,32 @@ proxies:
       xhttp-opts:
         path: /
         host: ""
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: a0d13aaf-d314-4ed4-b254-3941b7fe8399
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: a45cfa16-08e2-40cc-aa6e-52ee09d39c20
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
 -     name: vless_66.235.200.21_0
       server: 66.235.200.21
       port: 0
@@ -1181,16 +1290,6 @@ proxies:
       flow: xtls-rprx-vision
       tls: true
       servername: 6b128932-v4.cervantes.org.uk
-      client-fingerprint: edge
--     name: vless_196.198.111.206_0
-      server: 196.198.111.206
-      port: 0
-      udp: true
-      type: vless
-      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-      flow: xtls-rprx-vision
-      tls: true
-      servername: 6b128932-v4.cervantes.org.uk
       client-fingerprint: chrome
 -     name: vless_196.198.111.206_0
       server: 196.198.111.206
@@ -1311,15 +1410,6 @@ proxies:
       uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
       flow: xtls-rprx-vision
       tls: true
-      servername: 6b128932-v4.cervantes.org.uk
--     name: vless_196.198.111.220_0
-      server: 196.198.111.220
-      port: 0
-      udp: true
-      type: vless
-      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-      flow: xtls-rprx-vision
-      tls: true
       skip-cert-verify: true
       servername: 6b128932-v4.cervantes.org.uk
 -     name: vless_196.198.111.221_0
@@ -1419,19 +1509,10 @@ proxies:
       flow: xtls-rprx-vision
       tls: true
       servername: 6b128932-v4.cervantes.org.uk
-      client-fingerprint: chrome
--     name: vless_196.198.111.230_0
-      server: 196.198.111.230
-      port: 0
-      udp: true
-      type: vless
-      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-      flow: xtls-rprx-vision
-      tls: true
-      servername: 6b128932-v4.cervantes.org.uk
-      client-fingerprint: firefox
--     name: vless_196.198.111.230_0
-      server: 196.198.111.230
+      alpn: [h2]
+      client-fingerprint: edge
+-     name: vless_196.198.111.229_0
+      server: 196.198.111.229
       port: 0
       udp: true
       type: vless
@@ -1450,6 +1531,16 @@ proxies:
       tls: true
       servername: 6b128932-v4.cervantes.org.uk
       client-fingerprint: firefox
+-     name: vless_196.198.111.230_0
+      server: 196.198.111.230
+      port: 0
+      udp: true
+      type: vless
+      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      flow: xtls-rprx-vision
+      tls: true
+      servername: 6b128932-v4.cervantes.org.uk
+      client-fingerprint: chrome
 -     name: vless_196.198.111.234_0
       server: 196.198.111.234
       port: 0
@@ -1647,14 +1738,27 @@ proxies:
       tls: true
       servername: 6b128932-v4.cervantes.org.uk
       client-fingerprint: edge
--     name: vless_196.240.7.7_0
-      server: 196.240.7.7
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
       port: 0
       udp: true
       type: vless
-      uuid: af92b653-b5c5-45a5-a623-171e75b94519
+      uuid: b6f12004-f804-4663-9c37-a837292eb1d3
+      flow: xtls-rprx-vision
       tls: true
-      servername: af92b653.ferrin.uk
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
+-     name: vless_66.90.91.162_0
+      server: 66.90.91.162
+      port: 0
+      udp: true
+      type: vless
+      uuid: b7090f8f-13e9-4171-9671-04c12f634397
+      tls: true
+      servername: b7090f8f.ferrin.uk
       client-fingerprint: firefox
       network: xhttp
       xhttp-opts:
@@ -1673,32 +1777,32 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: VM9JThTUmfBox4IUADVrA
--     name: vless_31.185.105.127_0
-      server: 31.185.105.127
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
       port: 0
       udp: true
       type: vless
-      uuid: c522b3d9-91ed-492c-8146-097c9b7a4354
+      uuid: bf65eee6-634c-4b6b-8d26-d8ab3547ff9f
       flow: xtls-rprx-vision
       tls: true
-      servername: partners.globalcacher.uk
+      servername: www.sony.co.uk
       client-fingerprint: firefox
       reality-opts:
-        public-key: pYj-nqVxb_gl7mFg0l3_8IcO-AU9gMO3lDW0Wjls2HI
-        short-id: 98eb53cebed0ea5b
--     name: vless_51.68.131.174_0
-      server: 51.68.131.174
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
       port: 0
       udp: true
       type: vless
-      uuid: c522b3d9-91ed-492c-8146-097c9b7a4354
+      uuid: c6870394-d8f2-4a63-8a63-d30e883bf255
       flow: xtls-rprx-vision
       tls: true
-      servername: studio.globalcacher.uk
+      servername: www.sony.co.uk
       client-fingerprint: firefox
       reality-opts:
-        public-key: 10-YUPp0H9My88ycQMXB_Kd_D1Nz-LShX5VKwBbFZnE
-        short-id: e6200f472d737c0a
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
 -     name: vless_46.8.79.62_0
       server: 46.8.79.62
       port: 0
@@ -1709,6 +1813,32 @@ proxies:
       tls: true
       servername: tent.clubster.org.uk
       client-fingerprint: chrome
+      reality-opts:
+        public-key: NHwkB-GPCyHwfUUusAll9OxB9PHpK8LzGFjNvc1wSEM
+        short-id: 9141a2d41d3b968f
+-     name: vless_46.8.79.62_0
+      server: 46.8.79.62
+      port: 0
+      udp: true
+      type: vless
+      uuid: d433cd75-f7fd-4e95-b4c2-082c2649c324
+      flow: xtls-rprx-vision
+      tls: true
+      servername: tent.clubster.org.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: NHwkB-GPCyHwfUUusAll9OxB9PHpK8LzGFjNvc1wSEM
+        short-id: 9141a2d41d3b968f
+-     name: vless_46.8.79.62_0
+      server: 46.8.79.62
+      port: 0
+      udp: true
+      type: vless
+      uuid: d433cd75-f7fd-4e95-b4c2-082c2649c324
+      flow: xtls-rprx-vision
+      tls: true
+      servername: tent.clubster.org.uk
+      client-fingerprint: firefox
       reality-opts:
         public-key: NHwkB-GPCyHwfUUusAll9OxB9PHpK8LzGFjNvc1wSEM
         short-id: 9141a2d41d3b968f
@@ -1760,6 +1890,19 @@ proxies:
       network: ws
       ws-opts:
         path: "/latest?ed=2560"
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: e81fc956-5247-4074-83d8-f2f19ab911b6
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
 -     name: vless_196.240.5.28_0
       server: 196.240.5.28
       port: 0
@@ -1799,10 +1942,49 @@ proxies:
       xhttp-opts:
         path: /
         host: ""
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: ec3acb5f-38f3-4374-b91b-36f41b8a414a
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: ed3d4f55-d2e4-4563-a10b-953238a59168
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
+-     name: vless_89.127.211.136_0
+      server: 89.127.211.136
+      port: 0
+      udp: true
+      type: vless
+      uuid: f00e0908-3fec-4b1e-9e04-0698d8548253
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.sony.co.uk
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: pX5gBaqZ57BIArPg8zxl4_DWEZoAvegxdxEjHQFHfWM
+        short-id: dbafdfc81bc20552
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [hys_213.178.141.155_0, trojan_104.21.47.176_0, trojan_104.17.228.60_0, trojan_104.16.201.94_0, vless_104.17.121.71_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_45.131.210.125_0, vless_196.240.4.23_0, vless_196.240.4.23_0, vless_196.240.4.23_0, vless_196.240.6.128_0, vless_104.17.121.253_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_13.143.141.59_0, vless_66.33.22.232_0, vless_31.56.184.87_0, vless_104.18.36.24_0, vless_104.18.32.47_0, vless_45.142.30.12_0, vless_103.246.248.8_0, vless_8.6.112.0_0, vless_8.6.112.0_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_196.240.4.22_0, vless_196.240.4.22_0, vless_196.240.4.22_0, vless_104.17.121.37_0, vless_196.240.7.7_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_172.67.153.156_0, vless_172.67.153.156_0, vless_172.67.153.156_0, vless_45.131.209.130_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_116.206.95.179_0, vless_116.206.95.179_0, vless_116.206.95.179_0, vless_116.206.95.179_0, vless_116.206.95.179_0, vless_194.60.228.97_0, vless_87.248.149.50_0, vless_66.90.90.10_0, vless_104.18.32.47_0, vless_196.240.4.31_0, vless_172.67.195.196_0, vless_188.114.97.6_0, "vless_188.114.97.6:443?mode=stream-up&path=/3a6b3b038ea34622bd1e13ec5798ab03&security=tls&alpn=h2&encryption=none&insecure=0&host=s3.bamans.uk&fp=chrome&ech=cloudflare-ech.com+udp_0", vless_196.240.4.23_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.7.2_0, vless_196.240.7.2_0, vless_196.240.7.2_0, vless_196.240.7.2_0, vless_196.240.7.3_0, vless_196.240.7.3_0, vless_196.240.7.3_0, vless_196.240.7.3_0, vless_66.235.200.21_0, vless_66.235.200.40_0, vless_45.130.125.69_0, vless_45.130.125.69_0, vless_196.198.111.197_0, vless_196.198.111.197_0, vless_196.198.111.197_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.205_0, vless_196.198.111.205_0, vless_196.198.111.206_0, vless_196.198.111.206_0, vless_196.198.111.206_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.213_0, vless_196.198.111.213_0, vless_196.198.111.214_0, vless_196.198.111.220_0, vless_196.198.111.220_0, vless_196.198.111.220_0, vless_196.198.111.221_0, vless_196.198.111.221_0, vless_196.198.111.222_0, vless_196.198.111.222_0, vless_196.198.111.222_0, vless_196.198.111.222_0, vless_196.198.111.222_0, vless_196.198.111.229_0, vless_196.198.111.229_0, vless_196.198.111.229_0, vless_196.198.111.230_0, vless_196.198.111.230_0, vless_196.198.111.230_0, vless_196.198.111.234_0, vless_196.198.111.234_0, vless_196.198.111.234_0, vless_196.198.111.236_0, vless_196.198.111.237_0, vless_196.198.111.237_0, vless_196.198.111.237_0, vless_196.198.111.238_0, vless_196.198.111.238_0, vless_196.198.111.244_0, vless_196.198.111.244_0, vless_196.198.111.244_0, vless_196.198.111.244_0, vless_196.198.111.250_0, vless_196.198.111.250_0, vless_196.198.111.251_0, vless_196.198.111.251_0, vless_196.198.111.251_0, vless_196.198.111.251_0, vless_196.198.111.251_0, vless_196.240.7.7_0, vless_104.17.227.60_0, vless_31.185.105.127_0, vless_51.68.131.174_0, vless_46.8.79.62_0, vless_89.40.70.124_0, vless_89.40.70.124_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_196.240.5.28_0, vless_196.240.5.28_0, vless_196.240.5.28_0]
+      proxies: [trojan_104.21.47.176_0, trojan_104.17.228.60_0, trojan_104.16.201.94_0, vless_89.127.211.136_0, vless_89.127.211.136_0, vless_104.17.121.71_0, vless_104.18.32.47_0, vless_66.90.90.10_0, vless_66.90.90.10_0, vless_66.90.90.10_0, vless_66.90.90.10_0, vless_66.90.90.10_0, vless_104.18.32.47_0, vless_45.131.210.125_0, vless_196.240.4.23_0, vless_89.127.211.136_0, vless_104.17.121.253_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_66.33.22.232_0, vless_31.56.184.87_0, vless_104.18.36.24_0, vless_104.18.32.47_0, vless_66.90.90.11_0, vless_66.90.90.11_0, vless_45.142.30.12_0, vless_103.246.248.8_0, vless_8.6.112.0_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_178.159.10.78_0, vless_89.127.211.136_0, vless_89.127.211.136_0, vless_89.127.211.136_0, vless_196.240.4.22_0, vless_196.240.4.22_0, vless_196.240.4.22_0, vless_104.17.121.37_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_104.21.3.219_0, vless_172.67.153.156_0, vless_172.67.153.156_0, vless_172.67.153.156_0, vless_45.131.209.130_0, vless_87.239.110.144_0, vless_89.127.211.136_0, vless_104.18.32.47_0, vless_104.18.32.47_0, vless_116.206.95.179_0, vless_116.206.95.179_0, vless_116.206.95.179_0, vless_194.60.228.97_0, vless_196.240.4.28_0, vless_89.127.211.136_0, vless_89.127.211.136_0, vless_104.18.32.47_0, vless_196.240.4.31_0, vless_172.67.195.196_0, vless_188.114.97.6_0, "vless_188.114.97.6:443?mode=stream-up&path=/3a6b3b038ea34622bd1e13ec5798ab03&security=tls&alpn=h2&encryption=none&insecure=0&host=s3.bamans.uk&fp=chrome&ech=cloudflare-ech.com+udp_0", vless_89.127.211.136_0, vless_196.240.4.23_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.5.25_0, vless_196.240.7.2_0, vless_196.240.7.2_0, vless_196.240.7.2_0, vless_196.240.7.2_0, vless_196.240.7.3_0, vless_196.240.7.3_0, vless_196.240.7.3_0, vless_196.240.7.3_0, vless_89.127.211.136_0, vless_89.127.211.136_0, vless_66.235.200.21_0, vless_66.235.200.40_0, vless_45.130.125.69_0, vless_45.130.125.69_0, vless_196.198.111.197_0, vless_196.198.111.197_0, vless_196.198.111.197_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.198_0, vless_196.198.111.205_0, vless_196.198.111.205_0, vless_196.198.111.206_0, vless_196.198.111.206_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.212_0, vless_196.198.111.213_0, vless_196.198.111.213_0, vless_196.198.111.214_0, vless_196.198.111.220_0, vless_196.198.111.220_0, vless_196.198.111.221_0, vless_196.198.111.221_0, vless_196.198.111.222_0, vless_196.198.111.222_0, vless_196.198.111.222_0, vless_196.198.111.222_0, vless_196.198.111.222_0, vless_196.198.111.229_0, vless_196.198.111.229_0, vless_196.198.111.229_0, vless_196.198.111.229_0, vless_196.198.111.230_0, vless_196.198.111.230_0, vless_196.198.111.234_0, vless_196.198.111.234_0, vless_196.198.111.234_0, vless_196.198.111.236_0, vless_196.198.111.237_0, vless_196.198.111.237_0, vless_196.198.111.237_0, vless_196.198.111.238_0, vless_196.198.111.238_0, vless_196.198.111.244_0, vless_196.198.111.244_0, vless_196.198.111.244_0, vless_196.198.111.244_0, vless_196.198.111.250_0, vless_196.198.111.250_0, vless_196.198.111.251_0, vless_196.198.111.251_0, vless_196.198.111.251_0, vless_196.198.111.251_0, vless_196.198.111.251_0, vless_89.127.211.136_0, vless_66.90.91.162_0, vless_104.17.227.60_0, vless_89.127.211.136_0, vless_89.127.211.136_0, vless_46.8.79.62_0, vless_46.8.79.62_0, vless_46.8.79.62_0, vless_89.40.70.124_0, vless_89.40.70.124_0, vless_188.114.98.0_0, vless_188.114.98.0_0, vless_89.127.211.136_0, vless_196.240.5.28_0, vless_196.240.5.28_0, vless_196.240.5.28_0, vless_89.127.211.136_0, vless_89.127.211.136_0, vless_89.127.211.136_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

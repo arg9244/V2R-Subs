@@ -53,12 +53,12 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_31.57.106.241_0",
+      "tag": "vless_31.58.46.81_0",
       "protocol": "vless",
       "settings": {
-        "address": "31.57.106.241",
+        "address": "31.58.46.81",
         "port": 0,
-        "id": "a4801105-c0c7-4cab-87c6-f257ff2afc09",
+        "id": "61256f14-a0a7-5bbe-864d-af285fb94799",
         "tls": "tls",
         "flow": "xtls-rprx-vision",
         "encryption": "none"
@@ -66,89 +66,11 @@
       "streamSettings": {
         "security": "reality",
         "tlsSettings": {
-          "serverName": "www.lmt.lv",
+          "serverName": "lsm.lv",
           "allowInsecure": false,
           "reality": {
-            "publicKey": "4SJB--DChFNhmOUz0-BZK2dS3GhZ1yZwMVIhmpobB0o",
-            "shortId": "44f7c5615039ae1b"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_31.57.106.241_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "31.57.106.241",
-        "port": 0,
-        "id": "a4801105-c0c7-4cab-87c6-f257ff2afc09",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "www.lmt.lv",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "4SJB--DChFNhmOUz0-BZK2dS3GhZ1yZwMVIhmpobB0o",
-            "shortId": "44f7c5615039ae1b"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_31.57.106.241_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "31.57.106.241",
-        "port": 0,
-        "id": "a4801105-c0c7-4cab-87c6-f257ff2afc09",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.lmt.lv",
-          "allowInsecure": false
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_31.76.83.1_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "31.76.83.1",
-        "port": 0,
-        "id": "caedb3a1-6395-40b9-a9a8-4b9694eb224a",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "www.rimi.lv",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "0ucabP76F6UHGAAoi73bxlt6ugwqoRDoLAW5n39pezU"
+            "publicKey": "xs_cgkZ8npeVh9BcygN5ubWVbJreqg5kq0qftxNXcn0",
+            "shortId": "2213b3d6"
           }
         },
         "network": "tcp"
@@ -200,10 +122,7 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_31.57.106.241_0",
-          "vless_31.57.106.241_0",
-          "vless_31.57.106.241_0",
-          "vless_31.76.83.1_0"
+          "vless_31.58.46.81_0"
         ],
         "strategy": {
           "type": "leastPing",

@@ -13,6 +13,54 @@
   ],
   "outbounds": [
     {
+      "tag": "vless_84.235.244.108_0",
+      "server": "84.235.244.108",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
+      "tag": "vless_84.235.244.108_0",
+      "server": "84.235.244.108",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
+      "tag": "vless_support.zoom.us_0",
+      "server": "support.zoom.us",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
       "tag": "vless_104.21.12.150_0",
       "server": "104.21.12.150",
       "server_port": 0,
@@ -57,11 +105,30 @@
       }
     },
     {
+      "tag": "vless_45.93.168.85_0",
+      "server": "45.93.168.85",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "d2cbc2e1-541e-4c10-bb41-16e86189dfb8",
+      "tls": {
+        "enabled": true,
+        "server_name": "nl.dapperdrake.us",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
+        "vless_84.235.244.108_0",
+        "vless_84.235.244.108_0",
+        "vless_support.zoom.us_0",
         "vless_104.21.12.150_0",
-        "vless_104.21.12.150_0"
+        "vless_104.21.12.150_0",
+        "vless_45.93.168.85_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",

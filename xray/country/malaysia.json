@@ -53,33 +53,6 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_189.74.117.39_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "189.74.117.39",
-        "port": 0,
-        "id": "00b71923-b5a2-491f-a101-a5f36e88338e",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "apiv2.navorel.my",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-            "shortId": "a8"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "tag": "vless_104.21.79.221_0",
       "protocol": "vless",
       "settings": {
@@ -105,33 +78,6 @@
         "wsSettings": {
           "path": "/"
         }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_189.74.117.40_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "189.74.117.40",
-        "port": 0,
-        "id": "385c9c11-444a-4c71-bc6e-a0de545732a7",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "apiv2.navorel.my",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-            "shortId": "a8"
-          }
-        },
-        "network": "tcp"
       },
       "mux": {
         "enabled": true,
@@ -194,33 +140,6 @@
         "wsSettings": {
           "path": "/api/v2/63e9687fa53e441c/stream"
         }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_189.74.117.40_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "189.74.117.40",
-        "port": 0,
-        "id": "b2c550b1-fef0-4d8f-875b-3626815fb1f5",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "apiv2.navorel.my",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-            "shortId": "a8"
-          }
-        },
-        "network": "tcp"
       },
       "mux": {
         "enabled": true,
@@ -315,12 +234,9 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_189.74.117.39_0",
           "vless_104.21.79.221_0",
-          "vless_189.74.117.40_0",
           "vless_104.16.181.38_0",
           "vless_188.114.97.6_0",
-          "vless_189.74.117.40_0",
           "vless_45.88.176.223_0",
           "vless_45.88.176.223_0"
         ],

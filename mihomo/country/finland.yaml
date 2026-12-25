@@ -43,32 +43,6 @@ proxies:
       reality-opts:
         public-key: uHgXn92PmJ1ilszzwK2LHKvoC5dwhqYVhfKT_JW7JHM
         short-id: 40a5eaec20abf1
--     name: vless_193.160.208.79_0
-      server: 193.160.208.79
-      port: 0
-      udp: true
-      type: vless
-      uuid: 7b9f3f2c-21d7-4010-b219-e1faebc2aa67
-      flow: xtls-rprx-vision
-      tls: true
-      servername: kookas.fi
-      client-fingerprint: firefox
-      reality-opts:
-        public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-        short-id: 43dcff53849b81e6
--     name: vless_200.165.226.254_0
-      server: 200.165.226.254
-      port: 0
-      udp: true
-      type: vless
-      uuid: 8f017030-79f8-4b7c-9762-02bc0aad07df
-      flow: xtls-rprx-vision
-      tls: true
-      servername: kookas.fi
-      client-fingerprint: firefox
-      reality-opts:
-        public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-        short-id: 43dcff53849b81e6
 -     name: vless_45.91.8.183_0
       server: 45.91.8.183
       port: 0
@@ -98,7 +72,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [trojan_151.101.3.10_0, vless_45.91.8.183_0, vless_104.238.29.241_0, vless_193.160.208.79_0, vless_200.165.226.254_0, vless_45.91.8.183_0, vless_96.44.178.67_0]
+      proxies: [trojan_151.101.3.10_0, vless_45.91.8.183_0, vless_104.238.29.241_0, vless_45.91.8.183_0, vless_96.44.178.67_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

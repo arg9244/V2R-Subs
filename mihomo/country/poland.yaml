@@ -10,25 +10,25 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
--     name: vless_2.27.244.129_0
-      server: 2.27.244.129
+-     name: vless_82.158.203.24_0
+      server: 82.158.203.24
       port: 0
       udp: true
       type: vless
-      uuid: 87d52d1d-8d0c-431b-9f48-822752d0c5a5
+      uuid: 354b0a7a-a517-459f-bd7a-d02b90170b1b
       tls: true
-      servername: www.allegro.pl
+      servername: www.pg.edu.pl
+      client-fingerprint: qq
       reality-opts:
-        public-key: mEnlQ80lAf1HAjMu-zPghicvVgRFLHsDMZTA6izEPVI
-        short-id: 0eb1ded4765e4bf4
-      network: xhttp
-      xhttp-opts:
-        path: /
-        host: ""
+        public-key: O8rTaYtbV_a-uelPE7PLe50ABPGHrVbfxgH2UhA8TDQ
+        short-id: 0f6a4283c3fd3cb0
+      network: grpc
+      grpc-opts:
+        grpc-service-name: ad3eb6ee1529561d
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_2.27.244.129_0]
+      proxies: [vless_82.158.203.24_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50
