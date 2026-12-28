@@ -59,6 +59,50 @@
         "address": "84.235.244.108",
         "port": 0,
         "id": "39947382-3212-41c9-bc3a-589574ac8b23",
+        "tls": "none",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "none",
+        "network": "ws",
+        "wsSettings": {
+          "path": "/"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_84.235.244.108_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "84.235.244.108",
+        "port": 0,
+        "id": "39947382-3212-41c9-bc3a-589574ac8b23",
+        "tls": "none",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "none",
+        "network": "ws",
+        "wsSettings": {
+          "path": "/"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_84.235.244.108_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "84.235.244.108",
+        "port": 0,
+        "id": "39947382-3212-41c9-bc3a-589574ac8b23",
         "tls": "none"
       },
       "streamSettings": {
@@ -95,16 +139,47 @@
       }
     },
     {
-      "tag": "vless_support.zoom.us_0",
+      "tag": "vless_news.zoom.us_0",
       "protocol": "vless",
       "settings": {
-        "address": "support.zoom.us",
+        "address": "news.zoom.us",
         "port": 0,
-        "id": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
-        "tls": "none"
+        "id": "76fbf097-5e11-4d39-9cb5-838960308c98",
+        "tls": "tls",
+        "encryption": "none"
       },
       "streamSettings": {
-        "security": "none",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "specialforces.asia",
+          "allowInsecure": false
+        },
+        "network": "ws",
+        "wsSettings": {
+          "path": "/"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_news.zoom.us_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "news.zoom.us",
+        "port": 0,
+        "id": "76fbf097-5e11-4d39-9cb5-838960308c98",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "specialforces.asia",
+          "allowInsecure": false
+        },
         "network": "ws",
         "wsSettings": {
           "path": "/"
@@ -168,28 +243,6 @@
       }
     },
     {
-      "tag": "vless_45.93.168.85_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "45.93.168.85",
-        "port": 0,
-        "id": "d2cbc2e1-541e-4c10-bb41-16e86189dfb8",
-        "tls": "tls"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "nl.dapperdrake.us",
-          "allowInsecure": false
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -233,10 +286,12 @@
         "selector": [
           "vless_84.235.244.108_0",
           "vless_84.235.244.108_0",
-          "vless_support.zoom.us_0",
+          "vless_84.235.244.108_0",
+          "vless_84.235.244.108_0",
+          "vless_news.zoom.us_0",
+          "vless_news.zoom.us_0",
           "vless_104.21.12.150_0",
-          "vless_104.21.12.150_0",
-          "vless_45.93.168.85_0"
+          "vless_104.21.12.150_0"
         ],
         "strategy": {
           "type": "leastPing",

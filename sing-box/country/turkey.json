@@ -51,52 +51,6 @@
       }
     },
     {
-      "tag": "vless_216.24.57.1_0",
-      "server": "216.24.57.1",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "9c654da5-6cbf-4bbb-ae53-2a17b3452570",
-      "tls": {
-        "enabled": true,
-        "server_name": "us-cdn.nexavps.com.tr",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "http",
-        "method": "POST",
-        "path": "/usx-7q4n8w",
-        "headers": {
-          "Host": "us-cdn.nexavps.com.tr"
-        }
-      }
-    },
-    {
-      "tag": "vless_render.com_0",
-      "server": "render.com",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "9c654da5-6cbf-4bbb-ae53-2a17b3452570",
-      "tls": {
-        "enabled": true,
-        "server_name": "us-cdn.nexavps.com.tr",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "http",
-        "method": "POST",
-        "path": "/usx-7q4n8w",
-        "headers": {
-          "Host": "us-cdn.nexavps.com.tr"
-        }
-      }
-    },
-    {
       "tag": "vless_104.18.32.47_0",
       "server": "104.18.32.47",
       "server_port": 0,
@@ -185,6 +139,36 @@
       }
     },
     {
+      "tag": "vless_188.114.98.0:443?encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&security=tls&type=xhttp&host=usir.vgs.net.tr&path=/requestdatasources&mode=auto&sni=usir.vgs.net.tr&alpn=h2,http/1.1&fp=unsafe&cs=TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:ECDHE-ECDSA-AES128-GCM-SHA256_0",
+      "server": "188.114.98.0:443?encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&security=tls&type=xhttp&host=usir.vgs.net.tr&path=/requestdatasources&mode=auto&sni=usir.vgs.net.tr&alpn=h2,http/1.1&fp=unsafe&cs=TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:ECDHE-ECDSA-AES128-GCM-SHA256",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7",
+      "tls": {
+        "enabled": true,
+        "server_name": "usir.vgs.net.tr",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2",
+            "http/1.1"
+          ]
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "unsafe"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/requestdatasources",
+        "headers": {
+          "Host": "usir.vgs.net.tr"
+        }
+      }
+    },
+    {
       "tag": "vless_104.21.20.192_0",
       "server": "104.21.20.192",
       "server_port": 0,
@@ -200,39 +184,17 @@
       }
     },
     {
-      "tag": "vless_23.228.221.51_0",
-      "server": "23.228.221.51",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "cd7e449a-8613-4c99-b404-833c09c1e19c",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.coffee-shop.com.tr"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdn-m8x2"
-      },
-      "multiplex": {
-        "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
-      }
-    },
-    {
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
         "vless_162.159.136.234_0",
         "vless_194.76.18.253_0",
-        "vless_216.24.57.1_0",
-        "vless_render.com_0",
         "vless_104.18.32.47_0",
         "vless_45.130.125.76_0",
         "vless_45.130.125.76_0",
         "vless_45.130.125.76_0",
-        "vless_104.21.20.192_0",
-        "vless_23.228.221.51_0"
+        "vless_188.114.98.0:443?encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&security=tls&type=xhttp&host=usir.vgs.net.tr&path=/requestdatasources&mode=auto&sni=usir.vgs.net.tr&alpn=h2,http/1.1&fp=unsafe&cs=TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:ECDHE-ECDSA-AES128-GCM-SHA256_0",
+        "vless_104.21.20.192_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",

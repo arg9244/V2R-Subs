@@ -10,105 +10,6 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
--     name: trojan_time.is_0
-      server: time.is
-      port: 0
-      udp: true
-      type: trojan
-      password: vip
-      tls: true
-      servername: heihu880.pages.dev
--     name: vless_166.0.132.251_0
-      server: 166.0.132.251
-      port: 0
-      udp: true
-      type: vless
-      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn.external.exit60.eclipsecore.is
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
-        short-id: 4d5f27a11c2c1247
--     name: vless_166.0.132.251_0
-      server: 166.0.132.251
-      port: 0
-      udp: true
-      type: vless
-      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn.external.exit60.eclipsecore.is
-      client-fingerprint: ios
-      reality-opts:
-        public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
-        short-id: 4d5f27a11c2c1247
--     name: vless_166.0.132.251_0
-      server: 166.0.132.251
-      port: 0
-      udp: true
-      type: vless
-      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn.external.exit60.eclipsecore.is
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
-        short-id: 4d5f27a11c2c1247
--     name: vless_166.0.132.251_0
-      server: 166.0.132.251
-      port: 0
-      udp: true
-      type: vless
-      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn.external.exit60.eclipsecore.is
-      client-fingerprint: ios
-      reality-opts:
-        public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
-        short-id: 4d5f27a11c2c1247
--     name: vless_166.0.132.251_0
-      server: 166.0.132.251
-      port: 0
-      udp: true
-      type: vless
-      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn.external.exit60.eclipsecore.is
-      client-fingerprint: ios
-      reality-opts:
-        public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
-        short-id: 4d5f27a11c2c1247
--     name: vless_166.0.132.251_0
-      server: 166.0.132.251
-      port: 0
-      udp: true
-      type: vless
-      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn.external.exit60.eclipsecore.is
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
-        short-id: 4d5f27a11c2c1247
--     name: vless_166.0.132.251_0
-      server: 166.0.132.251
-      port: 0
-      udp: true
-      type: vless
-      uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-      flow: xtls-rprx-vision
-      tls: true
-      servername: cdn.external.exit60.eclipsecore.is
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0
-        short-id: 4d5f27a11c2c1247
 -     name: vless_171.22.18.65_0
       server: 171.22.18.65
       port: 0
@@ -126,19 +27,21 @@ proxies:
       port: 0
       udp: true
       type: vless
-      uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+      uuid: c258003f-4002-4e18-9741-152d71920ab7
       tls: true
-      servername: xx.jimobenpao.com
+      servername: rnus1.466688.xyz
+      alpn: [h2, http/1.1, h3]
       client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /
+      network: xhttp
+      xhttp-opts:
+        path: "/secure-xhttp?https://t.me/QiangLieTuiJian"
+        host: rnus1.466688.xyz
 -     name: vless_time.is_0
       server: time.is
       port: 0
       udp: true
       type: vless
-      uuid: 831e9803-ff89-4a97-8eb4-9dca8b534c02
+      uuid: f82fbe18-5fc7-4296-a621-a0ac75a4555e
       tls: true
       servername: rnus1.466688.xyz
       alpn: [h2, http/1.1, h3]
@@ -150,7 +53,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [trojan_time.is_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_166.0.132.251_0, vless_171.22.18.65_0, vless_time.is_0, vless_time.is_0]
+      proxies: [vless_171.22.18.65_0, vless_time.is_0, vless_time.is_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

@@ -105,52 +105,6 @@
       }
     },
     {
-      "tag": "vless_216.24.57.1_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "216.24.57.1",
-        "port": 0,
-        "id": "9c654da5-6cbf-4bbb-ae53-2a17b3452570",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "us-cdn.nexavps.com.tr",
-          "allowInsecure": false
-        },
-        "network": "xhttp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_render.com_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "render.com",
-        "port": 0,
-        "id": "9c654da5-6cbf-4bbb-ae53-2a17b3452570",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "us-cdn.nexavps.com.tr",
-          "allowInsecure": false
-        },
-        "network": "xhttp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "tag": "vless_104.18.32.47_0",
       "protocol": "vless",
       "settings": {
@@ -254,6 +208,35 @@
       }
     },
     {
+      "tag": "vless_188.114.98.0:443?encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&security=tls&type=xhttp&host=usir.vgs.net.tr&path=/requestdatasources&mode=auto&sni=usir.vgs.net.tr&alpn=h2,http/1.1&fp=unsafe&cs=TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:ECDHE-ECDSA-AES128-GCM-SHA256_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "188.114.98.0:443?encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&security=tls&type=xhttp&host=usir.vgs.net.tr&path=/requestdatasources&mode=auto&sni=usir.vgs.net.tr&alpn=h2,http/1.1&fp=unsafe&cs=TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:ECDHE-ECDSA-AES128-GCM-SHA256",
+        "port": 0,
+        "id": "b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7",
+        "tls": "tls",
+        "encryption": "mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "usir.vgs.net.tr",
+          "alpn": {
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "allowInsecure": false
+        },
+        "network": "xhttp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "vless_104.21.20.192_0",
       "protocol": "vless",
       "settings": {
@@ -272,32 +255,6 @@
         "network": "grpc",
         "grpcSettings": {
           "serviceName": "xzy"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_23.228.221.51_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "23.228.221.51",
-        "port": 0,
-        "id": "cd7e449a-8613-4c99-b404-833c09c1e19c",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cdn.coffee-shop.com.tr",
-          "allowInsecure": false
-        },
-        "network": "ws",
-        "wsSettings": {
-          "path": "/cdn-m8x2"
         }
       },
       "mux": {
@@ -349,14 +306,12 @@
         "selector": [
           "vless_162.159.136.234_0",
           "vless_194.76.18.253_0",
-          "vless_216.24.57.1_0",
-          "vless_render.com_0",
           "vless_104.18.32.47_0",
           "vless_45.130.125.76_0",
           "vless_45.130.125.76_0",
           "vless_45.130.125.76_0",
-          "vless_104.21.20.192_0",
-          "vless_23.228.221.51_0"
+          "vless_188.114.98.0:443?encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&security=tls&type=xhttp&host=usir.vgs.net.tr&path=/requestdatasources&mode=auto&sni=usir.vgs.net.tr&alpn=h2,http/1.1&fp=unsafe&cs=TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:ECDHE-ECDSA-AES128-GCM-SHA256_0",
+          "vless_104.21.20.192_0"
         ],
         "strategy": {
           "type": "leastPing",

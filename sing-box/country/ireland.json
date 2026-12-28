@@ -50,6 +50,27 @@
         },
         "utls": {
           "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "vless_204.152.198.135_0",
+      "server": "204.152.198.135",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "d62f1228-251a-4fa9-a739-093244083cab",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.sony.ie",
+        "reality": {
+          "enabled": true,
+          "public_key": "W_VahGtN28jS59zNCnex-Bfpz2eNVY5VveQwkHoUZgQ",
+          "short_id": "acb05d85369b"
+        },
+        "utls": {
+          "enabled": true,
           "fingerprint": "firefox"
         }
       }
@@ -58,6 +79,7 @@
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
+        "vless_204.152.198.135_0",
         "vless_204.152.198.135_0",
         "vless_204.152.198.135_0"
       ],

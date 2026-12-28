@@ -303,6 +303,34 @@
       }
     },
     {
+      "tag": "vless_155.94.135.176_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "155.94.135.176",
+        "port": 0,
+        "id": "08c66d85-3958-48f7-9292-b09585e21774",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.blokker.nl",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4",
+            "shortId": "99b8d353e73e0b27"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "vless_107.161.175.107_0",
       "protocol": "vless",
       "settings": {
@@ -430,6 +458,7 @@
       {
         "tag": "leastPing",
         "selector": [
+          "vless_155.94.135.176_0",
           "vless_155.94.135.176_0",
           "vless_155.94.135.176_0",
           "vless_155.94.135.176_0",

@@ -34,32 +34,6 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: 👨🚀Free👨🚀
--     name: vless_216.24.57.1_0
-      server: 216.24.57.1
-      port: 0
-      udp: true
-      type: vless
-      uuid: 9c654da5-6cbf-4bbb-ae53-2a17b3452570
-      tls: true
-      servername: us-cdn.nexavps.com.tr
-      client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: /usx-7q4n8w
-        host: us-cdn.nexavps.com.tr
--     name: vless_render.com_0
-      server: render.com
-      port: 0
-      udp: true
-      type: vless
-      uuid: 9c654da5-6cbf-4bbb-ae53-2a17b3452570
-      tls: true
-      servername: us-cdn.nexavps.com.tr
-      client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: /usx-7q4n8w
-        host: us-cdn.nexavps.com.tr
 -     name: vless_104.18.32.47_0
       server: 104.18.32.47
       port: 0
@@ -108,6 +82,20 @@ proxies:
       network: ws
       ws-opts:
         path: /
+-     name: "vless_188.114.98.0:443?encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&security=tls&type=xhttp&host=usir.vgs.net.tr&path=/requestdatasources&mode=auto&sni=usir.vgs.net.tr&alpn=h2,http/1.1&fp=unsafe&cs=TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:ECDHE-ECDSA-AES128-GCM-SHA256_0"
+      server: "188.114.98.0:443?encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&security=tls&type=xhttp&host=usir.vgs.net.tr&path=/requestdatasources&mode=auto&sni=usir.vgs.net.tr&alpn=h2,http/1.1&fp=unsafe&cs=TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:ECDHE-ECDSA-AES128-GCM-SHA256"
+      port: 0
+      udp: true
+      type: vless
+      uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
+      tls: true
+      servername: usir.vgs.net.tr
+      alpn: [h2, http/1.1]
+      client-fingerprint: unsafe
+      network: xhttp
+      xhttp-opts:
+        path: /requestdatasources
+        host: usir.vgs.net.tr
 -     name: vless_104.21.20.192_0
       server: 104.21.20.192
       port: 0
@@ -119,21 +107,10 @@ proxies:
       network: grpc
       grpc-opts:
         grpc-service-name: xzy
--     name: vless_23.228.221.51_0
-      server: 23.228.221.51
-      port: 0
-      udp: true
-      type: vless
-      uuid: cd7e449a-8613-4c99-b404-833c09c1e19c
-      tls: true
-      servername: cdn.coffee-shop.com.tr
-      network: ws
-      ws-opts:
-        path: /cdn-m8x2
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_162.159.136.234_0, vless_194.76.18.253_0, vless_216.24.57.1_0, vless_render.com_0, vless_104.18.32.47_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_104.21.20.192_0, vless_23.228.221.51_0]
+      proxies: [vless_162.159.136.234_0, vless_194.76.18.253_0, vless_104.18.32.47_0, vless_45.130.125.76_0, vless_45.130.125.76_0, vless_45.130.125.76_0, "vless_188.114.98.0:443?encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc&security=tls&type=xhttp&host=usir.vgs.net.tr&path=/requestdatasources&mode=auto&sni=usir.vgs.net.tr&alpn=h2,http/1.1&fp=unsafe&cs=TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:ECDHE-ECDSA-AES128-GCM-SHA256_0", vless_104.21.20.192_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

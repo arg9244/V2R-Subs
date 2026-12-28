@@ -70,6 +70,19 @@ proxies:
       servername: static.108.112.28.2.clients.your-server.de
       alpn: [h2, http/1.1]
       client-fingerprint: chrome
+-     name: vless_81.90.24.240_0
+      server: 81.90.24.240
+      port: 0
+      udp: true
+      type: vless
+      uuid: 1070a7a0-7437-4965-9052-db8796a749b6
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.ardmediathek.de
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: vZWyJswGtaQqW8onqNvuygSCeo03a_TgffqtHNbIVgY
+        short-id: d88a1600f440e142
 -     name: vless_162.159.152.4_0
       server: 162.159.152.4
       port: 0
@@ -307,19 +320,6 @@ proxies:
       network: ws
       ws-opts:
         path: "/?ed=2560"
--     name: vless_162.159.152.53_0
-      server: 162.159.152.53
-      port: 0
-      udp: true
-      type: vless
-      uuid: 29187857-4a1f-4d1e-88eb-0016771e0dbb
-      tls: true
-      servername: vless.hubp.de
-      alpn: [h3]
-      client-fingerprint: random
-      network: ws
-      ws-opts:
-        path: /
 -     name: vless_198.41.208.23_0
       server: 198.41.208.23
       port: 0
@@ -407,22 +407,58 @@ proxies:
       servername: static.108.112.28.2.clients.your-server.de
       alpn: [h2, http/1.1]
       client-fingerprint: chrome
--     name: vless_194.146.223.27_0
-      server: 194.146.223.27
+-     name: vless_201.8.87.57_0
+      server: 201.8.87.57
       port: 0
       udp: true
       type: vless
-      uuid: 40af2e3c-2db0-45fe-9612-f05a76b1cafd
+      uuid: 4afb90bf-2c5a-4268-8860-84b4b071655d
+      flow: xtls-rprx-vision
       tls: true
-      servername: www.hornbach.de
+      servername: www.ardmediathek.de
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: 4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg
+        short-id: df130cd835587313
+-     name: vless_201.8.87.57_0
+      server: 201.8.87.57
+      port: 0
+      udp: true
+      type: vless
+      uuid: 4afb90bf-2c5a-4268-8860-84b4b071655d
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.ardmediathek.de
       client-fingerprint: firefox
       reality-opts:
-        public-key: fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs
-        short-id: 916f4eab
-      network: xhttp
-      xhttp-opts:
-        path: /x7k2m9qa
-        host: ""
+        public-key: 4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg
+        short-id: df130cd835587313
+-     name: vless_45.66.160.9_0
+      server: 45.66.160.9
+      port: 0
+      udp: true
+      type: vless
+      uuid: 4afb90bf-2c5a-4268-8860-84b4b071655d
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.ardmediathek.de
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: 4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg
+        short-id: df130cd835587313
+-     name: vless_45.66.160.9_0
+      server: 45.66.160.9
+      port: 0
+      udp: true
+      type: vless
+      uuid: 4afb90bf-2c5a-4268-8860-84b4b071655d
+      flow: xtls-rprx-vision
+      tls: true
+      servername: www.ardmediathek.de
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: 4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg
+        short-id: df130cd835587313
 -     name: vless_151.101.134.133_0
       server: 151.101.134.133
       port: 0
@@ -505,17 +541,6 @@ proxies:
       xhttp-opts:
         path: /syncxer
         host: ""
--     name: vless_static.194.214.104.178.clients.your-server.de_0
-      server: static.194.214.104.178.clients.your-server.de
-      port: 0
-      udp: true
-      type: vless
-      uuid: 73b6b7ac-e4e7-4020-9361-6b0dd108ce1b
-      flow: xtls-rprx-vision
-      tls: true
-      servername: static.214.145.90.157.clients.your-server.de
-      alpn: [h2, http/1.1]
-      client-fingerprint: chrome
 -     name: vless_172.64.33.212_0
       server: 172.64.33.212
       port: 0
@@ -542,16 +567,26 @@ proxies:
       network: ws
       ws-opts:
         path: "/Telegram,VPNCUSTOMIZE?ed=8080"
--     name: vless_91.98.108.104_0
-      server: 91.98.108.104
+-     name: vless_167.233.183.188_0
+      server: 167.233.183.188
       port: 0
       udp: true
       type: vless
-      uuid: 7d7543f0-e86c-4868-9488-6c202bf14c39
-      flow: xtls-rprx-vision
+      uuid: 7e47a7aa-178a-4d53-93ae-180045d9168e
       tls: true
-      servername: static.153.244.31.2.clients.your-server.de
-      client-fingerprint: firefox
+      servername: static.108.112.28.2.clients.your-server.de
+      alpn: [h2, http/1.1]
+      client-fingerprint: chrome
+-     name: vless_167.233.183.188_0
+      server: 167.233.183.188
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7e47a7aa-178a-4d53-93ae-180045d9168e
+      tls: true
+      servername: static.108.112.28.2.clients.your-server.de
+      alpn: [h2, http/1.1]
+      client-fingerprint: chrome
 -     name: vless_65.109.187.2_0
       server: 65.109.187.2
       port: 0
@@ -572,6 +607,16 @@ proxies:
       tls: true
       servername: cd6-46b8-b-fi-d.pclients.de
       client-fingerprint: firefox
+-     name: vless_65.109.197.143_0
+      server: 65.109.197.143
+      port: 0
+      udp: true
+      type: vless
+      uuid: 894bfb03-ccd6-46b8-bc62-42a081b3e539
+      flow: xtls-rprx-vision
+      tls: true
+      servername: cd6-46b8-b-fi-d.pclients.de
+      client-fingerprint: firefox
 -     name: vless_91.107.252.231_0
       server: 91.107.252.231
       port: 0
@@ -581,7 +626,6 @@ proxies:
       flow: xtls-rprx-vision
       tls: true
       servername: cd6-46b8-b-de-d.pclients.de
-      alpn: [h2, http/1.1]
       client-fingerprint: chrome
 -     name: vless_91.107.252.231_0
       server: 91.107.252.231
@@ -613,6 +657,7 @@ proxies:
       uuid: 894bfb03-ccd6-46b8-bc62-42a081b3e539
       flow: xtls-rprx-vision
       tls: true
+      skip-cert-verify: true
       servername: cd6-46b8-b-de-d.pclients.de
       alpn: [h2, http/1.1]
       client-fingerprint: chrome
@@ -677,6 +722,22 @@ proxies:
       network: ws
       ws-opts:
         path: "/Telegram,VPNCUSTOMIZE?ed=8080"
+-     name: vless_84.21.173.232_0
+      server: 84.21.173.232
+      port: 0
+      udp: true
+      type: vless
+      uuid: bb544be2-276d-4b82-8a2a-a07dd811d8e6
+      tls: true
+      servername: gta6ingermany.de
+      client-fingerprint: qq
+      reality-opts:
+        public-key: 3YzELgi9XAGG54zk-jv5fl0bpR-yebwOQocY9tfXTGs
+        short-id: a39049222883d113
+      network: xhttp
+      xhttp-opts:
+        path: /851da100d6eb/76d311ed
+        host: gta6ingermany.de
 -     name: "vless_154.218.15.1:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0"
       server: "154.218.15.1:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org"
       port: 0
@@ -785,38 +846,10 @@ proxies:
       network: ws
       ws-opts:
         path: "/snippets/ip=tp50000.kr.proxyip.fgfw.eu.org:50000"
--     name: vless_213.189.8.113_0
-      server: 213.189.8.113
-      port: 0
-      udp: true
-      type: vless
-      uuid: e601730d-7585-4fce-a455-820d4346499b
-      flow: xtls-rprx-vision
-      tls: true
-      servername: www.fraunhofer.de
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: ha6eLmVDwa-u2WFfNhBuElTlPnZKptuYPOJW-wqzijg
-        short-id: 49fb1ae53be106cf
--     name: vless_185.151.241.227_0
-      server: 185.151.241.227
-      port: 0
-      udp: true
-      type: vless
-      uuid: ea3c32ff-8f23-4cde-b6ff-beed320fba82
-      tls: true
-      servername: studio.lindenmark-studio.de
-      client-fingerprint: chrome
-      reality-opts:
-        public-key: khJAhRisz0WPCosPf6GQBF8zqDG1bsBk9_QVdiZXREQ
-        short-id: 60cfa5be
-      network: grpc
-      grpc-opts:
-        grpc-service-name: cas-gb
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [trojan_104.21.69.44_0, trojan_104.26.8.202_0, trojan_69.84.182.108_0, trojan_69.84.182.18_0, trojan_173.245.59.100_0, vless_167.233.183.188_0, vless_167.233.183.188_0, vless_162.159.152.4_0, vless_164.38.155.61_0, vless_166.62.104.61_0, vless_185.148.106.61_0, vless_192.169.223.61_0, vless_198.202.211.61_0, vless_94.247.142.61_0, vless_79.137.207.130_0, vless_79.137.207.130_0, vless_162.159.135.42_0, vless_104.16.33.150_0, vless_104.16.33.150_0, vless_104.18.82.55_0, vless_104.18.82.55_0, vless_104.18.82.55_0, vless_104.18.82.55_0, vless_154.218.15.198_0, vless_154.218.15.198_0, vless_162.159.152.53_0, vless_198.41.208.23_0, vless_198.41.208.23_0, vless_167.233.183.188_0, vless_167.233.183.188_0, vless_167.233.183.188_0, vless_167.233.183.188_0, vless_2.28.112.108_0, vless_2.28.112.108_0, vless_194.146.223.27_0, vless_151.101.134.133_0, vless_104.17.234.128_0, vless_104.18.165.38_0, vless_27.50.48.8_0, vless_144.31.134.20_0, vless_144.31.134.20_0, vless_static.194.214.104.178.clients.your-server.de_0, vless_172.64.33.212_0, vless_173.245.59.212_0, vless_91.98.108.104_0, vless_65.109.187.2_0, vless_65.109.187.2_0, vless_91.107.252.231_0, vless_91.107.252.231_0, vless_91.107.252.231_0, vless_91.107.252.231_0, vless_91.107.252.231_0, vless_45.145.56.178_0, vless_162.159.135.234_0, vless_162.159.136.234_0, vless_104.18.39.232_0, "vless_154.218.15.1:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_154.218.15.1:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_27.50.48.102:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_27.50.48.102:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_27.50.48.8:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_27.50.48.8:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_27.50.49.104:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_27.50.49.104:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", vless_213.189.8.113_0, vless_185.151.241.227_0]
+      proxies: [trojan_104.21.69.44_0, trojan_104.26.8.202_0, trojan_69.84.182.108_0, trojan_69.84.182.18_0, trojan_173.245.59.100_0, vless_167.233.183.188_0, vless_167.233.183.188_0, vless_81.90.24.240_0, vless_162.159.152.4_0, vless_164.38.155.61_0, vless_166.62.104.61_0, vless_185.148.106.61_0, vless_192.169.223.61_0, vless_198.202.211.61_0, vless_94.247.142.61_0, vless_79.137.207.130_0, vless_79.137.207.130_0, vless_162.159.135.42_0, vless_104.16.33.150_0, vless_104.16.33.150_0, vless_104.18.82.55_0, vless_104.18.82.55_0, vless_104.18.82.55_0, vless_104.18.82.55_0, vless_154.218.15.198_0, vless_154.218.15.198_0, vless_198.41.208.23_0, vless_198.41.208.23_0, vless_167.233.183.188_0, vless_167.233.183.188_0, vless_167.233.183.188_0, vless_167.233.183.188_0, vless_2.28.112.108_0, vless_2.28.112.108_0, vless_201.8.87.57_0, vless_201.8.87.57_0, vless_45.66.160.9_0, vless_45.66.160.9_0, vless_151.101.134.133_0, vless_104.17.234.128_0, vless_104.18.165.38_0, vless_27.50.48.8_0, vless_144.31.134.20_0, vless_144.31.134.20_0, vless_172.64.33.212_0, vless_173.245.59.212_0, vless_167.233.183.188_0, vless_167.233.183.188_0, vless_65.109.187.2_0, vless_65.109.187.2_0, vless_65.109.197.143_0, vless_91.107.252.231_0, vless_91.107.252.231_0, vless_91.107.252.231_0, vless_91.107.252.231_0, vless_91.107.252.231_0, vless_45.145.56.178_0, vless_162.159.135.234_0, vless_162.159.136.234_0, vless_104.18.39.232_0, vless_84.21.173.232_0, "vless_154.218.15.1:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_154.218.15.1:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_27.50.48.102:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_27.50.48.102:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_27.50.48.8:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_27.50.48.8:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_27.50.49.104:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0", "vless_27.50.49.104:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0"]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

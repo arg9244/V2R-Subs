@@ -109,6 +109,34 @@
       }
     },
     {
+      "tag": "vless_204.152.198.135_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "204.152.198.135",
+        "port": 0,
+        "id": "d62f1228-251a-4fa9-a739-093244083cab",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "mlkem768x25519plus.native.0rtt.Rej94IYrH64T6AyDB9hNM4Js72UHDSn_DPVlPwVoi2c"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.sony.ie",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "W_VahGtN28jS59zNCnex-Bfpz2eNVY5VveQwkHoUZgQ",
+            "shortId": "acb05d85369b"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -150,6 +178,7 @@
       {
         "tag": "leastPing",
         "selector": [
+          "vless_204.152.198.135_0",
           "vless_204.152.198.135_0",
           "vless_204.152.198.135_0"
         ],

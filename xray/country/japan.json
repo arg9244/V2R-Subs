@@ -153,8 +153,7 @@
         "port": 0,
         "id": "601cb3b6-a056-40cb-a8fe-90832111fca2",
         "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
+        "flow": "xtls-rprx-vision"
       },
       "streamSettings": {
         "security": "reality",
@@ -166,7 +165,34 @@
             "shortId": "d405e0cb146f67f2"
           }
         },
-        "network": "raw"
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_187.54.52.254_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "187.54.52.254",
+        "port": 0,
+        "id": "601cb3b6-a056-40cb-a8fe-90832111fca2",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.lovelive-anime.jp",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q",
+            "shortId": "d405e0cb146f67f2"
+          }
+        },
+        "network": "tcp"
       },
       "mux": {
         "enabled": true,
@@ -201,23 +227,23 @@
       }
     },
     {
-      "tag": "vless_185.14.160.242_0",
+      "tag": "vless_194.110.87.8_0",
       "protocol": "vless",
       "settings": {
-        "address": "185.14.160.242",
+        "address": "194.110.87.8",
         "port": 0,
-        "id": "8758b09a-2945-4a0e-b1b1-b3bbb8d24e9a",
+        "id": "978170a3-723c-4284-ba9e-108a12586b90",
         "tls": "tls",
-        "encryption": "none"
+        "flow": "xtls-rprx-vision"
       },
       "streamSettings": {
         "security": "reality",
         "tlsSettings": {
-          "serverName": "blogs.nvidia.co.jp",
+          "serverName": "www.lovelive-anime.jp",
           "allowInsecure": false,
           "reality": {
-            "publicKey": "5iovHg9ez84Oe9iNbQtrLQRdmOl0iKAiQAvfH-kFYyM",
-            "shortId": "4896b6de"
+            "publicKey": "EtKRG8sxUJsdy-KwUOtYUNJnSn5VMx2sfKvvdpzg2X0",
+            "shortId": "0a1b2c3d4e5f6071"
           }
         },
         "network": "tcp"
@@ -274,8 +300,9 @@
           "trojan_3.168.86.35_0",
           "vless_88.216.73.74_0",
           "vless_187.54.52.254_0",
+          "vless_187.54.52.254_0",
           "vless_185.14.160.242_0",
-          "vless_185.14.160.242_0"
+          "vless_194.110.87.8_0"
         ],
         "strategy": {
           "type": "leastPing",

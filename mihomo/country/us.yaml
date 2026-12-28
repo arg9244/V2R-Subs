@@ -28,12 +28,45 @@ proxies:
       network: ws
       ws-opts:
         path: /
--     name: vless_support.zoom.us_0
-      server: support.zoom.us
+-     name: vless_84.235.244.108_0
+      server: 84.235.244.108
       port: 0
       udp: true
       type: vless
-      uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+      network: ws
+      ws-opts:
+        path: /
+-     name: vless_84.235.244.108_0
+      server: 84.235.244.108
+      port: 0
+      udp: true
+      type: vless
+      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+      network: ws
+      ws-opts:
+        path: /
+-     name: vless_news.zoom.us_0
+      server: news.zoom.us
+      port: 0
+      udp: true
+      type: vless
+      uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+      tls: true
+      servername: specialforces.asia
+      client-fingerprint: firefox
+      network: ws
+      ws-opts:
+        path: /
+-     name: vless_news.zoom.us_0
+      server: news.zoom.us
+      port: 0
+      udp: true
+      type: vless
+      uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+      tls: true
+      servername: specialforces.asia
+      client-fingerprint: chrome
       network: ws
       ws-opts:
         path: /
@@ -60,19 +93,10 @@ proxies:
       network: ws
       ws-opts:
         path: "/?ed=2048"
--     name: vless_45.93.168.85_0
-      server: 45.93.168.85
-      port: 0
-      udp: true
-      type: vless
-      uuid: d2cbc2e1-541e-4c10-bb41-16e86189dfb8
-      tls: true
-      servername: nl.dapperdrake.us
-      client-fingerprint: firefox
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_84.235.244.108_0, vless_84.235.244.108_0, vless_support.zoom.us_0, vless_104.21.12.150_0, vless_104.21.12.150_0, vless_45.93.168.85_0]
+      proxies: [vless_84.235.244.108_0, vless_84.235.244.108_0, vless_84.235.244.108_0, vless_84.235.244.108_0, vless_news.zoom.us_0, vless_news.zoom.us_0, vless_104.21.12.150_0, vless_104.21.12.150_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

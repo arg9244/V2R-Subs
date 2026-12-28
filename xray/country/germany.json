@@ -215,6 +215,34 @@
       }
     },
     {
+      "tag": "vless_81.90.24.240_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "81.90.24.240",
+        "port": 0,
+        "id": "1070a7a0-7437-4965-9052-db8796a749b6",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.ardmediathek.de",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "vZWyJswGtaQqW8onqNvuygSCeo03a_TgffqtHNbIVgY",
+            "shortId": "d88a1600f440e142"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "vless_162.159.152.4_0",
       "protocol": "vless",
       "settings": {
@@ -731,37 +759,6 @@
       }
     },
     {
-      "tag": "vless_162.159.152.53_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "162.159.152.53",
-        "port": 0,
-        "id": "29187857-4a1f-4d1e-88eb-0016771e0dbb",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "vless.hubp.de",
-          "alpn": {
-            "alpn": [
-              "h3"
-            ]
-          },
-          "allowInsecure": false
-        },
-        "network": "ws",
-        "wsSettings": {
-          "path": "/"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "tag": "vless_198.41.208.23_0",
       "protocol": "vless",
       "settings": {
@@ -998,26 +995,109 @@
       }
     },
     {
-      "tag": "vless_194.146.223.27_0",
+      "tag": "vless_201.8.87.57_0",
       "protocol": "vless",
       "settings": {
-        "address": "194.146.223.27",
+        "address": "201.8.87.57",
         "port": 0,
-        "id": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+        "id": "4afb90bf-2c5a-4268-8860-84b4b071655d",
         "tls": "tls",
+        "flow": "xtls-rprx-vision",
         "encryption": "none"
       },
       "streamSettings": {
         "security": "reality",
         "tlsSettings": {
-          "serverName": "www.hornbach.de",
+          "serverName": "www.ardmediathek.de",
           "allowInsecure": false,
           "reality": {
-            "publicKey": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
-            "shortId": "916f4eab"
+            "publicKey": "4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg",
+            "shortId": "df130cd835587313"
           }
         },
-        "network": "xhttp"
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_201.8.87.57_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "201.8.87.57",
+        "port": 0,
+        "id": "4afb90bf-2c5a-4268-8860-84b4b071655d",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.ardmediathek.de",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg",
+            "shortId": "df130cd835587313"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_45.66.160.9_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "45.66.160.9",
+        "port": 0,
+        "id": "4afb90bf-2c5a-4268-8860-84b4b071655d",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.ardmediathek.de",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg",
+            "shortId": "df130cd835587313"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_45.66.160.9_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "45.66.160.9",
+        "port": 0,
+        "id": "4afb90bf-2c5a-4268-8860-84b4b071655d",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.ardmediathek.de",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg",
+            "shortId": "df130cd835587313"
+          }
+        },
+        "network": "tcp"
       },
       "mux": {
         "enabled": true,
@@ -1199,36 +1279,6 @@
       }
     },
     {
-      "tag": "vless_static.194.214.104.178.clients.your-server.de_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "static.194.214.104.178.clients.your-server.de",
-        "port": 0,
-        "id": "73b6b7ac-e4e7-4020-9361-6b0dd108ce1b",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "static.214.145.90.157.clients.your-server.de",
-          "alpn": {
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
-          "allowInsecure": false
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "tag": "vless_172.64.33.212_0",
       "protocol": "vless",
       "settings": {
@@ -1295,20 +1345,54 @@
       }
     },
     {
-      "tag": "vless_91.98.108.104_0",
+      "tag": "vless_167.233.183.188_0",
       "protocol": "vless",
       "settings": {
-        "address": "91.98.108.104",
+        "address": "167.233.183.188",
         "port": 0,
-        "id": "7d7543f0-e86c-4868-9488-6c202bf14c39",
+        "id": "7e47a7aa-178a-4d53-93ae-180045d9168e",
         "tls": "tls",
-        "flow": "xtls-rprx-vision",
         "encryption": "none"
       },
       "streamSettings": {
         "security": "tls",
         "tlsSettings": {
-          "serverName": "static.153.244.31.2.clients.your-server.de",
+          "serverName": "static.108.112.28.2.clients.your-server.de",
+          "alpn": {
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "allowInsecure": false
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_167.233.183.188_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "167.233.183.188",
+        "port": 0,
+        "id": "7e47a7aa-178a-4d53-93ae-180045d9168e",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "static.108.112.28.2.clients.your-server.de",
+          "alpn": {
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
           "allowInsecure": false
         },
         "network": "tcp"
@@ -1367,10 +1451,10 @@
       }
     },
     {
-      "tag": "vless_91.107.252.231_0",
+      "tag": "vless_65.109.197.143_0",
       "protocol": "vless",
       "settings": {
-        "address": "91.107.252.231",
+        "address": "65.109.197.143",
         "port": 0,
         "id": "894bfb03-ccd6-46b8-bc62-42a081b3e539",
         "tls": "tls",
@@ -1380,13 +1464,30 @@
       "streamSettings": {
         "security": "tls",
         "tlsSettings": {
+          "serverName": "cd6-46b8-b-fi-d.pclients.de",
+          "allowInsecure": false
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_91.107.252.231_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "91.107.252.231",
+        "port": 0,
+        "id": "894bfb03-ccd6-46b8-bc62-42a081b3e539",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
           "serverName": "cd6-46b8-b-de-d.pclients.de",
-          "alpn": {
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
           "allowInsecure": false
         },
         "network": "tcp"
@@ -1477,7 +1578,7 @@
               "http/1.1"
             ]
           },
-          "allowInsecure": false
+          "allowInsecure": true
         },
         "network": "tcp"
       },
@@ -1627,6 +1728,32 @@
         "wsSettings": {
           "path": "/Telegram,VPNCUSTOMIZE?ed=8080"
         }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_84.21.173.232_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "84.21.173.232",
+        "port": 0,
+        "id": "bb544be2-276d-4b82-8a2a-a07dd811d8e6",
+        "tls": "tls"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "gta6ingermany.de",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "3YzELgi9XAGG54zk-jv5fl0bpR-yebwOQocY9tfXTGs",
+            "shortId": "a39049222883d113"
+          }
+        },
+        "network": "xhttp"
       },
       "mux": {
         "enabled": true,
@@ -1882,64 +2009,6 @@
       }
     },
     {
-      "tag": "vless_213.189.8.113_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "213.189.8.113",
-        "port": 0,
-        "id": "e601730d-7585-4fce-a455-820d4346499b",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "www.fraunhofer.de",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "ha6eLmVDwa-u2WFfNhBuElTlPnZKptuYPOJW-wqzijg",
-            "shortId": "49fb1ae53be106cf"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_185.151.241.227_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "185.151.241.227",
-        "port": 0,
-        "id": "ea3c32ff-8f23-4cde-b6ff-beed320fba82",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "studio.lindenmark-studio.de",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "khJAhRisz0WPCosPf6GQBF8zqDG1bsBk9_QVdiZXREQ",
-            "shortId": "60cfa5be"
-          }
-        },
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "cas-gb"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -1988,6 +2057,7 @@
           "trojan_173.245.59.100_0",
           "vless_167.233.183.188_0",
           "vless_167.233.183.188_0",
+          "vless_81.90.24.240_0",
           "vless_162.159.152.4_0",
           "vless_164.38.155.61_0",
           "vless_166.62.104.61_0",
@@ -2006,7 +2076,6 @@
           "vless_104.18.82.55_0",
           "vless_154.218.15.198_0",
           "vless_154.218.15.198_0",
-          "vless_162.159.152.53_0",
           "vless_198.41.208.23_0",
           "vless_198.41.208.23_0",
           "vless_167.233.183.188_0",
@@ -2015,19 +2084,23 @@
           "vless_167.233.183.188_0",
           "vless_2.28.112.108_0",
           "vless_2.28.112.108_0",
-          "vless_194.146.223.27_0",
+          "vless_201.8.87.57_0",
+          "vless_201.8.87.57_0",
+          "vless_45.66.160.9_0",
+          "vless_45.66.160.9_0",
           "vless_151.101.134.133_0",
           "vless_104.17.234.128_0",
           "vless_104.18.165.38_0",
           "vless_27.50.48.8_0",
           "vless_144.31.134.20_0",
           "vless_144.31.134.20_0",
-          "vless_static.194.214.104.178.clients.your-server.de_0",
           "vless_172.64.33.212_0",
           "vless_173.245.59.212_0",
-          "vless_91.98.108.104_0",
+          "vless_167.233.183.188_0",
+          "vless_167.233.183.188_0",
           "vless_65.109.187.2_0",
           "vless_65.109.187.2_0",
+          "vless_65.109.197.143_0",
           "vless_91.107.252.231_0",
           "vless_91.107.252.231_0",
           "vless_91.107.252.231_0",
@@ -2037,6 +2110,7 @@
           "vless_162.159.135.234_0",
           "vless_162.159.136.234_0",
           "vless_104.18.39.232_0",
+          "vless_84.21.173.232_0",
           "vless_154.218.15.1:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
           "vless_154.218.15.1:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
           "vless_27.50.48.102:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
@@ -2044,9 +2118,7 @@
           "vless_27.50.48.8:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
           "vless_27.50.48.8:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
           "vless_27.50.49.104:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
-          "vless_27.50.49.104:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
-          "vless_213.189.8.113_0",
-          "vless_185.151.241.227_0"
+          "vless_27.50.49.104:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0"
         ],
         "strategy": {
           "type": "leastPing",

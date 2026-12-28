@@ -179,6 +179,58 @@
       }
     },
     {
+      "tag": "trojan_104.21.79.17_0",
+      "protocol": "trojan",
+      "settings": {
+        "address": "104.21.79.17",
+        "port": 0,
+        "password": "790c6741-ea40-4af2-99e5-8eaf193d8acc",
+        "level": 0
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id",
+          "alpn": {
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "allowInsecure": false
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "trojan_108.62.160.192_0",
+      "protocol": "trojan",
+      "settings": {
+        "address": "108.62.160.192",
+        "port": 0,
+        "password": "790c6741-ea40-4af2-99e5-8eaf193d8acc",
+        "level": 0
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id",
+          "alpn": {
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "allowInsecure": true
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "trojan_159.69.25.32_0",
       "protocol": "trojan",
       "settings": {
@@ -238,6 +290,32 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id",
+          "allowInsecure": false
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "trojan_185.239.48.154_0",
+      "protocol": "trojan",
+      "settings": {
+        "address": "185.239.48.154",
+        "port": 0,
+        "password": "790c6741-ea40-4af2-99e5-8eaf193d8acc",
+        "level": 0
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id",
+          "alpn": {
+            "alpn": [
+              "http/1.1"
+            ]
+          },
           "allowInsecure": false
         }
       },
@@ -560,49 +638,6 @@
       }
     },
     {
-      "tag": "vless_104.17.3.81_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "104.17.3.81",
-        "port": 0,
-        "id": "fdd8f4d0-4500-11ef-8227-1577c1651679",
-        "tls": "none",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "none",
-        "network": "ws",
-        "wsSettings": {
-          "path": "/worryfree"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_104.17.3.81_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "104.17.3.81",
-        "port": 0,
-        "id": "fdd8f4d0-4500-11ef-8227-1577c1651679",
-        "tls": "none"
-      },
-      "streamSettings": {
-        "security": "none",
-        "network": "ws",
-        "wsSettings": {
-          "path": "/"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -650,9 +685,12 @@
           "trojan_188.114.97.6_0",
           "trojan_104.18.153.182_0",
           "trojan_193.180.211.52_0",
+          "trojan_104.21.79.17_0",
+          "trojan_108.62.160.192_0",
           "trojan_159.69.25.32_0",
           "trojan_159.69.25.32_0",
           "trojan_159.69.25.32_0",
+          "trojan_185.239.48.154_0",
           "trojan_109.169.76.23_0",
           "trojan_81.22.132.183_0",
           "trojan_104.21.72.109_0",
@@ -665,9 +703,7 @@
           "vless_172.67.74.133_0",
           "vless_104.18.12.51_0",
           "vless_104.18.13.51_0",
-          "vless_104.18.13.51_0",
-          "vless_104.17.3.81_0",
-          "vless_104.17.3.81_0"
+          "vless_104.18.13.51_0"
         ],
         "strategy": {
           "type": "leastPing",
