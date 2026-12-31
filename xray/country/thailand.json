@@ -58,28 +58,7 @@
       "settings": {
         "address": "aisplay.ais.co.th",
         "port": 0,
-        "id": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
-        "tls": "none"
-      },
-      "streamSettings": {
-        "security": "none",
-        "network": "ws",
-        "wsSettings": {
-          "path": "/ggf"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_aisplay.ais.co.th_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "aisplay.ais.co.th",
-        "port": 0,
-        "id": "1c5c61e1-af38-4424-a445-fe0f607de15c",
+        "id": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
         "tls": "none",
         "encryption": "none"
       },
@@ -87,49 +66,7 @@
         "security": "none",
         "network": "ws",
         "wsSettings": {
-          "path": "/put"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_aisplay.ais.co.th_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "aisplay.ais.co.th",
-        "port": 0,
-        "id": "32fd1872-8ab2-44b8-ea16-183924347c12",
-        "tls": "none"
-      },
-      "streamSettings": {
-        "security": "none",
-        "network": "ws",
-        "wsSettings": {
-          "path": "/hag"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_aisplay.ais.co.th_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "aisplay.ais.co.th",
-        "port": 0,
-        "id": "32fd1872-8ab2-44b8-ea16-183924347c12",
-        "tls": "none"
-      },
-      "streamSettings": {
-        "security": "none",
-        "network": "ws",
-        "wsSettings": {
-          "path": "/hag"
+          "path": "/yay"
         }
       },
       "mux": {
@@ -144,10 +81,15 @@
         "address": "aisplay.ais.co.th",
         "port": 0,
         "id": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
-        "tls": "none"
+        "tls": "tls",
+        "encryption": "none"
       },
       "streamSettings": {
-        "security": "none",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "aisplay.ais.co.th",
+          "allowInsecure": false
+        },
         "network": "ws",
         "wsSettings": {
           "path": "/yay"
@@ -200,9 +142,6 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_aisplay.ais.co.th_0",
-          "vless_aisplay.ais.co.th_0",
-          "vless_aisplay.ais.co.th_0",
           "vless_aisplay.ais.co.th_0",
           "vless_aisplay.ais.co.th_0"
         ],

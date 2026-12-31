@@ -13,31 +13,35 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_31.58.46.81_0",
-      "server": "31.58.46.81",
+      "tag": "vless_188.241.54.146_0",
+      "server": "188.241.54.146",
       "server_port": 0,
       "type": "vless",
-      "uuid": "61256f14-a0a7-5bbe-864d-af285fb94799",
-      "flow": "xtls-rprx-vision",
+      "uuid": "d7ab16e8-3322-444d-b3c7-9ddc7f286215",
       "tls": {
         "enabled": true,
-        "server_name": "lsm.lv",
+        "server_name": "disk.lv",
         "reality": {
           "enabled": true,
-          "public_key": "xs_cgkZ8npeVh9BcygN5ubWVbJreqg5kq0qftxNXcn0",
-          "short_id": "2213b3d6"
+          "public_key": "60jrZIEc3cGs8tFa2sUYPypuzDvGAwNWiedwwsCGM0s",
+          "short_id": "c0c458b521a02715"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/d0bf416600ff2b68"
       }
     },
     {
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
-        "vless_31.58.46.81_0"
+        "vless_188.241.54.146_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",

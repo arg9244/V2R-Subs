@@ -13,11 +13,11 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_81.180.93.75_0",
-      "server": "81.180.93.75",
+      "tag": "vless_81.180.93.162_0",
+      "server": "81.180.93.162",
       "server_port": 0,
       "type": "vless",
-      "uuid": "240cb330-efc6-4d06-b5de-eb5fa8c7cc47",
+      "uuid": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -26,6 +26,31 @@
           "enabled": true,
           "public_key": "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE",
           "short_id": "b25fad35f7a026d8"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "vless_81.180.93.162_0",
+      "server": "81.180.93.162",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mobile.telekom.ro",
+        "reality": {
+          "enabled": true,
+          "public_key": "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE",
+          "short_id": "b25fad35f7a026d8"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
@@ -33,7 +58,8 @@
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
-        "vless_81.180.93.75_0"
+        "vless_81.180.93.162_0",
+        "vless_81.180.93.162_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",

@@ -1,0 +1,89 @@
+{
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "listen": "127.0.0.1",
+      "listen_port": 1080,
+      "tag": "local"
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "vless_170.168.54.33_0",
+      "server": "170.168.54.33",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cooolbox.bg",
+        "reality": {
+          "enabled": true,
+          "public_key": "H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw",
+          "short_id": "44087498a48b1bce"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "vless_91.198.108.17_0",
+      "server": "91.198.108.17",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cooolbox.bg",
+        "reality": {
+          "enabled": true,
+          "public_key": "H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw",
+          "short_id": "44087498a48b1bce"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "urltest",
+      "type": "urltest",
+      "outbounds": [
+        "vless_170.168.54.33_0",
+        "vless_91.198.108.17_0"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "3m",
+      "tolerance": 50,
+      "idle_timeout": "30m"
+    }
+  ],
+  "route": {
+    "final": "urltest"
+  },
+  "dns": {
+    "servers": [
+      {
+        "tag": "local",
+        "address": "1.1.1.1",
+        "detour": "local"
+      }
+    ],
+    "rules": [
+      {
+        "outbound": "any",
+        "server": "local"
+      }
+    ],
+    "final": "local"
+  }
+}

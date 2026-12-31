@@ -13,19 +13,22 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_45.129.141.154_0",
-      "server": "45.129.141.154",
+      "tag": "vless_91.107.190.29_0",
+      "server": "91.107.190.29",
       "server_port": 0,
       "type": "vless",
-      "uuid": "689a62e4-37e7-41de-9e6a-f2a56368c9e2",
-      "flow": "xtls-rprx-vision",
+      "uuid": "a152c293-96cd-403a-af32-ff9a2d6d0340",
       "tls": {
         "enabled": true,
-        "server_name": "www.websupport.sk",
+        "server_name": "www.sony.sk",
         "reality": {
           "enabled": true,
-          "public_key": "breG0HwhH88ppAzFb4ZiWvhJjDAQCXJvIG6Ef95MXis",
-          "short_id": "ef"
+          "public_key": "H0mrmON6GtWiv5v8ar3r10qn08UYQVx11m9ov7JWW08",
+          "short_id": "933ce0"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
@@ -33,7 +36,7 @@
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
-        "vless_45.129.141.154_0"
+        "vless_91.107.190.29_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",

@@ -22,38 +22,10 @@ proxies:
       xhttp-opts:
         path: /api/v4/media/promo/
         host: public.external.exit51.eclipsecore.is
--     name: vless_time.is_0
-      server: time.is
-      port: 0
-      udp: true
-      type: vless
-      uuid: c258003f-4002-4e18-9741-152d71920ab7
-      tls: true
-      servername: rnus1.466688.xyz
-      alpn: [h2, http/1.1, h3]
-      client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: "/secure-xhttp?https://t.me/QiangLieTuiJian"
-        host: rnus1.466688.xyz
--     name: vless_time.is_0
-      server: time.is
-      port: 0
-      udp: true
-      type: vless
-      uuid: f82fbe18-5fc7-4296-a621-a0ac75a4555e
-      tls: true
-      servername: rnus1.466688.xyz
-      alpn: [h2, http/1.1, h3]
-      client-fingerprint: chrome
-      network: xhttp
-      xhttp-opts:
-        path: "/secure-xhttp?https://t.me/QiangLieTuiJian"
-        host: rnus1.466688.xyz
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_171.22.18.65_0, vless_time.is_0, vless_time.is_0]
+      proxies: [vless_171.22.18.65_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

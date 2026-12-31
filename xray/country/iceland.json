@@ -75,66 +75,6 @@
       }
     },
     {
-      "tag": "vless_time.is_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "time.is",
-        "port": 0,
-        "id": "c258003f-4002-4e18-9741-152d71920ab7",
-        "tls": "tls",
-        "encryption": "mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "rnus1.466688.xyz",
-          "alpn": {
-            "alpn": [
-              "h2",
-              "http/1.1",
-              "h3"
-            ]
-          },
-          "allowInsecure": false
-        },
-        "network": "xhttp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_time.is_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "time.is",
-        "port": 0,
-        "id": "f82fbe18-5fc7-4296-a621-a0ac75a4555e",
-        "tls": "tls",
-        "encryption": "mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "rnus1.466688.xyz",
-          "alpn": {
-            "alpn": [
-              "h2",
-              "http/1.1",
-              "h3"
-            ]
-          },
-          "allowInsecure": false
-        },
-        "network": "xhttp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -176,9 +116,7 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_171.22.18.65_0",
-          "vless_time.is_0",
-          "vless_time.is_0"
+          "vless_171.22.18.65_0"
         ],
         "strategy": {
           "type": "leastPing",

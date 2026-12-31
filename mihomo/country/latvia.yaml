@@ -10,23 +10,26 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
--     name: vless_31.58.46.81_0
-      server: 31.58.46.81
+-     name: vless_188.241.54.146_0
+      server: 188.241.54.146
       port: 0
       udp: true
       type: vless
-      uuid: 61256f14-a0a7-5bbe-864d-af285fb94799
-      flow: xtls-rprx-vision
+      uuid: d7ab16e8-3322-444d-b3c7-9ddc7f286215
       tls: true
-      servername: lsm.lv
+      servername: disk.lv
       client-fingerprint: chrome
       reality-opts:
-        public-key: xs_cgkZ8npeVh9BcygN5ubWVbJreqg5kq0qftxNXcn0
-        short-id: 2213b3d6
+        public-key: 60jrZIEc3cGs8tFa2sUYPypuzDvGAwNWiedwwsCGM0s
+        short-id: c0c458b521a02715
+      network: xhttp
+      xhttp-opts:
+        path: /d0bf416600ff2b68
+        host: ""
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_31.58.46.81_0]
+      proxies: [vless_188.241.54.146_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

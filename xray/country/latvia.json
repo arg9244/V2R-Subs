@@ -53,27 +53,25 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_31.58.46.81_0",
+      "tag": "vless_188.241.54.146_0",
       "protocol": "vless",
       "settings": {
-        "address": "31.58.46.81",
+        "address": "188.241.54.146",
         "port": 0,
-        "id": "61256f14-a0a7-5bbe-864d-af285fb94799",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
+        "id": "d7ab16e8-3322-444d-b3c7-9ddc7f286215",
+        "tls": "tls"
       },
       "streamSettings": {
         "security": "reality",
         "tlsSettings": {
-          "serverName": "lsm.lv",
+          "serverName": "disk.lv",
           "allowInsecure": false,
           "reality": {
-            "publicKey": "xs_cgkZ8npeVh9BcygN5ubWVbJreqg5kq0qftxNXcn0",
-            "shortId": "2213b3d6"
+            "publicKey": "60jrZIEc3cGs8tFa2sUYPypuzDvGAwNWiedwwsCGM0s",
+            "shortId": "c0c458b521a02715"
           }
         },
-        "network": "tcp"
+        "network": "xhttp"
       },
       "mux": {
         "enabled": true,
@@ -122,7 +120,7 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_31.58.46.81_0"
+          "vless_188.241.54.146_0"
         ],
         "strategy": {
           "type": "leastPing",
