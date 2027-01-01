@@ -440,6 +440,12 @@
       "tls": {
         "enabled": true,
         "server_name": "267ace9f.ferrin.uk",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2"
+          ]
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -492,6 +498,46 @@
             "h2"
           ]
         },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/"
+      }
+    },
+    {
+      "tag": "vless_196.240.4.36_0",
+      "server": "196.240.4.36",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "267ace9f-1195-4d04-b8b1-3e6912d273ad",
+      "tls": {
+        "enabled": true,
+        "server_name": "267ace9f.ferrin.uk",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/"
+      }
+    },
+    {
+      "tag": "vless_196.240.4.36_0",
+      "server": "196.240.4.36",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "267ace9f-1195-4d04-b8b1-3e6912d273ad",
+      "tls": {
+        "enabled": true,
+        "server_name": "267ace9f.ferrin.uk",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -546,26 +592,6 @@
       }
     },
     {
-      "tag": "vless_8.6.112.0_0",
-      "server": "8.6.112.0",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "427d85cd-a2a8-4668-8118-0d43d2d57f77",
-      "tls": {
-        "enabled": true,
-        "server_name": "asmaos.uk"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      },
-      "multiplex": {
-        "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
-      }
-    },
-    {
       "tag": "vless_178.159.10.78_0",
       "server": "178.159.10.78",
       "server_port": 0,
@@ -689,126 +715,6 @@
           "enabled": true,
           "fingerprint": "firefox"
         }
-      }
-    },
-    {
-      "tag": "vless_144.31.217.127_0",
-      "server": "144.31.217.127",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "44674be3-f15e-4be9-9f87-4e9b3ded106f",
-      "tls": {
-        "enabled": true,
-        "server_name": "neaf2fd.meshstatic.uk",
-        "reality": {
-          "enabled": true,
-          "public_key": "0i_3nil6CswXhfaGCDcvTnpazWsXt6g3odPoMnIbcRs",
-          "short_id": "963e48fffa28d49f"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "e5a7bdb1f8ee"
-      }
-    },
-    {
-      "tag": "vless_144.31.217.127_0",
-      "server": "144.31.217.127",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "44674be3-f15e-4be9-9f87-4e9b3ded106f",
-      "tls": {
-        "enabled": true,
-        "server_name": "neaf2fd.meshstatic.uk",
-        "reality": {
-          "enabled": true,
-          "public_key": "0i_3nil6CswXhfaGCDcvTnpazWsXt6g3odPoMnIbcRs",
-          "short_id": "963e48fffa28d49f"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "randomized"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "e5a7bdb1f8ee"
-      }
-    },
-    {
-      "tag": "vless_144.31.217.127_0",
-      "server": "144.31.217.127",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "44674be3-f15e-4be9-9f87-4e9b3ded106f",
-      "tls": {
-        "enabled": true,
-        "server_name": "neaf2fd.meshstatic.uk",
-        "reality": {
-          "enabled": true,
-          "public_key": "0i_3nil6CswXhfaGCDcvTnpazWsXt6g3odPoMnIbcRs",
-          "short_id": "963e48fffa28d49f"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "randomized"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "e5a7bdb1f8ee"
-      }
-    },
-    {
-      "tag": "vless_144.31.217.127_0",
-      "server": "144.31.217.127",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "44674be3-f15e-4be9-9f87-4e9b3ded106f",
-      "tls": {
-        "enabled": true,
-        "server_name": "neaf2fd.meshstatic.uk",
-        "reality": {
-          "enabled": true,
-          "public_key": "0i_3nil6CswXhfaGCDcvTnpazWsXt6g3odPoMnIbcRs",
-          "short_id": "963e48fffa28d49f"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "randomized"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "e5a7bdb1f8ee"
-      }
-    },
-    {
-      "tag": "vless_31.76.1.205_0",
-      "server": "31.76.1.205",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "47ccea4b-10be-4e76-a900-1af42bb34bca",
-      "tls": {
-        "enabled": true,
-        "server_name": "maroonrecovery.bezl-self.co.uk",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/media/ws/"
-      },
-      "multiplex": {
-        "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
       }
     },
     {
@@ -1037,6 +943,31 @@
       "tls": {
         "enabled": true,
         "server_name": "ovhwuxian.pai50288.uk"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/57ba2ab1"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
+      "tag": "vless_45.131.209.130_0",
+      "server": "45.131.209.130",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "57ba2ab1-a283-42eb-82ee-dc3561a805b8",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "ovhwuxian.pai50288.uk",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
@@ -1504,6 +1435,58 @@
       }
     },
     {
+      "tag": "vless_196.240.6.130_0",
+      "server": "196.240.6.130",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "a7eb55b9-4309-4c82-a50b-913ea60afa58",
+      "tls": {
+        "enabled": true,
+        "server_name": "a7eb55b9.ferrin.uk",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2"
+          ]
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/"
+      }
+    },
+    {
+      "tag": "vless_196.240.6.130_0",
+      "server": "196.240.6.130",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "a7eb55b9-4309-4c82-a50b-913ea60afa58",
+      "tls": {
+        "enabled": true,
+        "server_name": "a7eb55b9.ferrin.uk",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2"
+          ]
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/"
+      }
+    },
+    {
       "tag": "vless_66.235.200.21_0",
       "server": "66.235.200.21",
       "server_port": 0,
@@ -1666,38 +1649,6 @@
       }
     },
     {
-      "tag": "vless_196.198.111.234_0",
-      "server": "196.198.111.234",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6b128932-v4.cervantes.org.uk",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "vless_196.198.111.237_0",
-      "server": "196.198.111.237",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6b128932-v4.cervantes.org.uk",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "tag": "vless_196.198.111.244_0",
       "server": "196.198.111.244",
       "server_port": 0,
@@ -1826,6 +1777,26 @@
         "server_name": "bc28780a.ferrin.uk",
         "utls": {
           "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/"
+      }
+    },
+    {
+      "tag": "vless_196.240.4.34_0",
+      "server": "196.240.4.34",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "tls": {
+        "enabled": true,
+        "server_name": "bc28780a.ferrin.uk",
+        "utls": {
+          "enabled": true,
           "fingerprint": "chrome"
         }
       },
@@ -1913,52 +1884,6 @@
         "type": "http",
         "method": "POST",
         "path": "/"
-      }
-    },
-    {
-      "tag": "vless_196.240.4.34_0",
-      "server": "196.240.4.34",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
-      "tls": {
-        "enabled": true,
-        "server_name": "bc28780a.ferrin.uk",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "http",
-        "method": "POST",
-        "path": "/fi",
-        "headers": {
-          "Host": "bc28780a.ferrin.uk"
-        }
-      }
-    },
-    {
-      "tag": "vless_196.240.4.34_0",
-      "server": "196.240.4.34",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
-      "tls": {
-        "enabled": true,
-        "server_name": "bc28780a.ferrin.uk",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "http",
-        "method": "POST",
-        "path": "/fi",
-        "headers": {
-          "Host": "bc28780a.ferrin.uk"
-        }
       }
     },
     {
@@ -2032,12 +1957,6 @@
       "tls": {
         "enabled": true,
         "server_name": "bc28780a.ferrin.uk",
-        "alpn": {
-          "enabled": true,
-          "protocols": [
-            "h2"
-          ]
-        },
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -2047,6 +1966,50 @@
         "type": "http",
         "method": "POST",
         "path": "/"
+      }
+    },
+    {
+      "tag": "vless_196.240.5.37_0",
+      "server": "196.240.5.37",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "tls": {
+        "enabled": true,
+        "server_name": "bc28780a.ferrin.uk",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2"
+          ]
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/"
+      }
+    },
+    {
+      "tag": "vless_196.240.5.37_0",
+      "server": "196.240.5.37",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "tls": {
+        "enabled": true,
+        "server_name": "bc28780a.ferrin.uk",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2"
+          ]
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
       }
     },
     {
@@ -2087,35 +2050,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "http",
-        "method": "POST",
-        "path": "/fi",
-        "headers": {
-          "Host": "bc28780a.ferrin.uk"
-        }
-      }
-    },
-    {
-      "tag": "vless_196.240.6.128_0",
-      "server": "196.240.6.128",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
-      "tls": {
-        "enabled": true,
-        "server_name": "bc28780a.ferrin.uk",
-        "alpn": {
-          "enabled": true,
-          "protocols": [
-            "h2"
-          ]
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
         }
       },
       "transport": {
@@ -2311,41 +2245,6 @@
       "tls": {
         "enabled": true,
         "server_name": "bc28780a.ferrin.uk",
-        "alpn": {
-          "enabled": true,
-          "protocols": [
-            "h2"
-          ]
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "http",
-        "method": "POST",
-        "path": "/fi",
-        "headers": {
-          "Host": "bc28780a.ferrin.uk"
-        }
-      }
-    },
-    {
-      "tag": "vless_196.240.7.7_0",
-      "server": "196.240.7.7",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
-      "tls": {
-        "enabled": true,
-        "server_name": "bc28780a.ferrin.uk",
-        "alpn": {
-          "enabled": true,
-          "protocols": [
-            "h2"
-          ]
-        },
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -2439,52 +2338,8 @@
       }
     },
     {
-      "tag": "vless_196.240.7.9_0",
-      "server": "196.240.7.9",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
-      "tls": {
-        "enabled": true,
-        "server_name": "bc28780a.ferrin.uk",
-        "alpn": {
-          "enabled": true,
-          "protocols": [
-            "h2"
-          ]
-        }
-      },
-      "transport": {
-        "type": "http",
-        "method": "POST",
-        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      }
-    },
-    {
-      "tag": "vless_196.240.7.9_0",
-      "server": "196.240.7.9",
-      "server_port": 0,
-      "type": "vless",
-      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
-      "tls": {
-        "enabled": true,
-        "server_name": "bc28780a.ferrin.uk",
-        "alpn": {
-          "enabled": true,
-          "protocols": [
-            "h2"
-          ]
-        }
-      },
-      "transport": {
-        "type": "http",
-        "method": "POST",
-        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      }
-    },
-    {
-      "tag": "vless_196.240.7.9_0",
-      "server": "196.240.7.9",
+      "tag": "vless_196.240.7.8_0",
+      "server": "196.240.7.8",
       "server_port": 0,
       "type": "vless",
       "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
@@ -2505,7 +2360,154 @@
       "transport": {
         "type": "http",
         "method": "POST",
+        "path": "/fi",
+        "headers": {
+          "Host": "bc28780a.ferrin.uk"
+        }
+      }
+    },
+    {
+      "tag": "vless_196.240.7.8_0",
+      "server": "196.240.7.8",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "tls": {
+        "enabled": true,
+        "server_name": "bc28780a.ferrin.uk",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2"
+          ]
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/fi",
+        "headers": {
+          "Host": "bc28780a.ferrin.uk"
+        }
+      }
+    },
+    {
+      "tag": "vless_196.240.7.8_0",
+      "server": "196.240.7.8",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "tls": {
+        "enabled": true,
+        "server_name": "bc28780a.ferrin.uk",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2"
+          ]
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
         "path": "/"
+      }
+    },
+    {
+      "tag": "vless_196.240.7.9_0",
+      "server": "196.240.7.9",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "tls": {
+        "enabled": true,
+        "server_name": "bc28780a.ferrin.uk",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2"
+          ]
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      }
+    },
+    {
+      "tag": "vless_196.240.7.9_0",
+      "server": "196.240.7.9",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "tls": {
+        "enabled": true,
+        "server_name": "bc28780a.ferrin.uk",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2"
+          ]
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      }
+    },
+    {
+      "tag": "vless_196.240.7.9_0",
+      "server": "196.240.7.9",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e",
+      "tls": {
+        "enabled": true,
+        "server_name": "bc28780a.ferrin.uk",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2"
+          ]
+        }
+      },
+      "transport": {
+        "type": "http",
+        "method": "POST",
+        "path": "/"
+      }
+    },
+    {
+      "tag": "vless_178.20.208.89_0",
+      "server": "178.20.208.89",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "bcbd46fb-3585-40b3-a6de-a97e0bd369fb",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "create.cloud-accel.uk",
+        "alpn": {
+          "enabled": true,
+          "protocols": [
+            "h2",
+            "http/1.1"
+          ]
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       }
     },
     {
@@ -2762,20 +2764,16 @@
         "vless_196.240.4.36_0",
         "vless_196.240.4.36_0",
         "vless_196.240.4.36_0",
+        "vless_196.240.4.36_0",
+        "vless_196.240.4.36_0",
         "vless_103.246.248.8_0",
         "vless_8.6.112.0_0",
-        "vless_8.6.112.0_0",
         "vless_178.159.10.78_0",
         "vless_178.159.10.78_0",
         "vless_178.159.10.78_0",
         "vless_178.159.10.78_0",
         "vless_89.127.211.136_0",
         "vless_89.127.211.136_0",
-        "vless_144.31.217.127_0",
-        "vless_144.31.217.127_0",
-        "vless_144.31.217.127_0",
-        "vless_144.31.217.127_0",
-        "vless_31.76.1.205_0",
         "vless_89.127.211.136_0",
         "vless_104.17.121.37_0",
         "vless_104.21.3.219_0",
@@ -2786,6 +2784,7 @@
         "vless_172.67.153.156_0",
         "vless_172.67.153.156_0",
         "vless_172.67.153.156_0",
+        "vless_45.131.209.130_0",
         "vless_45.131.209.130_0",
         "vless_89.127.211.136_0",
         "vless_104.18.32.47_0",
@@ -2807,6 +2806,8 @@
         "vless_196.240.7.3_0",
         "vless_89.127.211.136_0",
         "vless_89.127.211.136_0",
+        "vless_196.240.6.130_0",
+        "vless_196.240.6.130_0",
         "vless_66.235.200.21_0",
         "vless_66.235.200.40_0",
         "vless_45.130.125.69_0",
@@ -2816,8 +2817,6 @@
         "vless_196.198.111.206_0",
         "vless_196.198.111.212_0",
         "vless_196.198.111.214_0",
-        "vless_196.198.111.234_0",
-        "vless_196.198.111.237_0",
         "vless_196.198.111.244_0",
         "vless_196.198.111.244_0",
         "vless_89.127.211.136_0",
@@ -2832,10 +2831,10 @@
         "vless_196.240.4.34_0",
         "vless_196.240.4.34_0",
         "vless_196.240.4.34_0",
-        "vless_196.240.4.34_0",
         "vless_196.240.4.35_0",
         "vless_196.240.4.35_0",
-        "vless_196.240.6.128_0",
+        "vless_196.240.5.37_0",
+        "vless_196.240.5.37_0",
         "vless_196.240.6.128_0",
         "vless_196.240.6.128_0",
         "vless_196.240.6.128_0",
@@ -2846,13 +2845,16 @@
         "vless_196.240.7.7_0",
         "vless_196.240.7.7_0",
         "vless_196.240.7.7_0",
-        "vless_196.240.7.7_0",
+        "vless_196.240.7.8_0",
+        "vless_196.240.7.8_0",
+        "vless_196.240.7.8_0",
         "vless_196.240.7.8_0",
         "vless_196.240.7.8_0",
         "vless_196.240.7.8_0",
         "vless_196.240.7.9_0",
         "vless_196.240.7.9_0",
         "vless_196.240.7.9_0",
+        "vless_178.20.208.89_0",
         "vless_89.127.211.136_0",
         "vless_89.127.211.136_0",
         "vless_46.8.79.62_0",

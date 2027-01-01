@@ -10,6 +10,58 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
+-     name: trojan_171.15.37.203_0
+      server: 171.15.37.203
+      port: 0
+      udp: true
+      type: trojan
+      password: 81f683c3f594588c69c9494526a57f3d
+      tls: true
+      servername: ja304.magiclampcloud.cn
+-     name: vless_31.57.172.21_0
+      server: 31.57.172.21
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7c0d912b-586e-44c9-8f94-f717ce61baf3
+      tls: true
+      servername: jp.ajmyxx.cn
+      client-fingerprint: firefox
+      network: ws
+      ws-opts:
+        path: /feilws
+-     name: vless_31.57.172.21_0
+      server: 31.57.172.21
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7c0d912b-586e-44c9-8f94-f717ce61baf3
+      tls: true
+      servername: jp.ajmyxx.cn
+      client-fingerprint: firefox
+      network: ws
+      ws-opts:
+        path: /
+-     name: vless_31.57.172.21_0
+      server: 31.57.172.21
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7c0d912b-586e-44c9-8f94-f717ce61baf3
+      flow: xtls-rprx-vision
+      tls: true
+      servername: jp.ajmyxx.cn
+      client-fingerprint: firefox
+-     name: vless_31.57.172.21_0
+      server: 31.57.172.21
+      port: 0
+      udp: true
+      type: vless
+      uuid: 7c0d912b-586e-44c9-8f94-f717ce61baf3
+      flow: xtls-rprx-vision
+      tls: true
+      servername: jp.ajmyxx.cn
+      client-fingerprint: firefox
 -     name: vless_104.19.152.87_0
       server: 104.19.152.87
       port: 0
@@ -25,7 +77,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_104.19.152.87_0]
+      proxies: [trojan_171.15.37.203_0, vless_31.57.172.21_0, vless_31.57.172.21_0, vless_31.57.172.21_0, vless_31.57.172.21_0, vless_104.19.152.87_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

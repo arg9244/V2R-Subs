@@ -85,6 +85,33 @@
       }
     },
     {
+      "tag": "vless_179.43.176.213_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "179.43.176.213",
+        "port": 0,
+        "id": "6b2724c5-f87b-45d3-b357-39a592fc6f43",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.tecno2.it",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "QIuyw9c1asHUmRifG-GA18qPpAJv8cYN3gybffkt0z0",
+            "shortId": "ce3f59b1ba784979"
+          }
+        },
+        "network": "xhttp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "vless_151.101.129.140_0",
       "protocol": "vless",
       "settings": {
@@ -110,6 +137,33 @@
         "wsSettings": {
           "path": "/?ed=1024"
         }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_179.43.176.213_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "179.43.176.213",
+        "port": 0,
+        "id": "d7ab16e8-3322-444d-b3c7-9ddc7f286215",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.tecno2.it",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "Qv33gIu1Fow0WTnD2re5I3pXT41m533vwLQEsRXbxSk",
+            "shortId": "c80ed4f4c684fbfa"
+          }
+        },
+        "network": "xhttp"
       },
       "mux": {
         "enabled": true,
@@ -159,7 +213,9 @@
         "tag": "leastPing",
         "selector": [
           "vless_151.101.65.140_0",
-          "vless_151.101.129.140_0"
+          "vless_179.43.176.213_0",
+          "vless_151.101.129.140_0",
+          "vless_179.43.176.213_0"
         ],
         "strategy": {
           "type": "leastPing",

@@ -13,47 +13,51 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_aisplay.ais.co.th_0",
-      "server": "aisplay.ais.co.th",
+      "tag": "vless_91.107.184.221_0",
+      "server": "91.107.184.221",
       "server_port": 0,
       "type": "vless",
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
-      "transport": {
-        "type": "ws",
-        "path": "/yay"
-      },
-      "multiplex": {
+      "uuid": "643a00f5-90a6-4563-a497-185613544aa9",
+      "tls": {
         "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
+        "server_name": "www.sony.co.th",
+        "reality": {
+          "enabled": true,
+          "public_key": "wCY_XM7Dj7Oy2vQCmJrbbhJMltA-v8qc5Neigq3UylI",
+          "short_id": "4decb7021a3dde06"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     },
     {
-      "tag": "vless_aisplay.ais.co.th_0",
-      "server": "aisplay.ais.co.th",
+      "tag": "vless_91.107.184.221_0",
+      "server": "91.107.184.221",
       "server_port": 0,
       "type": "vless",
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+      "uuid": "643a00f5-90a6-4563-a497-185613544aa9",
       "tls": {
         "enabled": true,
-        "server_name": "aisplay.ais.co.th"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/yay"
-      },
-      "multiplex": {
-        "enabled": true,
-        "max_connections": 8,
-        "max_streams": 8
+        "server_name": "www.sony.co.th",
+        "reality": {
+          "enabled": true,
+          "public_key": "wCY_XM7Dj7Oy2vQCmJrbbhJMltA-v8qc5Neigq3UylI",
+          "short_id": "4decb7021a3dde06"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       }
     },
     {
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
-        "vless_aisplay.ais.co.th_0",
-        "vless_aisplay.ais.co.th_0"
+        "vless_91.107.184.221_0",
+        "vless_91.107.184.221_0"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",

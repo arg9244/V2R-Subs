@@ -23,6 +23,22 @@ proxies:
       network: ws
       ws-opts:
         path: "/telegram-@EXPRESSVPN_420,telegram-@EXPRESSVPN_420,telegram-@EXPRESSVPN_420,telegram-@EXPRESSVPN_420,telegram-@EXPRESSVPN_420,telegram-@EXPRESSVPN_420,telegram-@EXPRESSVPN_420,telegram-@EXPRESSVPN_420,telegram-@EXPRESSVPN_420,telegram-@EXPRESSVPN_420,telegram-@EXPRESSVPN_420,telegram-@EXPRESSVPN_420?ed=2048"
+-     name: vless_179.43.176.213_0
+      server: 179.43.176.213
+      port: 0
+      udp: true
+      type: vless
+      uuid: 6b2724c5-f87b-45d3-b357-39a592fc6f43
+      tls: true
+      servername: www.tecno2.it
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: QIuyw9c1asHUmRifG-GA18qPpAJv8cYN3gybffkt0z0
+        short-id: ce3f59b1ba784979
+      network: xhttp
+      xhttp-opts:
+        path: /f2d4ce5dd8f8
+        host: ""
 -     name: vless_151.101.129.140_0
       server: 151.101.129.140
       port: 0
@@ -36,10 +52,26 @@ proxies:
       network: ws
       ws-opts:
         path: "/?ed=1024"
+-     name: vless_179.43.176.213_0
+      server: 179.43.176.213
+      port: 0
+      udp: true
+      type: vless
+      uuid: d7ab16e8-3322-444d-b3c7-9ddc7f286215
+      tls: true
+      servername: www.tecno2.it
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: Qv33gIu1Fow0WTnD2re5I3pXT41m533vwLQEsRXbxSk
+        short-id: c80ed4f4c684fbfa
+      network: xhttp
+      xhttp-opts:
+        path: /7c5fbc153e5ba1aa
+        host: ""
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_151.101.65.140_0, vless_151.101.129.140_0]
+      proxies: [vless_151.101.65.140_0, vless_179.43.176.213_0, vless_151.101.129.140_0, vless_179.43.176.213_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

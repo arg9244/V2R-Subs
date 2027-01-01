@@ -215,6 +215,33 @@
       }
     },
     {
+      "tag": "vless_81.90.24.240_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "81.90.24.240",
+        "port": 0,
+        "id": "1070a7a0-7437-4965-9052-db8796a749b6",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.ardmediathek.de",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "vZWyJswGtaQqW8onqNvuygSCeo03a_TgffqtHNbIVgY",
+            "shortId": "d88a1600f440e142"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "vless_162.159.152.4_0",
       "protocol": "vless",
       "settings": {
@@ -390,6 +417,36 @@
         "wsSettings": {
           "path": "/snippets"
         }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_49.13.186.40_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "49.13.186.40",
+        "port": 0,
+        "id": "1e475b26-16d7-4436-85b2-de3c2da4f35e",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "static.65.198.233.167.clients.your-server.de",
+          "alpn": {
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "allowInsecure": false
+        },
+        "network": "tcp"
       },
       "mux": {
         "enabled": true,
@@ -909,61 +966,6 @@
       }
     },
     {
-      "tag": "vless_85.208.139.89_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "85.208.139.89",
-        "port": 0,
-        "id": "380e2f51206b4a05a39c9751a8d17514",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "thelocal.de",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "tbOs8saADEAPEc3gEd6zfqBOGLFnz_CxYoeN0Q6gPTk",
-            "shortId": "aabbccdd"
-          }
-        },
-        "network": "xhttp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_201.8.87.57_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "201.8.87.57",
-        "port": 0,
-        "id": "4afb90bf-2c5a-4268-8860-84b4b071655d",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "www.ardmediathek.de",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg",
-            "shortId": "df130cd835587313"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "tag": "vless_151.101.134.133_0",
       "protocol": "vless",
       "settings": {
@@ -1092,7 +1094,8 @@
         "address": "188.241.54.146",
         "port": 0,
         "id": "6b2724c5-f87b-45d3-b357-39a592fc6f43",
-        "tls": "tls"
+        "tls": "tls",
+        "encryption": "none"
       },
       "streamSettings": {
         "security": "reality",
@@ -1266,220 +1269,6 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "static.108.112.28.2.clients.your-server.de",
-          "alpn": {
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
-          "allowInsecure": false
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_65.109.187.2_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "65.109.187.2",
-        "port": 0,
-        "id": "894bfb03-ccd6-46b8-bc62-42a081b3e539",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cd6-46b8-b-fi-d.pclients.de",
-          "allowInsecure": false
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_65.109.187.2_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "65.109.187.2",
-        "port": 0,
-        "id": "894bfb03-ccd6-46b8-bc62-42a081b3e539",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cd6-46b8-b-fi-d.pclients.de",
-          "allowInsecure": false
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_65.109.197.143_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "65.109.197.143",
-        "port": 0,
-        "id": "894bfb03-ccd6-46b8-bc62-42a081b3e539",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cd6-46b8-b-fi-d.pclients.de",
-          "allowInsecure": false
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_91.107.252.231_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "91.107.252.231",
-        "port": 0,
-        "id": "894bfb03-ccd6-46b8-bc62-42a081b3e539",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cd6-46b8-b-de-d.pclients.de",
-          "allowInsecure": false
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_91.107.252.231_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "91.107.252.231",
-        "port": 0,
-        "id": "894bfb03-ccd6-46b8-bc62-42a081b3e539",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cd6-46b8-b-de-d.pclients.de",
-          "alpn": {
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
-          "allowInsecure": false
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_91.107.252.231_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "91.107.252.231",
-        "port": 0,
-        "id": "894bfb03-ccd6-46b8-bc62-42a081b3e539",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cd6-46b8-b-de-d.pclients.de",
-          "alpn": {
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
-          "allowInsecure": false
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_91.107.252.231_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "91.107.252.231",
-        "port": 0,
-        "id": "894bfb03-ccd6-46b8-bc62-42a081b3e539",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cd6-46b8-b-de-d.pclients.de",
-          "alpn": {
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
-          "allowInsecure": false
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
-      "tag": "vless_91.107.252.231_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "91.107.252.231",
-        "port": 0,
-        "id": "894bfb03-ccd6-46b8-bc62-42a081b3e539",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "cd6-46b8-b-de-d.pclients.de",
           "alpn": {
             "alpn": [
               "h2",
@@ -1862,6 +1651,237 @@
       }
     },
     {
+      "tag": "vless_179.43.176.213_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "179.43.176.213",
+        "port": 0,
+        "id": "d7ab16e8-3322-444d-b3c7-9ddc7f286215",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "wagner-system.de",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "UKm-7_Wjm_t_0gbWBEp2eaHOcipriayPUYciXHGpITc",
+            "shortId": "69129f8ccf5d6ae7"
+          }
+        },
+        "network": "xhttp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_49.13.186.40_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "49.13.186.40",
+        "port": 0,
+        "id": "da0aefed-1166-4020-b855-8f3ff16729ca",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "static.214.145.90.157.clients.your-server.de",
+          "alpn": {
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "allowInsecure": false
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_167.233.185.146_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "167.233.185.146",
+        "port": 0,
+        "id": "e8f61d3c-9d6b-4020-807c-12e6875190a8",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "static.65.198.233.167.clients.your-server.de",
+          "alpn": {
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "allowInsecure": false
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_62.238.78.100_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "62.238.78.100",
+        "port": 0,
+        "id": "f035e5f0-2322-494f-a780-42002e56a0d8",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "static.6.183.109.65.clients.your-server.de",
+          "allowInsecure": false
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_62.238.78.100_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "62.238.78.100",
+        "port": 0,
+        "id": "f035e5f0-2322-494f-a780-42002e56a0d8",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "static.6.183.109.65.clients.your-server.de",
+          "allowInsecure": false
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_62.238.78.214_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "62.238.78.214",
+        "port": 0,
+        "id": "f035e5f0-2322-494f-a780-42002e56a0d8",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "static.73.190.109.65.clients.your-server.de",
+          "allowInsecure": false
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_62.238.79.146_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "62.238.79.146",
+        "port": 0,
+        "id": "f035e5f0-2322-494f-a780-42002e56a0d8",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "static.10.218.109.65.clients.your-server.de",
+          "allowInsecure": false
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_91.98.100.189_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "91.98.100.189",
+        "port": 0,
+        "id": "f035e5f0-2322-494f-a780-42002e56a0d8",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "static.49.182.109.65.clients.your-server.de",
+          "allowInsecure": false
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_91.98.100.189_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "91.98.100.189",
+        "port": 0,
+        "id": "f035e5f0-2322-494f-a780-42002e56a0d8",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "static.49.182.109.65.clients.your-server.de",
+          "allowInsecure": false
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "protocol": "freedom",
       "name": "direct",
       "tag": "direct",
@@ -1910,6 +1930,7 @@
           "trojan_173.245.59.100_0",
           "vless_167.233.183.188_0",
           "vless_167.233.183.188_0",
+          "vless_81.90.24.240_0",
           "vless_162.159.152.4_0",
           "vless_164.38.155.61_0",
           "vless_166.62.104.61_0",
@@ -1917,6 +1938,7 @@
           "vless_192.169.223.61_0",
           "vless_198.202.211.61_0",
           "vless_94.247.142.61_0",
+          "vless_49.13.186.40_0",
           "vless_79.137.207.130_0",
           "vless_79.137.207.130_0",
           "vless_162.159.135.42_0",
@@ -1934,8 +1956,6 @@
           "vless_167.233.183.188_0",
           "vless_167.233.183.188_0",
           "vless_2.28.112.108_0",
-          "vless_85.208.139.89_0",
-          "vless_201.8.87.57_0",
           "vless_151.101.134.133_0",
           "vless_104.17.234.128_0",
           "vless_104.18.165.38_0",
@@ -1947,14 +1967,6 @@
           "vless_172.64.33.212_0",
           "vless_173.245.59.212_0",
           "vless_167.233.183.188_0",
-          "vless_65.109.187.2_0",
-          "vless_65.109.187.2_0",
-          "vless_65.109.197.143_0",
-          "vless_91.107.252.231_0",
-          "vless_91.107.252.231_0",
-          "vless_91.107.252.231_0",
-          "vless_91.107.252.231_0",
-          "vless_91.107.252.231_0",
           "vless_45.145.56.178_0",
           "vless_162.159.135.234_0",
           "vless_162.159.136.234_0",
@@ -1966,7 +1978,16 @@
           "vless_27.50.48.8:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
           "vless_27.50.48.8:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
           "vless_27.50.49.104:443?security=tls&sni=vless.hubp.de&alpn=h3&allowInsecure=1&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
-          "vless_27.50.49.104:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0"
+          "vless_27.50.49.104:443?security=tls&sni=vless.hubp.de&alpn=h3&fp=chrome&type=ws&path=/snippets/ip%3Dtp50000.kr.proxyip.fgfw.eu.org_0",
+          "vless_179.43.176.213_0",
+          "vless_49.13.186.40_0",
+          "vless_167.233.185.146_0",
+          "vless_62.238.78.100_0",
+          "vless_62.238.78.100_0",
+          "vless_62.238.78.214_0",
+          "vless_62.238.79.146_0",
+          "vless_91.98.100.189_0",
+          "vless_91.98.100.189_0"
         ],
         "strategy": {
           "type": "leastPing",

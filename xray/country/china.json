@@ -53,6 +53,123 @@
   ],
   "outbounds": [
     {
+      "tag": "trojan_171.15.37.203_0",
+      "protocol": "trojan",
+      "settings": {
+        "address": "171.15.37.203",
+        "port": 0,
+        "password": "81f683c3f594588c69c9494526a57f3d",
+        "level": 0
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "ja304.magiclampcloud.cn",
+          "allowInsecure": false
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_31.57.172.21_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "31.57.172.21",
+        "port": 0,
+        "id": "7c0d912b-586e-44c9-8f94-f717ce61baf3",
+        "tls": "tls"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "jp.ajmyxx.cn",
+          "allowInsecure": false
+        },
+        "network": "ws",
+        "wsSettings": {
+          "path": "/feilws"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_31.57.172.21_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "31.57.172.21",
+        "port": 0,
+        "id": "7c0d912b-586e-44c9-8f94-f717ce61baf3",
+        "tls": "tls"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "jp.ajmyxx.cn",
+          "allowInsecure": false
+        },
+        "network": "ws",
+        "wsSettings": {
+          "path": "/"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_31.57.172.21_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "31.57.172.21",
+        "port": 0,
+        "id": "7c0d912b-586e-44c9-8f94-f717ce61baf3",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "jp.ajmyxx.cn",
+          "allowInsecure": false
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_31.57.172.21_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "31.57.172.21",
+        "port": 0,
+        "id": "7c0d912b-586e-44c9-8f94-f717ce61baf3",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "jp.ajmyxx.cn",
+          "allowInsecure": false
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "vless_104.19.152.87_0",
       "protocol": "vless",
       "settings": {
@@ -120,6 +237,11 @@
       {
         "tag": "leastPing",
         "selector": [
+          "trojan_171.15.37.203_0",
+          "vless_31.57.172.21_0",
+          "vless_31.57.172.21_0",
+          "vless_31.57.172.21_0",
+          "vless_31.57.172.21_0",
           "vless_104.19.152.87_0"
         ],
         "strategy": {

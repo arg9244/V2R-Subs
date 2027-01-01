@@ -13,6 +13,46 @@
   ],
   "outbounds": [
     {
+      "tag": "vless_195.123.209.56_0",
+      "server": "195.123.209.56",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "cfdece4b-8f92-1388-a9ff-ccc48dc92125",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "nic.lv",
+        "reality": {
+          "enabled": true,
+          "public_key": "0G8wLC0dD-ziBdDoLLu-h04mSpgDdY-FzKBV4l2lzTM"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "vless_195.123.209.56_0",
+      "server": "195.123.209.56",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "cfdece4b-8f92-1388-a9ff-ccc48dc92125",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "nic.lv",
+        "reality": {
+          "enabled": true,
+          "public_key": "0G8wLC0dD-ziBdDoLLu-h04mSpgDdY-FzKBV4l2lzTM"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
       "tag": "vless_188.241.54.146_0",
       "server": "188.241.54.146",
       "server_port": 0,
@@ -41,6 +81,8 @@
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
+        "vless_195.123.209.56_0",
+        "vless_195.123.209.56_0",
         "vless_188.241.54.146_0"
       ],
       "url": "https://www.gstatic.com/generate_204",

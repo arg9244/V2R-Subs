@@ -13,6 +13,97 @@
   ],
   "outbounds": [
     {
+      "tag": "trojan_171.15.37.203_0",
+      "server": "171.15.37.203",
+      "server_port": 0,
+      "type": "trojan",
+      "password": "81f683c3f594588c69c9494526a57f3d",
+      "tls": {
+        "enabled": true,
+        "server_name": "ja304.magiclampcloud.cn"
+      }
+    },
+    {
+      "tag": "vless_31.57.172.21_0",
+      "server": "31.57.172.21",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "7c0d912b-586e-44c9-8f94-f717ce61baf3",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp.ajmyxx.cn",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/feilws"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
+      "tag": "vless_31.57.172.21_0",
+      "server": "31.57.172.21",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "7c0d912b-586e-44c9-8f94-f717ce61baf3",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp.ajmyxx.cn",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      },
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 8,
+        "max_streams": 8
+      }
+    },
+    {
+      "tag": "vless_31.57.172.21_0",
+      "server": "31.57.172.21",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "7c0d912b-586e-44c9-8f94-f717ce61baf3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp.ajmyxx.cn",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "vless_31.57.172.21_0",
+      "server": "31.57.172.21",
+      "server_port": 0,
+      "type": "vless",
+      "uuid": "7c0d912b-586e-44c9-8f94-f717ce61baf3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp.ajmyxx.cn",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
       "tag": "vless_104.19.152.87_0",
       "server": "104.19.152.87",
       "server_port": 0,
@@ -40,6 +131,11 @@
       "tag": "urltest",
       "type": "urltest",
       "outbounds": [
+        "trojan_171.15.37.203_0",
+        "vless_31.57.172.21_0",
+        "vless_31.57.172.21_0",
+        "vless_31.57.172.21_0",
+        "vless_31.57.172.21_0",
         "vless_104.19.152.87_0"
       ],
       "url": "https://www.gstatic.com/generate_204",

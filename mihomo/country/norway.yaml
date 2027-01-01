@@ -34,10 +34,26 @@ proxies:
       network: ws
       ws-opts:
         path: "/@ViraV2ray,@ViraV2ray,@ViraV2ray,@ViraV2ray,@ViraV2ray,@ViraV2ray,@ViraV2ray,@ViraV2ray,@ViraV2ray,@ViraV2ray,@ViraV2ray,@ViraV2ray,@ViraV2ray,@ViraV2ray,@ViraV2ray/?ed=2560"
+-     name: vless_179.43.176.213_0
+      server: 179.43.176.213
+      port: 0
+      udp: true
+      type: vless
+      uuid: d7ab16e8-3322-444d-b3c7-9ddc7f286215
+      tls: true
+      servername: skills.0x.no
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: wWevO0b-7cOLRJkMkT4mguUpcfxtpKR9-ehnXinXog4
+        short-id: af4ef596ed855a95
+      network: xhttp
+      xhttp-opts:
+        path: /020afa85a2d10509
+        host: ""
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_151.101.129.203_0, vless_151.101.1.203_0]
+      proxies: [vless_151.101.129.203_0, vless_151.101.1.203_0, vless_179.43.176.213_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

@@ -53,21 +53,26 @@
   ],
   "outbounds": [
     {
-      "tag": "vless_aisplay.ais.co.th_0",
+      "tag": "vless_91.107.184.221_0",
       "protocol": "vless",
       "settings": {
-        "address": "aisplay.ais.co.th",
+        "address": "91.107.184.221",
         "port": 0,
-        "id": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
-        "tls": "none",
-        "encryption": "none"
+        "id": "643a00f5-90a6-4563-a497-185613544aa9",
+        "tls": "tls",
+        "encryption": "mlkem768x25519plus.native.0rtt.JKrzlfLG_pnmGO67czoFnZCY7oeBBsoJNOweDQTaNVw"
       },
       "streamSettings": {
-        "security": "none",
-        "network": "ws",
-        "wsSettings": {
-          "path": "/yay"
-        }
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "www.sony.co.th",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "wCY_XM7Dj7Oy2vQCmJrbbhJMltA-v8qc5Neigq3UylI",
+            "shortId": "4decb7021a3dde06"
+          }
+        },
+        "network": "tcp"
       },
       "mux": {
         "enabled": true,
@@ -75,25 +80,26 @@
       }
     },
     {
-      "tag": "vless_aisplay.ais.co.th_0",
+      "tag": "vless_91.107.184.221_0",
       "protocol": "vless",
       "settings": {
-        "address": "aisplay.ais.co.th",
+        "address": "91.107.184.221",
         "port": 0,
-        "id": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+        "id": "643a00f5-90a6-4563-a497-185613544aa9",
         "tls": "tls",
-        "encryption": "none"
+        "encryption": "mlkem768x25519plus.native.0rtt.JKrzlfLG_pnmGO67czoFnZCY7oeBBsoJNOweDQTaNVw"
       },
       "streamSettings": {
-        "security": "tls",
+        "security": "reality",
         "tlsSettings": {
-          "serverName": "aisplay.ais.co.th",
-          "allowInsecure": false
+          "serverName": "www.sony.co.th",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "wCY_XM7Dj7Oy2vQCmJrbbhJMltA-v8qc5Neigq3UylI",
+            "shortId": "4decb7021a3dde06"
+          }
         },
-        "network": "ws",
-        "wsSettings": {
-          "path": "/yay"
-        }
+        "network": "tcp"
       },
       "mux": {
         "enabled": true,
@@ -142,8 +148,8 @@
       {
         "tag": "leastPing",
         "selector": [
-          "vless_aisplay.ais.co.th_0",
-          "vless_aisplay.ais.co.th_0"
+          "vless_91.107.184.221_0",
+          "vless_91.107.184.221_0"
         ],
         "strategy": {
           "type": "leastPing",

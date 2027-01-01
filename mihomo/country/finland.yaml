@@ -103,7 +103,50 @@ proxies:
         short-id: 42e1e8e8fa1f97e9
       network: grpc
       grpc-opts:
+        grpc-service-name: vnegrpc
+-     name: vless_89.124.252.147_0
+      server: 89.124.252.147
+      port: 0
+      udp: true
+      type: vless
+      uuid: 6b2724c5-f87b-45d3-b357-39a592fc6f43
+      tls: true
+      servername: lainaaheti.fi
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: 1-mBr4zj15bagyIjzJB7uo81mjElXjyxgMhzLGCZ5UA
+        short-id: 42e1e8e8fa1f97e9
+      network: grpc
+      grpc-opts:
+        grpc-service-name: vnegrpc
+-     name: vless_89.124.252.147_0
+      server: 89.124.252.147
+      port: 0
+      udp: true
+      type: vless
+      uuid: 6b2724c5-f87b-45d3-b357-39a592fc6f43
+      tls: true
+      servername: lainaaheti.fi
+      client-fingerprint: chrome
+      reality-opts:
+        public-key: 1-mBr4zj15bagyIjzJB7uo81mjElXjyxgMhzLGCZ5UA
+        short-id: 42e1e8e8fa1f97e9
+      network: grpc
+      grpc-opts:
         grpc-service-name: ""
+-     name: vless_170.168.151.60_0
+      server: 170.168.151.60
+      port: 0
+      udp: true
+      type: vless
+      uuid: 8750dd5f-ad43-43b5-89a3-27271aff65fb
+      flow: xtls-rprx-vision
+      tls: true
+      servername: kookas.fi
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+        short-id: 43dcff53849b81e6
 -     name: vless_45.91.8.183_0
       server: 45.91.8.183
       port: 0
@@ -130,6 +173,18 @@ proxies:
       reality-opts:
         public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
         short-id: 43dcff53849b81e6
+-     name: vless_179.43.176.213_0
+      server: 179.43.176.213
+      port: 0
+      udp: true
+      type: vless
+      uuid: d7ab16e8-3322-444d-b3c7-9ddc7f286215
+      tls: true
+      servername: lainaaheti.fi
+      client-fingerprint: firefox
+      reality-opts:
+        public-key: tAaUWU60-RUu_fbZWUGBYgg0VZElR3wU5dCBjct0lw0
+        short-id: 3f26b281834791c4
 -     name: vless_96.44.178.67_0
       server: 96.44.178.67
       port: 0
@@ -159,7 +214,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [trojan_151.101.3.10_0, vless_45.91.8.183_0, vless_45.91.8.183_0, vless_89.124.252.147_0, vless_89.124.252.147_0, vless_89.124.252.147_0, vless_89.124.252.147_0, vless_45.91.8.183_0, vless_129.101.108.180_0, vless_96.44.178.67_0, vless_96.44.178.67_0]
+      proxies: [trojan_151.101.3.10_0, vless_45.91.8.183_0, vless_45.91.8.183_0, vless_89.124.252.147_0, vless_89.124.252.147_0, vless_89.124.252.147_0, vless_89.124.252.147_0, vless_89.124.252.147_0, vless_89.124.252.147_0, vless_170.168.151.60_0, vless_45.91.8.183_0, vless_129.101.108.180_0, vless_179.43.176.213_0, vless_96.44.178.67_0, vless_96.44.178.67_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

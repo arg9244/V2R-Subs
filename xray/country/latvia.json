@@ -53,13 +53,66 @@
   ],
   "outbounds": [
     {
+      "tag": "vless_195.123.209.56_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "195.123.209.56",
+        "port": 0,
+        "id": "cfdece4b-8f92-1388-a9ff-ccc48dc92125",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "nic.lv",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "0G8wLC0dD-ziBdDoLLu-h04mSpgDdY-FzKBV4l2lzTM"
+          }
+        },
+        "network": "raw"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_195.123.209.56_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "195.123.209.56",
+        "port": 0,
+        "id": "cfdece4b-8f92-1388-a9ff-ccc48dc92125",
+        "tls": "tls",
+        "flow": "xtls-rprx-vision"
+      },
+      "streamSettings": {
+        "security": "reality",
+        "tlsSettings": {
+          "serverName": "nic.lv",
+          "allowInsecure": false,
+          "reality": {
+            "publicKey": "0G8wLC0dD-ziBdDoLLu-h04mSpgDdY-FzKBV4l2lzTM"
+          }
+        },
+        "network": "tcp"
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
       "tag": "vless_188.241.54.146_0",
       "protocol": "vless",
       "settings": {
         "address": "188.241.54.146",
         "port": 0,
         "id": "d7ab16e8-3322-444d-b3c7-9ddc7f286215",
-        "tls": "tls"
+        "tls": "tls",
+        "encryption": "none"
       },
       "streamSettings": {
         "security": "reality",
@@ -120,6 +173,8 @@
       {
         "tag": "leastPing",
         "selector": [
+          "vless_195.123.209.56_0",
+          "vless_195.123.209.56_0",
           "vless_188.241.54.146_0"
         ],
         "strategy": {

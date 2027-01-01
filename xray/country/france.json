@@ -95,33 +95,6 @@
       }
     },
     {
-      "tag": "vless_82.25.63.64_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "82.25.63.64",
-        "port": 0,
-        "id": "035751c7-260e-5884-aba8-9f50273e0830",
-        "tls": "tls",
-        "flow": "xtls-rprx-vision"
-      },
-      "streamSettings": {
-        "security": "reality",
-        "tlsSettings": {
-          "serverName": "www.univ-amu.fr",
-          "allowInsecure": false,
-          "reality": {
-            "publicKey": "jgDs6wm8w5FODCzLSawgKBkHSAyqUIf_mlKtOcij7zk",
-            "shortId": "b08d1e33"
-          }
-        },
-        "network": "tcp"
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "tag": "vless_104.18.35.85_0",
       "protocol": "vless",
       "settings": {
@@ -525,37 +498,6 @@
       }
     },
     {
-      "tag": "vless_188.114.98.0_0",
-      "protocol": "vless",
-      "settings": {
-        "address": "188.114.98.0",
-        "port": 0,
-        "id": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
-        "tls": "tls",
-        "encryption": "none"
-      },
-      "streamSettings": {
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "3.66-02.kdns.fr",
-          "alpn": {
-            "alpn": [
-              "http/1.1"
-            ]
-          },
-          "allowInsecure": false
-        },
-        "network": "ws",
-        "wsSettings": {
-          "path": "/75ORQgNr6jZIslIsSj"
-        }
-      },
-      "mux": {
-        "enabled": true,
-        "concurrency": -1
-      }
-    },
-    {
       "tag": "vless_172.67.139.78_0",
       "protocol": "vless",
       "settings": {
@@ -785,6 +727,32 @@
         "network": "ws",
         "wsSettings": {
           "path": "/"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_104.16.72.50_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "104.16.72.50",
+        "port": 0,
+        "id": "eeb6823c-b926-4ea2-866a-5542edd26e59",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "t1s1.rittbo.kdns.fr",
+          "allowInsecure": false
+        },
+        "network": "ws",
+        "wsSettings": {
+          "path": "/fp"
         }
       },
       "mux": {
@@ -7494,10 +7462,36 @@
       }
     },
     {
-      "tag": "vless_cdn.9889888.xyz_0",
+      "tag": "vless_cf.090227.xyz_0",
       "protocol": "vless",
       "settings": {
-        "address": "cdn.9889888.xyz",
+        "address": "cf.090227.xyz",
+        "port": 0,
+        "id": "eeb6823c-b926-4ea2-866a-5542edd26e59",
+        "tls": "tls",
+        "encryption": "none"
+      },
+      "streamSettings": {
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "t1s1.rittbo.kdns.fr",
+          "allowInsecure": false
+        },
+        "network": "ws",
+        "wsSettings": {
+          "path": "/"
+        }
+      },
+      "mux": {
+        "enabled": true,
+        "concurrency": -1
+      }
+    },
+    {
+      "tag": "vless_cloudflare-ip.mofashi.ltd_0",
+      "protocol": "vless",
+      "settings": {
+        "address": "cloudflare-ip.mofashi.ltd",
         "port": 0,
         "id": "eeb6823c-b926-4ea2-866a-5542edd26e59",
         "tls": "tls",
@@ -7563,7 +7557,6 @@
         "selector": [
           "trojan_118.218.10.159_0",
           "trojan_45.131.5.9_0",
-          "vless_82.25.63.64_0",
           "vless_104.18.35.85_0",
           "vless_104.18.35.85_0",
           "vless_188.114.97.6_0",
@@ -7579,7 +7572,6 @@
           "vless_104.16.72.50_0",
           "vless_45.130.125.207_0",
           "vless_172.67.178.221_0",
-          "vless_188.114.98.0_0",
           "vless_172.67.139.78_0",
           "vless_46.8.220.11_0",
           "vless_185.36.143.187_0",
@@ -7589,6 +7581,7 @@
           "vless_104.16.71.213_0",
           "vless_104.16.72.110_0",
           "vless_104.16.72.41_0",
+          "vless_104.16.72.50_0",
           "vless_104.16.72.50_0",
           "vless_104.16.73.137_0",
           "vless_104.16.73.137_0",
@@ -7846,7 +7839,8 @@
           "vless_64.186.234.50_0",
           "vless_64.186.255.128_0",
           "vless_8.222.193.153_0",
-          "vless_cdn.9889888.xyz_0"
+          "vless_cf.090227.xyz_0",
+          "vless_cloudflare-ip.mofashi.ltd_0"
         ],
         "strategy": {
           "type": "leastPing",

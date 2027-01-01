@@ -10,42 +10,6 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
--     name: vless_84.235.244.108_0
-      server: 84.235.244.108
-      port: 0
-      udp: true
-      type: vless
-      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-      network: ws
-      ws-opts:
-        path: /
--     name: vless_84.235.244.108_0
-      server: 84.235.244.108
-      port: 0
-      udp: true
-      type: vless
-      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-      network: ws
-      ws-opts:
-        path: /
--     name: vless_84.235.244.108_0
-      server: 84.235.244.108
-      port: 0
-      udp: true
-      type: vless
-      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-      network: ws
-      ws-opts:
-        path: /
--     name: vless_84.235.244.108_0
-      server: 84.235.244.108
-      port: 0
-      udp: true
-      type: vless
-      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-      network: ws
-      ws-opts:
-        path: /
 -     name: vless_news.zoom.us_0
       server: news.zoom.us
       port: 0
@@ -67,30 +31,6 @@ proxies:
       tls: true
       servername: specialforces.asia
       client-fingerprint: firefox
-      network: ws
-      ws-opts:
-        path: /
--     name: vless_news.zoom.us_0
-      server: news.zoom.us
-      port: 0
-      udp: true
-      type: vless
-      uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-      tls: true
-      servername: specialforces.asia
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
--     name: vless_news.zoom.us_0
-      server: news.zoom.us
-      port: 0
-      udp: true
-      type: vless
-      uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-      tls: true
-      servername: specialforces.asia
-      client-fingerprint: chrome
       network: ws
       ws-opts:
         path: /
@@ -132,7 +72,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_84.235.244.108_0, vless_84.235.244.108_0, vless_84.235.244.108_0, vless_84.235.244.108_0, vless_news.zoom.us_0, vless_news.zoom.us_0, vless_news.zoom.us_0, vless_news.zoom.us_0, vless_news.zoom.us_0, vless_104.21.12.150_0, vless_104.21.12.150_0]
+      proxies: [vless_news.zoom.us_0, vless_news.zoom.us_0, vless_news.zoom.us_0, vless_104.21.12.150_0, vless_104.21.12.150_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50

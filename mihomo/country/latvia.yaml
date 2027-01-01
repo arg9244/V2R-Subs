@@ -10,6 +10,32 @@ dns:
   nameserver-over-tls: ["https+1.1.1.1:853#Cloudflare"]
   rules: ["RULE-SET,cn,dnss", "FINAL,dns"]
 proxies:
+-     name: vless_195.123.209.56_0
+      server: 195.123.209.56
+      port: 0
+      udp: true
+      type: vless
+      uuid: cfdece4b-8f92-1388-a9ff-ccc48dc92125
+      flow: xtls-rprx-vision
+      tls: true
+      servername: nic.lv
+      client-fingerprint: edge
+      reality-opts:
+        public-key: 0G8wLC0dD-ziBdDoLLu-h04mSpgDdY-FzKBV4l2lzTM
+        short-id: ""
+-     name: vless_195.123.209.56_0
+      server: 195.123.209.56
+      port: 0
+      udp: true
+      type: vless
+      uuid: cfdece4b-8f92-1388-a9ff-ccc48dc92125
+      flow: xtls-rprx-vision
+      tls: true
+      servername: nic.lv
+      client-fingerprint: edge
+      reality-opts:
+        public-key: 0G8wLC0dD-ziBdDoLLu-h04mSpgDdY-FzKBV4l2lzTM
+        short-id: ""
 -     name: vless_188.241.54.146_0
       server: 188.241.54.146
       port: 0
@@ -29,7 +55,7 @@ proxies:
 proxy-groups:
 -     name: url-test
       type: url-test
-      proxies: [vless_188.241.54.146_0]
+      proxies: [vless_195.123.209.56_0, vless_195.123.209.56_0, vless_188.241.54.146_0]
       url: "https://www.gstatic.com/generate_204"
       interval: 300
       tolerance: 50
